@@ -12,7 +12,7 @@ const T = {
 
     hero_tagline: 'Disponibilités ouvertes — Projets 2026',
     hero_badge:  'Ingénierie électrique certifiée',
-    hero_title:  "L'ingénierie électrique<br><span class=\"shiny\">de précision.</span>",
+    hero_title:  "L'ingénierie électrique.<br><span class=\"shiny\">Think Beyond. Design Excellence.</span>",
     hero_sub:    "Études de réseaux électriques conformes aux normes CSA Z462, NFPA 70E et IEEE 1584.<br>Canada · Québec · Ontario",
     hero_cta1:   'Parlons de votre projet',
     hero_cta2:   'Nos services',
@@ -166,7 +166,7 @@ const T = {
     form_note:           'Réponse garantie sous 24h ouvrables',
     form_success:        'Demande envoyée ! Nous vous répondons sous 24h.',
 
-    footer_tagline:      "L'ingénierie électrique de précision.",
+    footer_tagline:      "Think Beyond. Design Excellence.",
     footer_col_services: 'Services',
     footer_col_markets:  'Marchés',
     footer_copy:         '© 2025 NorthTech Engineering Inc. Tous droits réservés.',
@@ -181,7 +181,7 @@ const T = {
 
     hero_tagline: 'Now booking — 2026 projects',
     hero_badge: 'Certified electrical engineering',
-    hero_title: 'Precision electrical<br><span class="shiny">engineering studies.</span>',
+    hero_title: 'Electrical engineering.<br><span class="shiny">Think Beyond. Design Excellence.</span>',
     hero_sub:   'Power system studies compliant with CSA Z462, NFPA 70E and IEEE 1584 standards.<br>Canada · Quebec · Ontario',
     hero_cta1:  "Let's Talk About Your Project",
     hero_cta2:  'Our Services',
@@ -335,7 +335,7 @@ const T = {
     form_note:           'Response guaranteed within 24 business hours',
     form_success:        "Request sent! We'll get back to you within 24h.",
 
-    footer_tagline:      'Precision electrical engineering studies.',
+    footer_tagline:      'Think Beyond. Design Excellence.',
     footer_col_services: 'Services',
     footer_col_markets:  'Markets',
     footer_copy:         '© 2025 NorthTech Engineering Inc. All rights reserved.',
@@ -494,8 +494,8 @@ const T = {
 
 /* === PAGE TITLES === */
 const PAGE_TITLES = {
-  fr: 'NorthTech Engineering — Études électriques de précision',
-  en: 'NorthTech Engineering — Precision Power System Studies',
+  fr: 'NorthTech Engineering — Think Beyond. Design Excellence.',
+  en: 'NorthTech Engineering — Think Beyond. Design Excellence.',
   ar: 'NorthTech Engineering — دراسات كهربائية متخصصة',
 };
 
