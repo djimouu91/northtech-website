@@ -169,7 +169,7 @@ const T = {
     footer_tagline:      "Think Beyond. Design Excellence.",
     footer_col_services: 'Services',
     footer_col_markets:  'Marchés',
-    footer_copy:         '© 2025 NorthTech Engineering Inc. Tous droits réservés.',
+    footer_copy:         '© {year} NorthTech Engineering Inc. Tous droits réservés.',
     footer_legal:        'NorthTech Ingénierie Inc. (Québec) · northtech.ca',
   },
 
@@ -338,157 +338,8 @@ const T = {
     footer_tagline:      'Think Beyond. Design Excellence.',
     footer_col_services: 'Services',
     footer_col_markets:  'Markets',
-    footer_copy:         '© 2025 NorthTech Engineering Inc. All rights reserved.',
+    footer_copy:         '© {year} NorthTech Engineering Inc. All rights reserved.',
     footer_legal:        'NorthTech Ingénierie Inc. (Quebec) · northtech.ca',
-  },
-
-  ar: {
-    nav_services: 'الخدمات',
-    nav_about:    'من نحن',
-    nav_markets:  'الأسواق',
-    nav_contact:  'اتصل بنا',
-
-    hero_tagline: 'الحجز مفتوح — مشاريع 2026',
-    hero_badge: 'هندسة كهربائية معتمدة',
-    hero_title: 'هندسة كهربائية.<br><span class="shiny">دقة. احتراف.</span>',
-    hero_sub:   'دراسات منظومات الطاقة وفق معايير CSA Z462 و NFPA 70E و IEEE 1584.<br>كندا · كيبيك · أونتاريو',
-    hero_cta1:  'تحدث معنا عن مشروعك',
-    hero_cta2:  'خدماتنا',
-
-    stat_countries: 'دول نخدمها',
-    stat_langs:     'لغات',
-    stat_conform:   'مطابقة المعايير',
-    stat_speed:     'تسليم أسرع',
-
-
-    prob_tag:   'هل تواجه هذه التحديات؟',
-    prob_title: 'المشاكل التي نحلها',
-    prob_desc:  'إذا كان أيٌّ من هذه التحديات مألوفاً لديك، فإن NorthTech هو الشريك المناسب.',
-    prob1: 'تقليل مخاطر الانبهار الكهربائي (arc flash) في المنشآت الصناعية',
-    prob2: 'ضمان الامتثال لمعايير CSA Z462 و NFPA 70E و IEEE 1584',
-    prob3: 'تحسين تنسيق وانتقائية الحمايات الكهربائية',
-    prob4: 'تحديث الدراسات الكهربائية بعد التعديلات على الشبكة',
-    prob5: 'حساب تيارات القصر لتحديد مقاسات المعدات بدقة',
-    prob6: 'تشخيص اضطرابات جودة الطاقة الكهربائية — التوافقيات',
-    services_tag:   'خبرتنا',
-    services_title: 'خدماتنا المتخصصة',
-    services_desc:  'دراسات شاملة باستخدام برامج متخصصة (ETAP, SKM, PSCAD, EasyPower) ومطابقة للمعايير الأمريكية الشمالية والدولية.',
-
-    s1_title: 'دراسة قصر الدارة',
-    s1_desc:  'حساب تيارات العطل القصوى والتحقق من مواصفات الأجهزة (قواطع، مصهرات، لوحات توزيع) وفق IEEE 1584 و IEC 60909.',
-    s2_title: 'تنسيق أجهزة الحماية',
-    s2_desc:  'تحليل انتقائية الحماية لضمان الحد الأدنى من انقطاع التيار أثناء الأعطال الكهربائية.',
-    s3_title: 'دراسة قوس الكهرباء',
-    s3_desc:  'حساب طاقة الحادثة (cal/cm²) وحدود قوس الكهرباء وتحديد معدات الوقاية الشخصية وفق CSA Z462 و NFPA 70E.',
-    s4_title: 'مخططات أحادية الخط',
-    s4_desc:  'مسح ميداني وإنشاء مخططات SLD وفق ANSI/IEEE Std 315 بصيغ SVG و PDF و AutoCAD DWG.',
-    s5_title: 'تحليل تدفق الطاقة',
-    s5_desc:  'تحليل توزيع الطاقة الفعالة والتفاعلية عبر الشبكة لتحسين ملفات الجهد وعامل الطاقة.',
-    s6_title: 'تحليل التوافقيات',
-    s6_desc:  'تقييم التشويه التوافقي الكلي (THD) وتقديم توصيات التصفية وفق معيار IEEE 519.',
-
-    s7_title: 'جمع البيانات الميدانية',
-    s7_desc:  'جرد الأصول الكهربائية، تسجيل بيانات اللوحات التعريفية، وقياسات ميدانية باستخدام أدوات رقمية، لتغذية دراساتكم ومخططاتكم أحادية الخط مباشرة.',
-    s7_tag1:  'تدقيق ميداني',
-    s7_tag2:  'جرد الأصول',
-    s7_tag3:  'مسح رقمي',
-
-    badge_required: 'إلزامي قانونياً',
-
-    about_tag:    'ما يميزنا',
-    about_title:  'لماذا تختار NorthTech؟',
-    about1_title: 'صرامة المعايير',
-    about1_desc:  'كل دراسة تُنجز بدقة وفق معايير CSA و NFPA و IEEE و IEC السارية. لا تنازل.',
-    about2_title: 'خبرة ميدانية',
-    about2_desc:  'المسح الميداني والدراسات تحت سقف واحد — لا مقاولة من الباطن، بيانات محكومة من البداية للنهاية.',
-    about3_title: 'تسليم سريع',
-    about3_desc:  'سير عمل مدعومة بالذكاء الاصطناعي مع ETAP و PSCAD و EasyPower: تسليم أسرع بمرتين من متوسط الصناعة دون المساس بالجودة.',
-    about4_title: 'ثنائي FR · EN',
-    about4_desc:  'خدمة كاملة بالفرنسية والإنجليزية — لعملائنا الكنديين من المحيط إلى المحيط.',
-
-    gallery_tag:   'في الميدان',
-    gallery_title: 'خبرة ميدانية في البنية التحتية الكهربائية',
-    gallery_desc:  'من محطات التحويل إلى لوحات التوزيع، نعمل مباشرة على المعدات لضمان بيانات ميدانية دقيقة ودراسات موثوقة.',
-    gallery2_caption: 'الفحص والمسح الميداني',
-    gallery3_caption: 'برمجة مرحلات الحماية',
-    gallery4_caption: 'تصميم وتحديث المخططات أحادية الخط',
-    gallery5_caption: 'شبكات نقل الكهرباء',
-    gallery6_caption: 'الطاقة التجارية والصناعية',
-
-    markets_tag:   'تغطية وطنية',
-    markets_title: 'منطقتنا',
-    markets_desc:  'تخدم NorthTech السوق الكندي من المحيط إلى المحيط بخبرة محلية ومعرفة عميقة بمعايير CSA.',
-    m1_country: 'كندا',                  m1_sub: 'كيبيك · أونتاريو · سائر المقاطعات',
-    m2_country: 'الولايات المتحدة',      m2_sub: 'USA — على المستوى الوطني',
-    m3_country: 'الجزائر',               m3_sub: 'شمال أفريقيا',
-    m1_clients: 'الصناعة · هيدرو-كيبيك · التعدين · البناء · البلديات',
-    m2_clients: 'الصناعة · مراكز البيانات · Fortune 500',
-    m3_clients: 'سوناطراك · مصانع الإسمنت · المناجم',
-
-    comply_label: 'المعايير المتقنة',
-
-    contact_tag:    'تواصل معنا',
-    contact_title:  'خدمات هندسة كهربائية يمكنك الاعتماد عليها',
-    contact_desc:   'مهما كان مشروعك — دراسة، مسح ميداني، أو مخطط أحادي الخط — NorthTech هنا للإجابة على أسئلتك ومرافقتك في كل خطوة. تحدث مع مهندس اليوم.',
-    contact_remote: 'الخدمة عن بُعد متاحة',
-
-    form_name:           'الاسم الكامل *',
-    form_company:        'الشركة',
-    form_email:          'البريد الإلكتروني *',
-    form_country:        'البلد *',
-    form_country_ph:     '-- اختر --',
-    form_country_other:  'أخرى / Other',
-    form_service:        'الخدمة المطلوبة *',
-    form_service_ph:     '-- اختر خدمة --',
-    form_relay:          'برمجة مرحلات الحماية',
-    form_consult:        'استشارة تقنية',
-    form_package:        'الحزمة الكاملة',
-    pricing_tag:         'التسعير',
-    pricing_title:       'تقديرات التكاليف — السوق الكندي 2026',
-    pricing_desc:        'تشمل حزمة قوس الكهرباء الكاملة: مسح ميداني، نمذجة النظام، دراسة قصر الدائرة (IEEE/IEC)، تنسيق الحماية (TCC)، حساب الطاقة الحادثة وفق IEEE 1584-2018، مخطط SLD محدّث وملصقات NFPA 70E / CSA Z462. نطاق تقديري ±15%.',
-    pricing_from:        'ابتداءً من',
-    pricing_cta:         'احصل على عرض سعر',
-    pricing_quote:       'عرض سعر مخصص',
-    pricing_popular:     'الأكثر طلباً',
-    p1_tag:              'تجاري صغير',
-    p1_nodes:            '< 20 لوحة / عقدة',
-    p1_range:            '– 8k$',
-    p2_tag:              'صناعي متوسط',
-    p2_nodes:            '20 – 50 لوحة / عقدة',
-    p2_range:            '– 16k$',
-    p3_tag:              'صناعي كبير',
-    p3_nodes:            '50 – 100 لوحة / عقدة',
-    p3_range:            '– 25k$',
-    p4_tag:              'معقد / متعدد المواقع',
-    p4_nodes:            '100+ لوحة / عقدة',
-    p4_range:            'حتى 75k$+',
-    p_i1:                'مسح ميداني ونمذجة ETAP / SKM',
-    p_i2:                'دراسة قصر الدائرة (IEEE Std 242 / IEC 60909)',
-    p_i3:                'تنسيق الحماية — منحنيات TCC',
-    p_i4:                'حساب الطاقة الحادثة (IEEE 1584-2018)',
-    p_i5:                'مخطط SLD محدّث (AutoCAD DWG / PDF)',
-    p_i6:                'ملصقات قوس الكهرباء (ANSI Z535.4)',
-    p_i7:                'تقرير موقّع من مهندس + جولة مراجعة واحدة',
-    pricing_note1:       'السعر الأساسي ~$130 / عقدة (سوق أونتاريو 2026)',
-    pricing_note2:       'تحديث دراسة موجودة: توفير ~30% مقارنة بدراسة جديدة',
-    pricing_note3:       'مخطط SLD حديث ودقيق: خفض التكلفة بنسبة 25–30%',
-    pricing_note4:       'دراسات منفردة متاحة — قصر دائرة، تنسيق حماية، أو SLD عند الطلب',
-    form_message:        'الرسالة / وصف المشروع',
-    cta_consult_title:   'استشارة مجانية',
-    cta_consult_desc:    'تحدث مع مهندس NorthTech حول مشروعك — بدون تكلفة أو التزام. رد مضمون خلال 24 ساعة عمل.',
-    cta_consult_btn:     'طلب استشارة مجانية',
-    cta_quote_title:     'طلب عرض سعر',
-    cta_quote_desc:      'احصل على تقدير مخصص بناءً على معداتك وحجم شبكتك والمعايير المطبقة في قطاعك.',
-    cta_quote_btn:       'احصل على عرض سعر',
-    form_submit:         'إرسال الطلب',
-    form_note:           'رد مضمون خلال 24 ساعة عمل',
-    form_success:        'تم إرسال الطلب! سنرد عليك خلال 24 ساعة.',
-
-    footer_tagline:      'هندسة كهربائية. دقة. احتراف.',
-    footer_col_services: 'الخدمات',
-    footer_col_markets:  'الأسواق',
-    footer_copy:         '© 2025 NorthTech Engineering Inc. جميع الحقوق محفوظة.',
-    footer_legal:        'NorthTech Ingénierie Inc. (Québec) · northtech.ca',
   }
 };
 
@@ -496,21 +347,27 @@ const T = {
 const PAGE_TITLES = {
   fr: 'NorthTech Engineering — Think Beyond. Design Excellence.',
   en: 'NorthTech Engineering — Think Beyond. Design Excellence.',
-  ar: 'NorthTech Engineering — دراسات كهربائية متخصصة',
 };
 
 /* === LANGUAGE SWITCHER === */
-let lang = localStorage.getItem('nt_lang') || 'fr';
+const DEFAULT_LANG = 'fr';
+
+// Saved or requested languages we no longer support fall back to French
+function supportedLang(code) {
+  return Object.keys(T).includes(code) ? code : DEFAULT_LANG;
+}
+
+let lang = supportedLang(localStorage.getItem('nt_lang'));
 
 function applyLang(code) {
+  code = supportedLang(code);
   lang = code;
   localStorage.setItem('nt_lang', code);
-  const dict = T[code] || T.fr;
+  const dict = T[code];
+  const year = new Date().getFullYear();
 
   document.documentElement.lang = code;
-  document.title = PAGE_TITLES[code] || PAGE_TITLES.fr;
-  document.body.classList.toggle('rtl', code === 'ar');
-  document.documentElement.dir = code === 'ar' ? 'rtl' : 'ltr';
+  document.title = PAGE_TITLES[code];
 
   // Update all lang buttons
   document.querySelectorAll('.lang-btn').forEach(btn => {
@@ -521,8 +378,8 @@ function applyLang(code) {
   // Translate all [data-i18n] elements
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.dataset.i18n;
-    const val = dict[key];
-    if (val === undefined) return;
+    if (dict[key] === undefined) return;
+    const val = dict[key].replace('{year}', year);
 
     const tag = el.tagName;
     if (tag === 'INPUT' || tag === 'TEXTAREA') {
