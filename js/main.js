@@ -492,31 +492,13 @@ const T = {
   }
 };
 
-/* === PAGE TITLES === */
-const PAGE_TITLES = {
-  fr: 'NorthTech Engineering — Think Beyond. Design Excellence.',
-  en: 'NorthTech Engineering — Think Beyond. Design Excellence.',
-  ar: 'NorthTech Engineering — دراسات كهربائية متخصصة',
-};
-
-/* === LANGUAGE SWITCHER === */
-let lang = localStorage.getItem('nt_lang') || 'fr';
+/* === LANGUAGE ===
+   Each language has its own page (/ and /en/), so the page sets the language.
+   en/index.html is generated: run "node tools/build.mjs" after editing T. */
+const lang = document.documentElement.lang === 'en' ? 'en' : 'fr';
 
 function applyLang(code) {
-  lang = code;
-  localStorage.setItem('nt_lang', code);
   const dict = T[code] || T.fr;
-
-  document.documentElement.lang = code;
-  document.title = PAGE_TITLES[code] || PAGE_TITLES.fr;
-  document.body.classList.toggle('rtl', code === 'ar');
-  document.documentElement.dir = code === 'ar' ? 'rtl' : 'ltr';
-
-  // Update all lang buttons
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.lang === code);
-    btn.setAttribute('aria-pressed', btn.dataset.lang === code ? 'true' : 'false');
-  });
 
   // Translate all [data-i18n] elements
   document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -1096,16 +1078,6 @@ function initModals() {
 /* === BOOT === */
 document.addEventListener('DOMContentLoaded', () => {
   applyLang(lang);
-
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      applyLang(btn.dataset.lang);
-      if (_currentService) {
-        var mc = document.getElementById('modal-content');
-        if (mc) mc.innerHTML = buildModalHTML(_currentService);
-      }
-    });
-  });
 
   initNav();
   initHeaderScroll();
