@@ -1338,7 +1338,10 @@ input, select, textarea { font-family: inherit; }
   margin-top: 10px;
 }
 
-.form__success {
+.form__trap { display: none; }
+
+.form__success,
+.form__error {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -1351,8 +1354,16 @@ input, select, textarea { font-family: inherit; }
   font-size: 14px;
   font-weight: 500;
 }
-.form__success svg { width: 22px; height: 22px; flex-shrink: 0; }
-.form__success[hidden] { display: none; }
+.form__error {
+  background: #FEF2F2;
+  border-color: #FECACA;
+  color: #991B1B;
+}
+.form__error a { color: inherit; text-decoration: underline; }
+.form__success svg,
+.form__error svg { width: 22px; height: 22px; flex-shrink: 0; }
+.form__success[hidden],
+.form__error[hidden] { display: none; }
 
 /* ============================================
    FOOTER

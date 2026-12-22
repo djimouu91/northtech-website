@@ -796,13 +796,19 @@
             <label for="f-message" data-i18n="form_message">Message / Description du projet</label>
             <textarea id="f-message" name="message" rows="4"></textarea>
           </div>
+          <!-- Spam trap: people never see this field, and Formspree discards any submission that fills it -->
+          <input type="text" name="_gotcha" class="form__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
           <button type="submit" class="btn btn--primary btn--block" data-i18n="form_submit">
             Envoyer la demande
           </button>
           <p class="form__note" data-i18n="form_note">Réponse garantie sous 24h ouvrables</p>
-          <div class="form__success" id="form-success" hidden>
+          <div class="form__success" id="form-success" role="status" hidden>
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#185FA5" stroke-width="1.8"/><path d="M8 12l3 3 5-5" stroke="#185FA5" stroke-width="2" stroke-linecap="round"/></svg>
             <span data-i18n="form_success">Demande envoyée ! Nous vous répondons sous 24h.</span>
+          </div>
+          <div class="form__error" id="form-error" role="alert" hidden>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#B91C1C" stroke-width="1.8"/><path d="M12 7v6M12 16.5v.5" stroke="#B91C1C" stroke-width="2" stroke-linecap="round"/></svg>
+            <span data-i18n="form_error">Votre demande n'a pas pu être envoyée. Vos informations sont conservées : réessayez, ou écrivez-nous à <a href="mailto:info@northtech.ca">info@northtech.ca</a>.</span>
           </div>
         </form>
 
