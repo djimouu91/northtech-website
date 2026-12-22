@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://djimouu91.github.io/northtech-website/sitemap.xml
