@@ -165,6 +165,7 @@ const T = {
     form_submit:         'Envoyer la demande',
     form_note:           'Réponse garantie sous 24h ouvrables',
     form_success:        'Demande envoyée ! Nous vous répondons sous 24h.',
+    form_error:          "Votre demande n'a pas pu être envoyée. Vos informations sont conservées : réessayez, ou écrivez-nous à <a href=\"mailto:info@northtech.ca\">info@northtech.ca</a>.",
 
     footer_tagline:      "Think Beyond. Design Excellence.",
     footer_col_services: 'Services',
@@ -334,6 +335,7 @@ const T = {
     form_submit:         'Send Request',
     form_note:           'Response guaranteed within 24 business hours',
     form_success:        "Request sent! We'll get back to you within 24h.",
+    form_error:          'Your request could not be sent. Your information is still in the form: try again, or email us at <a href="mailto:info@northtech.ca">info@northtech.ca</a>.',
 
     footer_tagline:      'Think Beyond. Design Excellence.',
     footer_col_services: 'Services',
@@ -611,9 +613,30 @@ function initFadeIn() {
 }
 
 /* === CONTACT FORM === */
+// Formspree address that receives the contact form, e.g. 'https://formspree.io/f/<form id>'.
+// While it is empty, nothing can be delivered and visitors see the error message.
+const CONTACT_FORM_ENDPOINT = '';
+const CONTACT_FORM_TIMEOUT_MS = 20000;
+
+async function sendContactForm(form) {
+  if (!CONTACT_FORM_ENDPOINT) throw new Error('CONTACT_FORM_ENDPOINT is not set in js/main.js');
+
+  const data = new FormData(form);
+  data.append('language', lang); // tells us which language to reply in
+
+  const response = await fetch(CONTACT_FORM_ENDPOINT, {
+    method: 'POST',
+    body: data,
+    headers: { Accept: 'application/json' },
+    signal: AbortSignal.timeout(CONTACT_FORM_TIMEOUT_MS),
+  });
+  if (!response.ok) throw new Error(`Form service answered ${response.status}`);
+}
+
 function initForm() {
   const form    = document.getElementById('contact-form');
   const success = document.getElementById('form-success');
+  const failure = document.getElementById('form-error');
   if (!form) return;
 
   // Remove error on user input
@@ -621,8 +644,10 @@ function initForm() {
     f.addEventListener('input', () => f.classList.remove('error'));
   });
 
-  form.addEventListener('submit', e => {
+  form.addEventListener('submit', async e => {
     e.preventDefault();
+    success.hidden = true;
+    failure.hidden = true;
     let valid = true;
 
     form.querySelectorAll('.error').forEach(f => f.classList.remove('error'));
@@ -645,15 +670,19 @@ function initForm() {
     btn.disabled = true;
     btn.style.opacity = '.65';
 
-    // Simulate async submit (replace with Formspree / API call)
-    setTimeout(() => {
+    let result = success;
+    try {
+      await sendContactForm(form);
       form.reset();
-      success.hidden = false;
-      success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      btn.disabled = false;
-      btn.style.opacity = '';
-      applyLang(lang); // re-translate button text
-    }, 900);
+    } catch (err) {
+      console.error('Contact form not sent:', err);
+      result = failure;
+    }
+
+    result.hidden = false;
+    result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    btn.disabled = false;
+    btn.style.opacity = '';
   });
 }
 
