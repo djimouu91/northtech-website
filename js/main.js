@@ -343,37 +343,14 @@ const T = {
   }
 };
 
-/* === PAGE TITLES === */
-const PAGE_TITLES = {
-  fr: 'NorthTech Engineering — Think Beyond. Design Excellence.',
-  en: 'NorthTech Engineering — Think Beyond. Design Excellence.',
-};
-
-/* === LANGUAGE SWITCHER === */
-const DEFAULT_LANG = 'fr';
-
-// Saved or requested languages we no longer support fall back to French
-function supportedLang(code) {
-  return Object.keys(T).includes(code) ? code : DEFAULT_LANG;
-}
-
-let lang = supportedLang(localStorage.getItem('nt_lang'));
+/* === LANGUAGE ===
+   Each language has its own page (/ and /en/), so the page sets the language.
+   en/index.html is generated: run "node tools/build.mjs" after editing T. */
+const lang = document.documentElement.lang === 'en' ? 'en' : 'fr';
 
 function applyLang(code) {
-  code = supportedLang(code);
-  lang = code;
-  localStorage.setItem('nt_lang', code);
-  const dict = T[code];
+  const dict = T[code] || T.fr;
   const year = new Date().getFullYear();
-
-  document.documentElement.lang = code;
-  document.title = PAGE_TITLES[code];
-
-  // Update all lang buttons
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.lang === code);
-    btn.setAttribute('aria-pressed', btn.dataset.lang === code ? 'true' : 'false');
-  });
 
   // Translate all [data-i18n] elements
   document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -953,16 +930,6 @@ function initModals() {
 /* === BOOT === */
 document.addEventListener('DOMContentLoaded', () => {
   applyLang(lang);
-
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      applyLang(btn.dataset.lang);
-      if (_currentService) {
-        var mc = document.getElementById('modal-content');
-        if (mc) mc.innerHTML = buildModalHTML(_currentService);
-      }
-    });
-  });
 
   initNav();
   initHeaderScroll();
