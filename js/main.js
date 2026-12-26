@@ -7,23 +7,15 @@ const T = {
   fr: {
     nav_services: 'Services',
     nav_about:    'À propos',
-    nav_markets:  'Marchés',
     nav_contact:  'Contact',
 
-    hero_tagline: 'Disponibilités ouvertes — Projets 2026',
     hero_badge:  'Ingénierie électrique certifiée',
-    hero_title:  "L'ingénierie électrique.<br><span class=\"shiny\">Think Beyond. Design Excellence.</span>",
-    hero_sub:    "Études de réseaux électriques conformes aux normes CSA Z462, NFPA 70E et IEEE 1584.<br>Canada · Québec · Ontario",
     hero_cta1:   'Parlons de votre projet',
     hero_cta2:   'Nos services',
 
-    stat_countries: 'Pays desservis',
-    stat_langs:     'Langues',
-    stat_conform:   'Conformité normative',
-    stat_speed:     'Livraison accélérée',
 
 
-    prob_tag:   'Vous vous reconnaissez ?',
+    prob_tag:   'Vous vous reconnaissez ?',
     prob_title: 'Les problèmes que nous résolvons',
     prob_desc:  "Si l'un de ces défis vous est familier, NorthTech est le bon partenaire pour y répondre.",
     prob1: "Réduire les risques d'arc flash dans vos installations industrielles",
@@ -32,9 +24,6 @@ const T = {
     prob4: 'Mettre à jour vos études électriques après des modifications du réseau',
     prob5: "Calculer les courants de court-circuit pour le bon dimensionnement de l'appareillage",
     prob6: "Diagnostiquer les perturbations de qualité de l'énergie électrique — harmoniques",
-    services_tag:   'Expertise',
-    services_title: 'Nos services spécialisés',
-    services_desc:  "Études complètes réalisées avec les logiciels de référence (ETAP, SKM Power Tools, PSCAD, EasyPower), conformes aux normes nord-américaines et internationales.",
 
     s1_title: 'Étude de court-circuit',
     s1_desc:  "Calcul des courants de défaut symétriques et asymétriques (méthode des impédances de séquence), vérification du pouvoir de coupure (Icu/Ics) des disjoncteurs, fusibles et switchgear — conforme IEEE Std 242 (Buff Book) et IEC 60909.",
@@ -51,63 +40,38 @@ const T = {
 
     s7_title: 'Collecte de données terrain',
     s7_desc:  "Inventaire des actifs électriques, relevé des plaques signalétiques et mesures sur site via outils numériques, pour alimenter vos études et schémas unifilaires.",
-    s7_tag1:  'Audit terrain',
-    s7_tag2:  "Inventaire d'actifs",
-    s7_tag3:  'Relevé numérique',
 
     s8_title: "Gestion des actifs électriques",
     s8_desc:  "Registre numérique de vos équipements (transformateurs, disjoncteurs, tableaux), suivi de leur état de santé, planification de la maintenance préventive et rapports de conformité — pour maximiser la durée de vie de votre infrastructure.",
-    s8_tag1:  'Registre numérique',
-    s8_tag2:  'Maintenance préventive',
-    s8_tag3:  "Rapports d'état",
 
     s9_title: "Étude GPR — Montée de potentiel de terre",
     s9_desc:  "Calcul de la montée de potentiel de terre (Ground Potential Rise) lors de défauts en sous-station — protection des personnes et des équipements de télécommunication selon IEEE Std 80 et CSA C22.3.",
-    s9_tag1:  'IEEE Std 80',
-    s9_tag2:  'Sous-stations HT',
-    s9_tag3:  'Sécurité du personnel',
 
     s10_title: "Étude de surtension transitoire",
     s10_desc:  "Simulation des surtensions de manœuvre et de foudre pour valider la coordination des parafoudres et la tenue diélectrique des équipements — conforme IEEE C62.41 et IEC 62271.",
-    s10_tag1:  'Surtension de manœuvre',
-    s10_tag2:  'Parafoudres',
-    s10_tag3:  'IEEE C62.41',
 
     badge_required: 'Obligation légale',
 
     about_tag:    'Notre différence',
-    about_title:  'Pourquoi choisir NorthTech ?',
+    about_title:  'Pourquoi choisir NorthTech ?',
     about1_title: 'Rigueur normative',
     about1_desc:  'Chaque étude respecte strictement les normes CSA, NFPA, IEEE et CEI en vigueur. Aucun compromis.',
     about2_title: 'Expertise terrain',
     about2_desc:  'Relevé terrain et études sous un même toit — aucune sous-traitance, données maîtrisées de bout en bout.',
     about3_title: 'Livraison rapide',
-    about3_desc:  "Workflows IA-augmentés avec ETAP, PSCAD et EasyPower : livraison 2× plus rapide que la moyenne du secteur, sans compromis sur la qualité.",
+    about3_desc:  "Workflows IA-augmentés avec ETAP, PSCAD et EasyPower : livraison 2× plus rapide que la moyenne du secteur, sans compromis sur la qualité.",
     about4_title: 'Bilingue FR · EN',
-    about4_desc:  "Unique au Québec : service complet en français et en anglais — pour les clients canadiens d'un bout à l'autre du pays.",
+    about4_desc:  "Unique au Québec : service complet en français et en anglais — pour les clients canadiens d'un bout à l'autre du pays.",
 
     gallery_tag:   'Sur le terrain',
     gallery_title: 'Notre expertise en infrastructure électrique',
     gallery_desc:  "De la sous-station à l'armoire de distribution, nous intervenons directement sur les équipements pour des relevés précis et des études fiables.",
-    gallery2_caption: 'Inspection et relevé terrain',
-    gallery3_caption: 'Programmation de relais de protection',
-    gallery4_caption: 'Conception et mise à jour des schémas unifilaires',
     gallery5_caption: "Réseaux de transport d'électricité",
-    gallery6_caption: 'Énergie commerciale et industrielle',
     gallery7_caption: "Études GPR — Sous-stations haute tension",
     gallery8_caption: "Inspection et gestion des actifs électriques",
 
     markets_tag:   'Couverture nationale',
-    markets_title: 'Notre territoire',
     markets_desc:  "NorthTech dessert le marché canadien d'un bout à l'autre du pays, avec une expertise locale et une connaissance approfondie des normes CSA.",
-    m1_country: 'Canada',         m1_sub: 'Québec · Ontario · Autres provinces',
-    m2_country: 'États-Unis',     m2_sub: 'USA — National',
-    m3_country: 'Algérie',        m3_sub: 'Afrique du Nord',
-    m1_clients: 'Industrie · Hydro-Québec · Mines · Construction · Municipalités',
-    m2_clients: 'Industriel · Data Centers · Fortune 500',
-    m3_clients: 'Sonatrach · Cimenteries · Mines',
-
-    comply_label: 'Normes maîtrisées',
 
     contact_tag:    'Contactez-nous',
     contact_title:  "Des services d'ingénierie électrique sur lesquels vous pouvez compter",
@@ -127,7 +91,7 @@ const T = {
     form_package:        'Forfait complet',
     pricing_tag:         'Tarification',
     pricing_title:       'Estimations de coûts — Marché canadien 2026',
-    pricing_desc:        'Le forfait arc flash complet inclut : relevé terrain, modélisation, court-circuit (IEEE/IEC), coordination (TCC), énergie incidente IEEE 1584-2018, SLD mis à jour et étiquettes réglementaires NFPA 70E / CSA Z462. Fourchette indicative ±15%.',
+    pricing_desc:        'Le forfait arc flash complet inclut : relevé terrain, modélisation, court-circuit (IEEE/IEC), coordination (TCC), énergie incidente IEEE 1584-2018, SLD mis à jour et étiquettes réglementaires NFPA 70E / CSA Z462. Fourchette indicative ±15%.',
     pricing_from:        'À partir de',
     pricing_cta:         'Obtenir un devis',
     pricing_quote:       'Devis personnalisé',
@@ -152,8 +116,8 @@ const T = {
     p_i6:                'Étiquettes arc flash (ANSI Z535.4)',
     p_i7:                'Rapport signé par ingénieur + 1 révision',
     pricing_note1:       'Taux de base ~$130 / nœud (marché Ontario 2026)',
-    pricing_note2:       'Mise à jour d\'étude existante : économie de ~30%',
-    pricing_note3:       'SLD existant et à jour : réduction de 25–30% du coût',
+    pricing_note2:       'Mise à jour d\'étude existante : économie de ~30%',
+    pricing_note3:       'SLD existant et à jour : réduction de 25–30% du coût',
     pricing_note4:       'Études individuelles — court-circuit, coordination ou SLD sur devis',
     form_message:        'Message / Description du projet',
     cta_consult_title:   'Consultation gratuite',
@@ -164,32 +128,171 @@ const T = {
     cta_quote_btn:       'Obtenir un devis',
     form_submit:         'Envoyer la demande',
     form_note:           'Réponse garantie sous 24h ouvrables',
-    form_success:        'Demande envoyée ! Nous vous répondons sous 24h.',
+    form_success:        'Demande envoyée ! Nous vous répondons sous 24h.',
 
     footer_tagline:      "Think Beyond. Design Excellence.",
     footer_col_services: 'Services',
     footer_col_markets:  'Marchés',
-    footer_copy:         '© 2025 NorthTech Engineering Inc. Tous droits réservés.',
+    footer_copy:         '© {year} NorthTech Engineering Inc. Tous droits réservés.',
     footer_legal:        'NorthTech Ingénierie Inc. (Québec) · northtech.ca',
+
+    hero_tagline: "Ingénierie électrique et services terrain · Canada",
+    hero_title: "Votre installation électrique, <em>en toute confiance.</em>",
+    hero_sub: "Nous étudions, vérifions et documentons vos installations pour qu'elles restent sécuritaires, conformes et fiables, année après année.",
+    nav_process: "Méthode",
+    nav_pricing: "Tarifs",
+    skip: "Aller au contenu",
+    fact1_n: "8",
+    fact1: "types d'études de réseau",
+    fact2_n: "6",
+    fact2: "services sur le terrain",
+    fact3_n: "24 h",
+    fact3: "ouvrables pour vous répondre",
+    fact4_n: "FR · EN",
+    fact4: "service complet en deux langues",
+    bd_title: "Ce que vous recevez",
+    bd_example: "Exemple illustratif",
+    bd_k1: "équipements modélisés",
+    bd_k2: "disjoncteur à remplacer",
+    bd_k3: "cal/cm² au maximum",
+    bd_list: "Correctifs classés par priorité",
+    bd_r1: "Remplacer le disjoncteur du panneau P-3",
+    bd_s1: "Urgent",
+    bd_r2: "Ajuster les réglages du disjoncteur principal",
+    bd_s2: "À planifier",
+    bd_r3: "Poser les étiquettes d'arc électrique",
+    bd_s3: "Prêt",
+    services_tag: "Services",
+    services_title: "Deux expertises, un même objectif : votre sécurité.",
+    services_desc: "Des études pour savoir où vous en êtes, et des interventions sur place pour y remédier. Chaque carte montre le type de résultat que vous recevez.",
+    fam1_title: "Étudier et concevoir",
+    fam1_desc: "Nos ingénieurs modélisent votre réseau et produisent les études dont vos équipes, vos assureurs et les autorités ont besoin.",
+    fam2_title: "Intervenir sur place",
+    fam2_desc: "Nous nous déplaçons pour relever, inspecter, entretenir et remettre en service vos équipements.",
+    fam_software: "Réalisé avec ETAP, SKM Power Tools, PSCAD et EasyPower. Les valeurs affichées sont des exemples illustratifs.",
+    more: "Voir le détail",
+    ask: "Demander cette étude",
+    s1_short: "Le courant maximal qu'un défaut peut atteindre, comparé à ce que vos équipements peuvent réellement interrompre.",
+    s2_short: "En cas de défaut, seul l'appareil le plus proche doit déclencher. Nous réglons vos protections pour garder le reste en service.",
+    s3_short: "Nous calculons l'énergie qu'un arc libérerait devant chaque équipement, puis fournissons les distances, les EPI requis et les étiquettes à poser.",
+    s4_short: "La carte à jour de votre installation, relevée sur place et livrée en DWG, PDF et SVG.",
+    s5_short: "Avant d'ajouter une charge ou un transformateur, vérifiez que la tension tient jusqu'au bout de la ligne.",
+    s6_short: "Variateurs et onduleurs déforment le courant. Nous mesurons, comparons aux limites IEEE 519 et proposons le bon filtre.",
+    s9_short: "Lors d'un défaut, le sol lui-même monte en tension. Nous vérifions que votre mise à la terre protège les personnes.",
+    s10_short: "Foudre et manœuvres créent des pointes de tension. Nous validons que vos parafoudres les arrêtent à temps.",
+    s7_short: "Plaques signalétiques, câbles, réglages : nous relevons l'état réel de votre installation, prêt à alimenter vos études.",
+    s8_short: "Un registre numérique de vos équipements, leur état et la prochaine intervention à prévoir.",
+    s11_title: "Maintenance préventive",
+    s11_desc: "Nettoyage, serrage des raccords et essais planifiés des disjoncteurs et transformateurs, pour prévenir les pannes plutôt que les subir.",
+    s12_title: "Thermographie infrarouge",
+    s12_desc: "Une caméra thermique repère les raccords qui surchauffent, sans interrompre vos activités.",
+    s13_title: "Mise en service et essais",
+    s13_desc: "Câblage vérifié et protections testées avant la première mise sous tension.",
+    s14_title: "Dépannage",
+    s14_desc: "Un déclenchement inexpliqué ? Nous trouvons la cause, sécurisons l'installation et proposons une solution durable.",
+    iec: "CEI 60909",
+    arc_s: "0,50 s",
+    arc_label: "Temps d'élimination du défaut",
+    arc_unit: "cal/cm² d'énergie incidente",
+    arc_hint: "Déplacez le curseur : à courant et distance constants, l'énergie est proportionnelle à la durée de l'arc. Exemple illustratif.",
+    arc_l0: "Sous le seuil de brûlure au 2<sup>e</sup> degré (1,2 cal/cm²)",
+    arc_l1: "Vêtements cotés arc d'au moins 8 cal/cm²",
+    arc_l2: "Vêtements cotés arc d'au moins 25 cal/cm²",
+    arc_l3: "Vêtements cotés arc d'au moins 40 cal/cm²",
+    arc_l4: "Au-delà de 40 cal/cm² : réduire l'énergie à la source",
+    a_eq: "Équipement",
+    a_state: "État",
+    a_next: "Prochaine étape",
+    a_1: "Transformateur T1",
+    a_2: "Disjoncteur principal",
+    a_3: "Panneau P-3",
+    a_ok: "Bon",
+    a_watch: "À surveiller",
+    a_fix: "À remplacer",
+    a_n1: "Analyse d'huile",
+    a_n2: "Essai de déclenchement",
+    a_n3: "Commande en cours",
+    n_2: "Puissance",
+    n_3: "Tension",
+    n_z: "5,75 %",
+    c_12: "1,2",
+    n_4: "Impédance",
+    n_done: "Relevé validé",
+    n_title: "Plaque signalétique · T1",
+    c_001: "0,01",
+    c_01: "0,1",
+    c_margin: "Marge de sélectivité",
+    c_feeder: "Départ",
+    c_main: "Principal",
+    c_ka: "Courant (kA)",
+    c_s: "Temps (s)",
+    c_b1: "Tableau 600 V",
+    c_b2: "CCM-1",
+    c_b3: "Panneau P-3",
+    c_rating: "Trait doré : pouvoir de coupure",
+    c_exceeds: "P-3 dépasse sa capacité : à remplacer",
+    c_t1: "T1 · 25 kV / 600 V",
+    c_src: "Source",
+    c_end: "Bout de ligne",
+    c_band: "Zone admissible ±5 %",
+    c_vpct: "Tension (%)",
+    c_hd: "Distorsion (%) par rang",
+    c_hl: "Trait doré : limite",
+    c_grid: "Grille de terre",
+    c_step: "Tension de pas",
+    c_pot: "Potentiel de surface",
+    c_bil: "Tenue de l'isolation",
+    c_noarr: "Sans parafoudre",
+    c_arr: "Avec parafoudre",
+    c_us: "Temps (µs)",
+    pr_tag: "Notre méthode",
+    pr_title: "De la première visite au rapport final, en quatre étapes.",
+    pr_desc: "Une étude fiable commence sur le terrain, pas dans un logiciel.",
+    pr1_t: "Collecte des données",
+    pr1_d: "Nous relevons plaques, câbles et réglages. Ce qui n'existe pas sur papier, nous allons le vérifier sur place.",
+    pr2_t: "Modélisation du réseau",
+    pr2_d: "Votre installation est reproduite dans un modèle de calcul pour tester des scénarios sans y toucher.",
+    pr3_t: "Exécution des analyses",
+    pr3_d: "Courants de défaut, calibres, sélectivité et énergie incidente. Un ingénieur révise chaque résultat.",
+    pr4_t: "Recommandations",
+    pr4_d: "Un rapport clair : constats, correctifs classés par priorité, réglages à appliquer et étiquettes à poser.",
+    sec1: "Postes de distribution",
+    sec2: "Sites industriels et miniers",
+    sec3: "Parcs éoliens et solaires",
+    sec4: "Réseaux municipaux",
+    sec5: "Sites éloignés et nordiques",
+    sec6: "Centres de données",
+    markets_title: "Partout où une installation doit rester sécuritaire et fiable.",
+    mk_norms: "Normes de référence",
+    nm1: "Sécurité en matière d'électricité au travail",
+    nm2: "Code canadien de l'électricité",
+    nm3: "Code de construction du Québec, électricité",
+    nm4: "Calcul de l'arc électrique",
+    nm5: "Sécurité électrique au travail",
+    nm6: "Courants de court-circuit",
+    nm7: "Limites harmoniques",
+    nm8: "Symboles des schémas",
+    faq_tag: "Questions fréquentes",
+    faq_title: "Ce qu'on nous demande le plus souvent.",
+    fq1: "Qu'est-ce qu'une étude de réseau électrique ?",
+    fa1: "C'est un portrait chiffré de votre installation. Nous la reproduisons dans un modèle, puis simulons un défaut, une surcharge ou un arc électrique. Vous savez si vos disjoncteurs peuvent interrompre un défaut, si un déclenchement restera limité à un seul secteur et quelle protection porter devant chaque panneau.",
+    fq2: "À quelle fréquence mettre à jour une étude d'arc électrique ?",
+    fa2: "Après tout changement important du réseau, et au moins tous les cinq ans. Une étude antérieure à IEEE 1584-2018 mérite d'être refaite.",
+    fq3: "Quelles informations faut-il fournir pour démarrer ?",
+    fa3: "Un schéma unifilaire, même ancien, les études précédentes et une liste de vos panneaux suffisent pour une première estimation. Si vous n'avez rien de tout cela, nous le relevons sur place.",
+    fq4: "Que contient le rapport final ?",
+    fa4: "Les constats, les correctifs classés par priorité, les réglages recommandés, le schéma unifilaire à jour et les étiquettes d'arc électrique, avec une ronde de révision incluse.",
   },
 
   en: {
     nav_services: 'Services',
     nav_about:    'About',
-    nav_markets:  'Markets',
     nav_contact:  'Contact',
 
-    hero_tagline: 'Now booking — 2026 projects',
     hero_badge: 'Certified electrical engineering',
-    hero_title: 'Electrical engineering.<br><span class="shiny">Think Beyond. Design Excellence.</span>',
-    hero_sub:   'Power system studies compliant with CSA Z462, NFPA 70E and IEEE 1584 standards.<br>Canada · Quebec · Ontario',
     hero_cta1:  "Let's Talk About Your Project",
     hero_cta2:  'Our Services',
 
-    stat_countries: 'Countries Served',
-    stat_langs:     'Languages',
-    stat_conform:   'Code Compliance',
-    stat_speed:     'Faster Delivery',
 
 
     prob_tag:   'Sound familiar?',
@@ -201,9 +304,6 @@ const T = {
     prob4: 'Update outdated electrical studies after system changes',
     prob5: 'Calculate short-circuit currents for proper equipment sizing',
     prob6: 'Diagnose power quality disturbances — harmonics',
-    services_tag:   'Expertise',
-    services_title: 'Our Specialized Services',
-    services_desc:  'Comprehensive studies performed with industry-leading software (ETAP, SKM Power Tools, PSCAD, EasyPower), fully compliant with North American and international standards.',
 
     s1_title: 'Short Circuit Study',
     s1_desc:  'Calculate maximum fault currents and verify equipment ratings (breakers, fuses, switchgear) per IEEE 1584 and IEC 60909.',
@@ -220,27 +320,15 @@ const T = {
 
     s7_title: 'Field Data Collection',
     s7_desc:  'On-site inventory of electrical assets, nameplate data collection, and field measurements via digital tools — feeding directly into your studies and single-line diagrams.',
-    s7_tag1:  'Field Audit',
-    s7_tag2:  'Asset Inventory',
-    s7_tag3:  'Digital Survey',
 
     s8_title: 'Electrical Asset Management',
     s8_desc:  'Digital registry of your electrical equipment (transformers, breakers, switchgear, panels), condition tracking, preventive maintenance scheduling, and compliance reporting — to maximize the lifespan of your infrastructure.',
-    s8_tag1:  'Digital Registry',
-    s8_tag2:  'Preventive Maintenance',
-    s8_tag3:  'Condition Reports',
 
     s9_title: 'GPR Study — Ground Potential Rise',
     s9_desc:  'Calculate ground potential rise during substation faults — protecting personnel and telecommunication equipment per IEEE Std 80 and CSA C22.3.',
-    s9_tag1:  'IEEE Std 80',
-    s9_tag2:  'HV Substations',
-    s9_tag3:  'Personnel Safety',
 
     s10_title: 'Transient Voltage Study',
     s10_desc:  'Simulate switching and lightning surges to validate surge arrester coordination and equipment dielectric withstand — compliant with IEEE C62.41 and IEC 62271.',
-    s10_tag1:  'Switching Surges',
-    s10_tag2:  'Surge Arresters',
-    s10_tag3:  'IEEE C62.41',
 
     badge_required: 'Legal requirement',
 
@@ -258,25 +346,12 @@ const T = {
     gallery_tag:   'In the Field',
     gallery_title: 'Hands-On Electrical Infrastructure Expertise',
     gallery_desc:  'From substations to switchgear rooms, we work directly with equipment to ensure accurate field data and reliable studies.',
-    gallery2_caption: 'Field Inspection & Survey',
-    gallery3_caption: 'Protection Relay Programming',
-    gallery4_caption: 'Single-Line Diagram Design & Updates',
     gallery5_caption: 'Power Transmission Networks',
-    gallery6_caption: 'Commercial & Industrial Energy',
     gallery7_caption: 'GPR Studies — High-Voltage Substations',
     gallery8_caption: 'Electrical Asset Inspection & Management',
 
     markets_tag:   'National Coverage',
-    markets_title: 'Our Territory',
     markets_desc:  'NorthTech serves the Canadian market from coast to coast, with local expertise and in-depth knowledge of CSA standards.',
-    m1_country: 'Canada',        m1_sub: 'Quebec · Ontario · Other provinces',
-    m2_country: 'United States', m2_sub: 'USA — Nationwide',
-    m3_country: 'Algeria',       m3_sub: 'North Africa',
-    m1_clients: 'Industry · Hydro-Québec · Mining · Construction · Municipalities',
-    m2_clients: 'Industrial · Data Centers · Fortune 500',
-    m3_clients: 'Sonatrach · Cement Plants · Mining',
-
-    comply_label: 'Standards mastered',
 
     contact_tag:    'Contact Us',
     contact_title:  "Electrical Engineering Services You Can Count On",
@@ -338,191 +413,172 @@ const T = {
     footer_tagline:      'Think Beyond. Design Excellence.',
     footer_col_services: 'Services',
     footer_col_markets:  'Markets',
-    footer_copy:         '© 2025 NorthTech Engineering Inc. All rights reserved.',
+    footer_copy:         '© {year} NorthTech Engineering Inc. All rights reserved.',
     footer_legal:        'NorthTech Ingénierie Inc. (Quebec) · northtech.ca',
-  },
 
-  ar: {
-    nav_services: 'الخدمات',
-    nav_about:    'من نحن',
-    nav_markets:  'الأسواق',
-    nav_contact:  'اتصل بنا',
-
-    hero_tagline: 'الحجز مفتوح — مشاريع 2026',
-    hero_badge: 'هندسة كهربائية معتمدة',
-    hero_title: 'هندسة كهربائية.<br><span class="shiny">دقة. احتراف.</span>',
-    hero_sub:   'دراسات منظومات الطاقة وفق معايير CSA Z462 و NFPA 70E و IEEE 1584.<br>كندا · كيبيك · أونتاريو',
-    hero_cta1:  'تحدث معنا عن مشروعك',
-    hero_cta2:  'خدماتنا',
-
-    stat_countries: 'دول نخدمها',
-    stat_langs:     'لغات',
-    stat_conform:   'مطابقة المعايير',
-    stat_speed:     'تسليم أسرع',
-
-
-    prob_tag:   'هل تواجه هذه التحديات؟',
-    prob_title: 'المشاكل التي نحلها',
-    prob_desc:  'إذا كان أيٌّ من هذه التحديات مألوفاً لديك، فإن NorthTech هو الشريك المناسب.',
-    prob1: 'تقليل مخاطر الانبهار الكهربائي (arc flash) في المنشآت الصناعية',
-    prob2: 'ضمان الامتثال لمعايير CSA Z462 و NFPA 70E و IEEE 1584',
-    prob3: 'تحسين تنسيق وانتقائية الحمايات الكهربائية',
-    prob4: 'تحديث الدراسات الكهربائية بعد التعديلات على الشبكة',
-    prob5: 'حساب تيارات القصر لتحديد مقاسات المعدات بدقة',
-    prob6: 'تشخيص اضطرابات جودة الطاقة الكهربائية — التوافقيات',
-    services_tag:   'خبرتنا',
-    services_title: 'خدماتنا المتخصصة',
-    services_desc:  'دراسات شاملة باستخدام برامج متخصصة (ETAP, SKM, PSCAD, EasyPower) ومطابقة للمعايير الأمريكية الشمالية والدولية.',
-
-    s1_title: 'دراسة قصر الدارة',
-    s1_desc:  'حساب تيارات العطل القصوى والتحقق من مواصفات الأجهزة (قواطع، مصهرات، لوحات توزيع) وفق IEEE 1584 و IEC 60909.',
-    s2_title: 'تنسيق أجهزة الحماية',
-    s2_desc:  'تحليل انتقائية الحماية لضمان الحد الأدنى من انقطاع التيار أثناء الأعطال الكهربائية.',
-    s3_title: 'دراسة قوس الكهرباء',
-    s3_desc:  'حساب طاقة الحادثة (cal/cm²) وحدود قوس الكهرباء وتحديد معدات الوقاية الشخصية وفق CSA Z462 و NFPA 70E.',
-    s4_title: 'مخططات أحادية الخط',
-    s4_desc:  'مسح ميداني وإنشاء مخططات SLD وفق ANSI/IEEE Std 315 بصيغ SVG و PDF و AutoCAD DWG.',
-    s5_title: 'تحليل تدفق الطاقة',
-    s5_desc:  'تحليل توزيع الطاقة الفعالة والتفاعلية عبر الشبكة لتحسين ملفات الجهد وعامل الطاقة.',
-    s6_title: 'تحليل التوافقيات',
-    s6_desc:  'تقييم التشويه التوافقي الكلي (THD) وتقديم توصيات التصفية وفق معيار IEEE 519.',
-
-    s7_title: 'جمع البيانات الميدانية',
-    s7_desc:  'جرد الأصول الكهربائية، تسجيل بيانات اللوحات التعريفية، وقياسات ميدانية باستخدام أدوات رقمية، لتغذية دراساتكم ومخططاتكم أحادية الخط مباشرة.',
-    s7_tag1:  'تدقيق ميداني',
-    s7_tag2:  'جرد الأصول',
-    s7_tag3:  'مسح رقمي',
-
-    badge_required: 'إلزامي قانونياً',
-
-    about_tag:    'ما يميزنا',
-    about_title:  'لماذا تختار NorthTech؟',
-    about1_title: 'صرامة المعايير',
-    about1_desc:  'كل دراسة تُنجز بدقة وفق معايير CSA و NFPA و IEEE و IEC السارية. لا تنازل.',
-    about2_title: 'خبرة ميدانية',
-    about2_desc:  'المسح الميداني والدراسات تحت سقف واحد — لا مقاولة من الباطن، بيانات محكومة من البداية للنهاية.',
-    about3_title: 'تسليم سريع',
-    about3_desc:  'سير عمل مدعومة بالذكاء الاصطناعي مع ETAP و PSCAD و EasyPower: تسليم أسرع بمرتين من متوسط الصناعة دون المساس بالجودة.',
-    about4_title: 'ثنائي FR · EN',
-    about4_desc:  'خدمة كاملة بالفرنسية والإنجليزية — لعملائنا الكنديين من المحيط إلى المحيط.',
-
-    gallery_tag:   'في الميدان',
-    gallery_title: 'خبرة ميدانية في البنية التحتية الكهربائية',
-    gallery_desc:  'من محطات التحويل إلى لوحات التوزيع، نعمل مباشرة على المعدات لضمان بيانات ميدانية دقيقة ودراسات موثوقة.',
-    gallery2_caption: 'الفحص والمسح الميداني',
-    gallery3_caption: 'برمجة مرحلات الحماية',
-    gallery4_caption: 'تصميم وتحديث المخططات أحادية الخط',
-    gallery5_caption: 'شبكات نقل الكهرباء',
-    gallery6_caption: 'الطاقة التجارية والصناعية',
-
-    markets_tag:   'تغطية وطنية',
-    markets_title: 'منطقتنا',
-    markets_desc:  'تخدم NorthTech السوق الكندي من المحيط إلى المحيط بخبرة محلية ومعرفة عميقة بمعايير CSA.',
-    m1_country: 'كندا',                  m1_sub: 'كيبيك · أونتاريو · سائر المقاطعات',
-    m2_country: 'الولايات المتحدة',      m2_sub: 'USA — على المستوى الوطني',
-    m3_country: 'الجزائر',               m3_sub: 'شمال أفريقيا',
-    m1_clients: 'الصناعة · هيدرو-كيبيك · التعدين · البناء · البلديات',
-    m2_clients: 'الصناعة · مراكز البيانات · Fortune 500',
-    m3_clients: 'سوناطراك · مصانع الإسمنت · المناجم',
-
-    comply_label: 'المعايير المتقنة',
-
-    contact_tag:    'تواصل معنا',
-    contact_title:  'خدمات هندسة كهربائية يمكنك الاعتماد عليها',
-    contact_desc:   'مهما كان مشروعك — دراسة، مسح ميداني، أو مخطط أحادي الخط — NorthTech هنا للإجابة على أسئلتك ومرافقتك في كل خطوة. تحدث مع مهندس اليوم.',
-    contact_remote: 'الخدمة عن بُعد متاحة',
-
-    form_name:           'الاسم الكامل *',
-    form_company:        'الشركة',
-    form_email:          'البريد الإلكتروني *',
-    form_country:        'البلد *',
-    form_country_ph:     '-- اختر --',
-    form_country_other:  'أخرى / Other',
-    form_service:        'الخدمة المطلوبة *',
-    form_service_ph:     '-- اختر خدمة --',
-    form_relay:          'برمجة مرحلات الحماية',
-    form_consult:        'استشارة تقنية',
-    form_package:        'الحزمة الكاملة',
-    pricing_tag:         'التسعير',
-    pricing_title:       'تقديرات التكاليف — السوق الكندي 2026',
-    pricing_desc:        'تشمل حزمة قوس الكهرباء الكاملة: مسح ميداني، نمذجة النظام، دراسة قصر الدائرة (IEEE/IEC)، تنسيق الحماية (TCC)، حساب الطاقة الحادثة وفق IEEE 1584-2018، مخطط SLD محدّث وملصقات NFPA 70E / CSA Z462. نطاق تقديري ±15%.',
-    pricing_from:        'ابتداءً من',
-    pricing_cta:         'احصل على عرض سعر',
-    pricing_quote:       'عرض سعر مخصص',
-    pricing_popular:     'الأكثر طلباً',
-    p1_tag:              'تجاري صغير',
-    p1_nodes:            '< 20 لوحة / عقدة',
-    p1_range:            '– 8k$',
-    p2_tag:              'صناعي متوسط',
-    p2_nodes:            '20 – 50 لوحة / عقدة',
-    p2_range:            '– 16k$',
-    p3_tag:              'صناعي كبير',
-    p3_nodes:            '50 – 100 لوحة / عقدة',
-    p3_range:            '– 25k$',
-    p4_tag:              'معقد / متعدد المواقع',
-    p4_nodes:            '100+ لوحة / عقدة',
-    p4_range:            'حتى 75k$+',
-    p_i1:                'مسح ميداني ونمذجة ETAP / SKM',
-    p_i2:                'دراسة قصر الدائرة (IEEE Std 242 / IEC 60909)',
-    p_i3:                'تنسيق الحماية — منحنيات TCC',
-    p_i4:                'حساب الطاقة الحادثة (IEEE 1584-2018)',
-    p_i5:                'مخطط SLD محدّث (AutoCAD DWG / PDF)',
-    p_i6:                'ملصقات قوس الكهرباء (ANSI Z535.4)',
-    p_i7:                'تقرير موقّع من مهندس + جولة مراجعة واحدة',
-    pricing_note1:       'السعر الأساسي ~$130 / عقدة (سوق أونتاريو 2026)',
-    pricing_note2:       'تحديث دراسة موجودة: توفير ~30% مقارنة بدراسة جديدة',
-    pricing_note3:       'مخطط SLD حديث ودقيق: خفض التكلفة بنسبة 25–30%',
-    pricing_note4:       'دراسات منفردة متاحة — قصر دائرة، تنسيق حماية، أو SLD عند الطلب',
-    form_message:        'الرسالة / وصف المشروع',
-    cta_consult_title:   'استشارة مجانية',
-    cta_consult_desc:    'تحدث مع مهندس NorthTech حول مشروعك — بدون تكلفة أو التزام. رد مضمون خلال 24 ساعة عمل.',
-    cta_consult_btn:     'طلب استشارة مجانية',
-    cta_quote_title:     'طلب عرض سعر',
-    cta_quote_desc:      'احصل على تقدير مخصص بناءً على معداتك وحجم شبكتك والمعايير المطبقة في قطاعك.',
-    cta_quote_btn:       'احصل على عرض سعر',
-    form_submit:         'إرسال الطلب',
-    form_note:           'رد مضمون خلال 24 ساعة عمل',
-    form_success:        'تم إرسال الطلب! سنرد عليك خلال 24 ساعة.',
-
-    footer_tagline:      'هندسة كهربائية. دقة. احتراف.',
-    footer_col_services: 'الخدمات',
-    footer_col_markets:  'الأسواق',
-    footer_copy:         '© 2025 NorthTech Engineering Inc. جميع الحقوق محفوظة.',
-    footer_legal:        'NorthTech Ingénierie Inc. (Québec) · northtech.ca',
+    hero_tagline: "Electrical engineering and field services · Canada",
+    hero_title: "Your electrical installation, <em>with full confidence.</em>",
+    hero_sub: "We study, verify and document your installations so they stay safe, compliant and reliable, year after year.",
+    nav_process: "Process",
+    nav_pricing: "Pricing",
+    skip: "Skip to content",
+    fact1_n: "8",
+    fact1: "types of power system studies",
+    fact2_n: "6",
+    fact2: "field services",
+    fact3_n: "24 h",
+    fact3: "business-hour response",
+    fact4_n: "FR · EN",
+    fact4: "full service in both languages",
+    bd_title: "What you receive",
+    bd_example: "Illustrative example",
+    bd_k1: "devices modelled",
+    bd_k2: "breaker to replace",
+    bd_k3: "cal/cm² maximum",
+    bd_list: "Fixes ranked by priority",
+    bd_r1: "Replace the breaker in panel P-3",
+    bd_s1: "Urgent",
+    bd_r2: "Adjust the main breaker settings",
+    bd_s2: "To schedule",
+    bd_r3: "Apply the arc flash labels",
+    bd_s3: "Ready",
+    services_tag: "Services",
+    services_title: "Two areas of expertise, one goal: your safety.",
+    services_desc: "Studies that show where you stand, and on-site work to act on it. Each card shows the kind of result you receive.",
+    fam1_title: "Study and design",
+    fam1_desc: "Our engineers model your network and produce the studies your teams, insurers and authorities need.",
+    fam2_title: "Work on site",
+    fam2_desc: "We come to you to survey, inspect, maintain and commission your equipment.",
+    fam_software: "Performed with ETAP, SKM Power Tools, PSCAD and EasyPower. Values shown are illustrative examples.",
+    more: "See details",
+    ask: "Request this study",
+    s1_short: "The highest current a fault can reach, compared with what your equipment can actually interrupt.",
+    s2_short: "During a fault, only the closest device should trip. We set your protection so everything else stays on.",
+    s3_short: "We calculate the energy an arc would release at each piece of equipment, then provide distances, required PPE and labels.",
+    s4_short: "The up-to-date map of your installation, surveyed on site and delivered in DWG, PDF and SVG.",
+    s5_short: "Before adding a load or a transformer, check that voltage holds to the end of the line.",
+    s6_short: "Drives and inverters distort current. We measure, compare against IEEE 519 limits and recommend the right filter.",
+    s9_short: "During a fault, the ground itself rises in voltage. We verify that your grounding protects people.",
+    s10_short: "Lightning and switching create voltage spikes. We verify that your arresters stop them in time.",
+    s7_short: "Nameplates, cables, settings: we record the real state of your installation, ready to feed your studies.",
+    s8_short: "A digital registry of your equipment, its condition and the next job to plan.",
+    s11_title: "Preventive maintenance",
+    s11_desc: "Cleaning, connection tightening and scheduled testing of breakers and transformers, to prevent failures rather than suffer them.",
+    s12_title: "Infrared thermography",
+    s12_desc: "A thermal camera finds overheating connections without interrupting your operations.",
+    s13_title: "Commissioning and testing",
+    s13_desc: "Wiring verified and protection tested before first energization.",
+    s14_title: "Troubleshooting",
+    s14_desc: "Unexplained trip? We find the cause, make the installation safe and propose a lasting fix.",
+    iec: "IEC 60909",
+    arc_s: "0.50 s",
+    arc_label: "Fault clearing time",
+    arc_unit: "cal/cm² of incident energy",
+    arc_hint: "Move the slider: at constant current and distance, energy is proportional to arc duration. Illustrative example.",
+    arc_l0: "Below the second-degree burn threshold (1.2 cal/cm²)",
+    arc_l1: "Arc-rated clothing of at least 8 cal/cm²",
+    arc_l2: "Arc-rated clothing of at least 25 cal/cm²",
+    arc_l3: "Arc-rated clothing of at least 40 cal/cm²",
+    arc_l4: "Above 40 cal/cm²: reduce the energy at the source",
+    a_eq: "Equipment",
+    a_state: "Condition",
+    a_next: "Next step",
+    a_1: "Transformer T1",
+    a_2: "Main breaker",
+    a_3: "Panel P-3",
+    a_ok: "Good",
+    a_watch: "Watch",
+    a_fix: "Replace",
+    a_n1: "Oil analysis",
+    a_n2: "Trip test",
+    a_n3: "On order",
+    n_2: "Rating",
+    n_3: "Voltage",
+    n_z: "5.75%",
+    c_12: "1.2",
+    n_4: "Impedance",
+    n_done: "Survey verified",
+    n_title: "Nameplate · T1",
+    c_001: "0.01",
+    c_01: "0.1",
+    c_margin: "Selectivity margin",
+    c_feeder: "Feeder",
+    c_main: "Main",
+    c_ka: "Current (kA)",
+    c_s: "Time (s)",
+    c_b1: "600 V board",
+    c_b2: "MCC-1",
+    c_b3: "Panel P-3",
+    c_rating: "Gold line: interrupting rating",
+    c_exceeds: "P-3 exceeds its rating: replace",
+    c_t1: "T1 · 25 kV / 600 V",
+    c_src: "Source",
+    c_end: "End of line",
+    c_band: "Acceptable range ±5%",
+    c_vpct: "Voltage (%)",
+    c_hd: "Distortion (%) by order",
+    c_hl: "Gold line: limit",
+    c_grid: "Grounding grid",
+    c_step: "Step voltage",
+    c_pot: "Surface potential",
+    c_bil: "Insulation withstand",
+    c_noarr: "Without arrester",
+    c_arr: "With arrester",
+    c_us: "Time (µs)",
+    pr_tag: "Our process",
+    pr_title: "From first visit to final report, in four steps.",
+    pr_desc: "A reliable study starts on site, not in software.",
+    pr1_t: "Data collection",
+    pr1_d: "We record nameplates, cables and settings. What isn't on paper, we verify on site.",
+    pr2_t: "Network modelling",
+    pr2_d: "Your installation is reproduced in a calculation model, to test scenarios without touching it.",
+    pr3_t: "Analysis",
+    pr3_d: "Fault currents, ratings, selectivity and incident energy. An engineer reviews every result.",
+    pr4_t: "Recommendations",
+    pr4_d: "A clear report: findings, fixes ranked by priority, settings to apply and labels to post.",
+    sec1: "Distribution substations",
+    sec2: "Industrial and mining sites",
+    sec3: "Wind and solar farms",
+    sec4: "Municipal networks",
+    sec5: "Remote and northern sites",
+    sec6: "Data centres",
+    markets_title: "Wherever an installation must stay safe and reliable.",
+    mk_norms: "Reference standards",
+    nm1: "Workplace electrical safety",
+    nm2: "Canadian Electrical Code",
+    nm3: "Quebec Construction Code, electricity",
+    nm4: "Arc flash calculation",
+    nm5: "Workplace electrical safety (US)",
+    nm6: "Short-circuit currents",
+    nm7: "Harmonic limits",
+    nm8: "Diagram symbols",
+    faq_tag: "Frequently asked questions",
+    faq_title: "What people ask us most.",
+    fq1: "What is a power system study?",
+    fa1: "It is a portrait of your installation in numbers. We reproduce it in a model, then simulate a fault, an overload or an arc flash. You learn whether your breakers can interrupt a fault, whether a trip stays confined to one area, and what protection to wear at each panel.",
+    fq2: "How often should an arc flash study be updated?",
+    fa2: "After any significant system change, and at least every five years. A study that predates IEEE 1584-2018 should be redone.",
+    fq3: "What do you need from us to get started?",
+    fa3: "A single-line diagram, even an old one, any earlier studies and a list of your panels are enough for a first estimate. If you have none of these, we survey them on site.",
+    fq4: "What does the final report contain?",
+    fa4: "Findings, fixes ranked by priority, recommended settings, an updated single-line diagram and arc flash labels, with one revision round included.",
   }
 };
 
-/* === PAGE TITLES === */
-const PAGE_TITLES = {
-  fr: 'NorthTech Engineering — Think Beyond. Design Excellence.',
-  en: 'NorthTech Engineering — Think Beyond. Design Excellence.',
-  ar: 'NorthTech Engineering — دراسات كهربائية متخصصة',
-};
-
-/* === LANGUAGE SWITCHER === */
-let lang = localStorage.getItem('nt_lang') || 'fr';
+/* === LANGUAGE ===
+   Each language has its own page (/ and /en/), so the page sets the language.
+   en/index.html is generated: run "node tools/build.mjs" after editing T. */
+const lang = document.documentElement.lang === 'en' ? 'en' : 'fr';
 
 function applyLang(code) {
-  lang = code;
-  localStorage.setItem('nt_lang', code);
   const dict = T[code] || T.fr;
-
-  document.documentElement.lang = code;
-  document.title = PAGE_TITLES[code] || PAGE_TITLES.fr;
-  document.body.classList.toggle('rtl', code === 'ar');
-  document.documentElement.dir = code === 'ar' ? 'rtl' : 'ltr';
-
-  // Update all lang buttons
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.lang === code);
-    btn.setAttribute('aria-pressed', btn.dataset.lang === code ? 'true' : 'false');
-  });
+  const year = new Date().getFullYear();
 
   // Translate all [data-i18n] elements
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.dataset.i18n;
-    const val = dict[key];
-    if (val === undefined) return;
+    if (dict[key] === undefined) return;
+    const val = dict[key].replace('{year}', year);
 
     const tag = el.tagName;
     if (tag === 'INPUT' || tag === 'TEXTAREA') {
@@ -593,21 +649,61 @@ function initActiveNav() {
   window.addEventListener('scroll', onScroll, { passive: true });
 }
 
-/* === SCROLL ANIMATIONS (IntersectionObserver) === */
-function initFadeIn() {
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      const el = entry.target;
-      // Stagger siblings inside the same grid parent
-      const siblings = [...el.parentElement.querySelectorAll('.fade-in')];
-      const idx = siblings.indexOf(el);
-      setTimeout(() => el.classList.add('visible'), idx * 90);
-      observer.unobserve(el);
-    });
-  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+/* === ARC FLASH EXAMPLE ===
+   At constant current and working distance, incident energy grows in proportion
+   to arc duration. The rate below is an example, not a study result. */
+const ARC_CAL_PER_SECOND = 24;
+const ARC_LEVELS = [1.2, 8, 25, 40]; // cal/cm²
 
-  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+function initArcExample() {
+  const slider = document.getElementById('arc-time');
+  if (!slider) return;
+  const number = (value, digits) => value.toLocaleString(lang === 'fr' ? 'fr-CA' : 'en-CA',
+    { minimumFractionDigits: digits, maximumFractionDigits: digits });
+
+  const update = () => {
+    const seconds = Number(slider.value);
+    const energy = Math.round(seconds * ARC_CAL_PER_SECOND * 100) / 100;
+    const passed = ARC_LEVELS.filter(limit => energy > limit).length;
+    // Five equal bands on the scale: place the marker inside its band.
+    const low = passed ? ARC_LEVELS[passed - 1] : 0;
+    const high = ARC_LEVELS[passed] ?? 2 * ARC_CAL_PER_SECOND;
+    const position = (passed + (energy - low) / (high - low)) * 20;
+
+    document.getElementById('arc-energy').textContent = number(energy, energy < 10 ? 1 : 0);
+    document.getElementById('arc-seconds').textContent = `${number(seconds, 2)} s`;
+    document.getElementById('arc-marker').style.left = `${position}%`;
+    const level = document.getElementById('arc-level');
+    if (level.dataset.level !== String(passed)) {
+      level.dataset.level = passed;
+      level.innerHTML = T[lang][`arc_l${passed}`];
+    }
+    slider.setAttribute('aria-valuetext', `${number(seconds, 2)} s`);
+  };
+  slider.addEventListener('input', update);
+  update();
+}
+
+/* === SERVICE REQUESTS ===
+   A request button opens the contact form with its service already selected. */
+const SERVICE_OPTIONS = {
+  s1: 'short-circuit', s2: 'coordination', s3: 'arc-flash', s4: 'sld', s5: 'load-flow',
+  s6: 'harmonics', s7: 'data-collection', s8: 'asset-management', s9: 'gpr',
+  s10: 'transient-voltage', s11: 'maintenance', s12: 'thermography',
+  s13: 'commissioning', s14: 'troubleshooting',
+};
+
+function selectService(serviceKey) {
+  const select = document.getElementById('f-service');
+  if (!select || !SERVICE_OPTIONS[serviceKey]) return;
+  select.value = SERVICE_OPTIONS[serviceKey];
+  select.classList.remove('error');
+}
+
+function initRequestLinks() {
+  document.querySelectorAll('[data-request]').forEach(link => {
+    link.addEventListener('click', () => selectService(link.dataset.request));
+  });
 }
 
 /* === CONTACT FORM === */
@@ -661,7 +757,7 @@ function initForm() {
 /* ============================================================
    SERVICE DETAIL MODALS
    ============================================================ */
-var _currentService = null;
+var _modalOpener = null; // gets the focus back when the window closes
 
 var MODALS = {
   fr: {
@@ -827,6 +923,70 @@ var MODALS = {
       ],
       tags: ["IEEE C62.41","IEC 62271","ATP/EMTP","Parafoudres","Onde de choc"],
       cta: "Demander une étude"
+    },
+    s11: {
+      title: "Maintenance préventive",
+      subtitle: "Inspection · Essais · Suivi",
+      badge: null,
+      overview: "Des inspections et des essais planifiés pour prolonger la vie de vos équipements et prévenir les pannes coûteuses.",
+      faq: [
+        { q: "Que comprend une visite ?",
+          a: "Nettoyage, vérification du serrage des raccords, inspection et essais des disjoncteurs et des transformateurs, selon le programme convenu avec vous." },
+        { q: "Faut-il arrêter les activités ?",
+          a: "Certains essais exigent une mise hors tension. Nous les planifions avec vous pour limiter les interruptions." },
+        { q: "Que recevez-vous ensuite ?",
+          a: "Un rapport sur l'état de chaque équipement et la liste des interventions à prévoir, par priorité." }
+      ],
+      tags: ["Disjoncteurs", "Transformateurs", "Raccords", "Rapport d'état"],
+      cta: "Planifier un entretien"
+    },
+    s12: {
+      title: "Thermographie infrarouge",
+      subtitle: "Inspection thermique · Équipements en charge",
+      badge: null,
+      overview: "Repérage des raccords qui surchauffent et des anomalies invisibles à l'œil nu, pendant que votre installation fonctionne.",
+      faq: [
+        { q: "Pourquoi inspecter sous charge ?",
+          a: "Un raccord desserré chauffe seulement quand le courant y circule. L'inspection se fait donc pendant l'exploitation normale." },
+        { q: "Que révèle une image thermique ?",
+          a: "Une phase nettement plus chaude que les autres signale souvent un raccord desserré, une surcharge ou un déséquilibre." },
+        { q: "Que recevez-vous ensuite ?",
+          a: "Des images annotées et une liste de priorités d'intervention." }
+      ],
+      tags: ["Raccords", "Surcharge", "Déséquilibre", "Images annotées"],
+      cta: "Planifier une inspection"
+    },
+    s13: {
+      title: "Mise en service et essais d'acceptation",
+      subtitle: "Câblage · Protections · Fonctionnement",
+      badge: null,
+      overview: "Vérification complète des équipements avant la première mise sous tension, pour prendre possession d'une installation prouvée et documentée.",
+      faq: [
+        { q: "Que vérifiez-vous ?",
+          a: "Le câblage, le réglage et l'essai des protections, puis le fonctionnement de chaque équipement." },
+        { q: "Quand nous appeler ?",
+          a: "Dès la planification des travaux, pour prévoir les essais avant la date de mise sous tension." },
+        { q: "Que recevez-vous ensuite ?",
+          a: "Les rapports d'essais et les réglages en place, prêts pour votre dossier d'exploitation." }
+      ],
+      tags: ["Essais d'acceptation", "Réglage relais", "Câblage", "Documentation"],
+      cta: "Planifier une mise en service"
+    },
+    s14: {
+      title: "Dépannage",
+      subtitle: "Diagnostic · Sécurisation · Solution",
+      badge: null,
+      overview: "Un déclenchement inexpliqué ou un équipement qui refuse de démarrer : nous cherchons la cause avant de proposer la réparation.",
+      faq: [
+        { q: "Comment se déroule une intervention ?",
+          a: "Nous sécurisons l'installation, diagnostiquons la cause, puis effectuons la réparation ou proposons la solution la plus durable." },
+        { q: "Quelles informations préparer ?",
+          a: "L'heure du déclenchement, l'appareil touché, les changements récents et, si possible, le schéma unifilaire." },
+        { q: "Et si le problème revient ?",
+          a: "Un déclenchement répété révèle souvent un réglage ou une coordination à revoir. Une étude ciblée permet de le confirmer." }
+      ],
+      tags: ["Diagnostic", "Déclenchements", "Réparation", "Coordination"],
+      cta: "Demander un dépannage"
     }
   },
 
@@ -993,6 +1153,70 @@ var MODALS = {
       ],
       tags: ["IEEE C62.41","IEC 62271","ATP/EMTP","Surge Arresters","Impulse Wave"],
       cta: "Request a Study"
+    },
+    s11: {
+      title: "Preventive Maintenance",
+      subtitle: "Inspection · Testing · Follow-up",
+      badge: null,
+      overview: "Planned inspections and tests that extend equipment life and prevent costly failures.",
+      faq: [
+        { q: "What does a visit include?",
+          a: "Cleaning, connection tightness checks, and inspection and testing of breakers and transformers, following the program agreed with you." },
+        { q: "Do operations have to stop?",
+          a: "Some tests require de-energizing equipment. We schedule them with you to limit interruptions." },
+        { q: "What do you receive afterwards?",
+          a: "A report on the condition of each piece of equipment and a prioritized list of work to plan." }
+      ],
+      tags: ["Breakers", "Transformers", "Connections", "Condition Report"],
+      cta: "Schedule Maintenance"
+    },
+    s12: {
+      title: "Infrared Thermography",
+      subtitle: "Thermal inspection · Equipment under load",
+      badge: null,
+      overview: "Finding overheating connections and faults invisible to the naked eye while your installation keeps running.",
+      faq: [
+        { q: "Why inspect under load?",
+          a: "A loose connection only heats up when current flows through it, so the inspection takes place during normal operation." },
+        { q: "What does a thermal image reveal?",
+          a: "One phase much hotter than the others often points to a loose connection, an overload or an imbalance." },
+        { q: "What do you receive afterwards?",
+          a: "Annotated images and a prioritized list of repairs." }
+      ],
+      tags: ["Connections", "Overload", "Imbalance", "Annotated Images"],
+      cta: "Schedule an Inspection"
+    },
+    s13: {
+      title: "Commissioning and Acceptance Testing",
+      subtitle: "Wiring · Protection · Operation",
+      badge: null,
+      overview: "Complete verification of equipment before first energization, so you take over an installation that is proven and documented.",
+      faq: [
+        { q: "What do you verify?",
+          a: "Wiring, protection settings and tests, then the operation of each piece of equipment." },
+        { q: "When should you call us?",
+          a: "As soon as work is being planned, so testing is scheduled before the energization date." },
+        { q: "What do you receive afterwards?",
+          a: "Test reports and as-left settings, ready for your operating records." }
+      ],
+      tags: ["Acceptance Tests", "Relay Settings", "Wiring", "Documentation"],
+      cta: "Schedule Commissioning"
+    },
+    s14: {
+      title: "Troubleshooting",
+      subtitle: "Diagnosis · Safety · Solution",
+      badge: null,
+      overview: "An unexplained trip or equipment that won't start: we look for the cause before proposing the repair.",
+      faq: [
+        { q: "How does a call-out work?",
+          a: "We make the installation safe, diagnose the cause, then repair it or propose the most lasting solution." },
+        { q: "What information should you prepare?",
+          a: "The time of the trip, the device involved, recent changes and, if possible, the single-line diagram." },
+        { q: "What if the problem comes back?",
+          a: "Repeated trips often point to settings or coordination that need review. A targeted study can confirm it." }
+      ],
+      tags: ["Diagnosis", "Nuisance Trips", "Repair", "Coordination"],
+      cta: "Request Troubleshooting"
     }
   }
 };
@@ -1057,7 +1281,7 @@ function buildModalHTML(serviceKey) {
 }
 
 function openModal(serviceKey) {
-  _currentService = serviceKey;
+  _modalOpener = document.activeElement;
   var content = document.getElementById('modal-content');
   if (content) content.innerHTML = buildModalHTML(serviceKey);
   var overlay = document.getElementById('modal-overlay');
@@ -1066,16 +1290,23 @@ function openModal(serviceKey) {
   overlay.removeAttribute('aria-hidden');
   document.body.style.overflow = 'hidden';
   var ctaBtn = document.getElementById('modal-cta-btn');
-  if (ctaBtn) ctaBtn.addEventListener('click', closeModal);
+  if (ctaBtn) ctaBtn.addEventListener('click', function() {
+    selectService(serviceKey);
+    _modalOpener = null; // focus follows the link to the form
+    closeModal();
+  });
+  document.getElementById('modal-box').scrollTop = 0;
+  document.getElementById('modal-close').focus();
 }
 
 function closeModal() {
-  _currentService = null;
   var overlay = document.getElementById('modal-overlay');
   if (!overlay) return;
   overlay.classList.remove('is-open');
   overlay.setAttribute('aria-hidden', 'true');
   document.body.style.overflow = '';
+  if (_modalOpener) _modalOpener.focus();
+  _modalOpener = null;
 }
 
 function initModals() {
@@ -1084,12 +1315,21 @@ function initModals() {
   if (!overlay) return;
   overlay.addEventListener('click', function(e) { if (e.target === overlay) closeModal(); });
   if (closeBtn) closeBtn.addEventListener('click', closeModal);
-  document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeModal(); });
-  document.querySelectorAll('[data-service]').forEach(function(card) {
-    card.addEventListener('click', function() { openModal(card.dataset.service); });
-    card.addEventListener('keydown', function(e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(card.dataset.service); }
-    });
+  document.addEventListener('keydown', function(e) {
+    if (!overlay.classList.contains('is-open')) return;
+    if (e.key === 'Escape') closeModal();
+    if (e.key === 'Tab') {
+      // Keep the focus inside the window: close button and request link
+      var stops = overlay.querySelectorAll('button, a[href]');
+      var edge = e.shiftKey ? stops[0] : stops[stops.length - 1];
+      if (document.activeElement === edge) {
+        e.preventDefault();
+        (e.shiftKey ? stops[stops.length - 1] : stops[0]).focus();
+      }
+    }
+  });
+  document.querySelectorAll('[data-service]').forEach(function(button) {
+    button.addEventListener('click', function() { openModal(button.dataset.service); });
   });
 }
 
@@ -1097,20 +1337,11 @@ function initModals() {
 document.addEventListener('DOMContentLoaded', () => {
   applyLang(lang);
 
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      applyLang(btn.dataset.lang);
-      if (_currentService) {
-        var mc = document.getElementById('modal-content');
-        if (mc) mc.innerHTML = buildModalHTML(_currentService);
-      }
-    });
-  });
-
   initNav();
   initHeaderScroll();
   initActiveNav();
-  initFadeIn();
+  initArcExample();
+  initRequestLinks();
   initForm();
   initModals();
 });
