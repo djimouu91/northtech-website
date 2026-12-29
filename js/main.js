@@ -709,9 +709,9 @@ function initRequestLinks() {
 }
 
 /* === CONTACT FORM === */
-// Formspree address that receives the contact form, e.g. 'https://formspree.io/f/<form id>'.
-// While it is empty, nothing can be delivered and visitors see the error message.
-const CONTACT_FORM_ENDPOINT = '';
+// Formspree address that receives the contact form (form "NorthTech - Contact").
+// If it is emptied, nothing can be delivered and visitors see the error message.
+const CONTACT_FORM_ENDPOINT = 'https://formspree.io/f/mvkrlloa';
 const CONTACT_FORM_TIMEOUT_MS = 20000;
 
 async function sendContactForm(form) {
