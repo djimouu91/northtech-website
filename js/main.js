@@ -151,18 +151,14 @@ const T = {
     fact3: "ouvrables pour vous répondre",
     fact4_n: "FR · EN",
     fact4: "service complet en deux langues",
-    bd_title: "Ce que vous recevez",
-    bd_example: "Exemple illustratif",
-    bd_k1: "équipements modélisés",
-    bd_k2: "disjoncteur à remplacer",
-    bd_k3: "cal/cm² au maximum",
-    bd_list: "Correctifs classés par priorité",
-    bd_r1: "Remplacer le disjoncteur du panneau P-3",
-    bd_s1: "Urgent",
-    bd_r2: "Ajuster les réglages du disjoncteur principal",
-    bd_s2: "À planifier",
-    bd_r3: "Poser les étiquettes d'arc électrique",
-    bd_s3: "Prêt",
+    hs1_t: "Études d'arc électrique",
+    hs1_d: "L'énergie en jeu, les EPI requis et les étiquettes à poser.",
+    hs2_t: "Schémas unifilaires",
+    hs2_d: "Le plan à jour de votre installation, livré en DWG et PDF.",
+    hs3_t: "Relevés sur le terrain",
+    hs3_d: "Nous vérifions sur place l'état réel de vos équipements.",
+    hs4_t: "Études de réseau",
+    hs4_d: "Court-circuit, coordination des protections et harmoniques.",
     services_tag: "Services",
     services_title: "Deux expertises, un même objectif : votre sécurité.",
     services_desc: "Des études pour savoir où vous en êtes, et des interventions sur place pour y remédier. Chaque carte montre le type de résultat que vous recevez.",
@@ -432,18 +428,14 @@ const T = {
     fact3: "business-hour response",
     fact4_n: "FR · EN",
     fact4: "full service in both languages",
-    bd_title: "What you receive",
-    bd_example: "Illustrative example",
-    bd_k1: "devices modelled",
-    bd_k2: "breaker to replace",
-    bd_k3: "cal/cm² maximum",
-    bd_list: "Fixes ranked by priority",
-    bd_r1: "Replace the breaker in panel P-3",
-    bd_s1: "Urgent",
-    bd_r2: "Adjust the main breaker settings",
-    bd_s2: "To schedule",
-    bd_r3: "Apply the arc flash labels",
-    bd_s3: "Ready",
+    hs1_t: "Arc flash studies",
+    hs1_d: "The energy involved, the PPE required and the labels to apply.",
+    hs2_t: "Single-line diagrams",
+    hs2_d: "An up-to-date drawing of your installation, delivered in DWG and PDF.",
+    hs3_t: "Field surveys",
+    hs3_d: "We check the real condition of your equipment on site.",
+    hs4_t: "Power system studies",
+    hs4_d: "Short circuit, protection coordination and harmonics.",
     services_tag: "Services",
     services_title: "Two areas of expertise, one goal: your safety.",
     services_desc: "Studies that show where you stand, and on-site work to act on it. Each card shows the kind of result you receive.",
@@ -656,6 +648,57 @@ function initActiveNav() {
    to arc duration. The rate below is an example, not a study result. */
 const ARC_CAL_PER_SECOND = 24;
 const ARC_LEVELS = [1.2, 8, 25, 40]; // cal/cm²
+
+// ─── HERO IMAGE REEL ──────────────────────────────────────────────────
+// The track is a native horizontal scroller, so swiping works without this.
+// Here we add the dots, the automatic advance and the pause button.
+const REEL_DELAY = 5000;
+
+function initReel() {
+  const reel = document.querySelector('.reel');
+  if (!reel) return;
+  const track = reel.querySelector('.reel__track');
+  const slides = [...track.children];
+  const dots = [...reel.querySelectorAll('.reel__dot')];
+  const pause = reel.querySelector('.reel__pause');
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let paused = calm.matches;
+  let held = false; // pointer or keyboard focus is on the reel
+  let visible = true;
+  let timer;
+
+  const current = () => Math.round(track.scrollLeft / track.clientWidth);
+  const show = i => track.scrollTo({
+    left: slides[i].offsetLeft,
+    behavior: calm.matches ? 'auto' : 'smooth',
+  });
+
+  function schedule() {
+    clearTimeout(timer);
+    if (paused || held || !visible || document.hidden) return;
+    timer = setTimeout(() => show((current() + 1) % slides.length), REEL_DELAY);
+  }
+  function refresh() {
+    const now = current();
+    dots.forEach((dot, i) => dot.setAttribute('aria-current', i === now));
+    pause.setAttribute('aria-pressed', paused);
+    schedule();
+  }
+  const hold = value => () => { held = value; schedule(); };
+
+  dots.forEach((dot, i) => dot.addEventListener('click', () => show(i)));
+  pause.addEventListener('click', () => { paused = !paused; refresh(); });
+  track.addEventListener('scroll', refresh, { passive: true });
+  reel.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') hold(true)(); });
+  reel.addEventListener('pointerleave', hold(false));
+  reel.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) hold(true)(); });
+  reel.addEventListener('focusout', hold(false));
+  document.addEventListener('visibilitychange', schedule);
+  new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; schedule(); }).observe(reel);
+
+  reel.querySelector('.reel__controls').hidden = false;
+  refresh();
+}
 
 function initArcExample() {
   const slider = document.getElementById('arc-time');
@@ -1368,6 +1411,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initNav();
   initHeaderScroll();
   initActiveNav();
+  initReel();
   initArcExample();
   initRequestLinks();
   initForm();

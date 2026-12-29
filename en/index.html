@@ -235,49 +235,46 @@
         <p class="hero__slogan" lang="en">Think Beyond. Design Excellence.</p>
       </div>
 
-      <div class="board">
-        <div class="board__bar">
-          <p class="board__title" data-i18n="bd_title">What you receive</p>
-          <span class="board__note" data-i18n="bd_example">Illustrative example</span>
+      <div class="reel" role="group" aria-label="Our services in pictures">
+        <ul class="reel__track">
+          <li class="reel__slide">
+            <img src="../images/switchgear-panel.jpg" alt="Industrial breaker panel and switchgear" width="1200" height="900" style="object-position:78% 50%">
+            <div class="reel__caption">
+              <p class="reel__title" data-i18n="hs1_t">Arc flash studies</p>
+              <p data-i18n="hs1_d">The energy involved, the PPE required and the labels to apply.</p>
+            </div>
+          </li>
+          <li class="reel__slide">
+            <img src="../images/engineers-blueprint.jpg" alt="Engineers studying single-line diagrams" width="993" height="482" style="object-position:86% 50%" loading="lazy">
+            <div class="reel__caption">
+              <p class="reel__title" data-i18n="hs2_t">Single-line diagrams</p>
+              <p data-i18n="hs2_d">An up-to-date drawing of your installation, delivered in DWG and PDF.</p>
+            </div>
+          </li>
+          <li class="reel__slide">
+            <img src="../images/gpr-substation.jpg" alt="High-voltage substation with transmission lines" width="1200" height="795" style="object-position:62% 60%" loading="lazy">
+            <div class="reel__caption">
+              <p class="reel__title" data-i18n="hs3_t">Field surveys</p>
+              <p data-i18n="hs3_d">We check the real condition of your equipment on site.</p>
+            </div>
+          </li>
+          <li class="reel__slide">
+            <img src="../images/transmission-sunset-glow.jpg" alt="Power transmission towers at sunset" width="1600" height="1066" style="object-position:50% 60%" loading="lazy">
+            <div class="reel__caption">
+              <p class="reel__title" data-i18n="hs4_t">Power system studies</p>
+              <p data-i18n="hs4_d">Short circuit, protection coordination and harmonics.</p>
+            </div>
+          </li>
+        </ul>
+        <div class="reel__controls" hidden>
+          <button type="button" class="reel__pause" aria-pressed="false" aria-label="Pause the slideshow">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="reel__icon-pause" d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path class="reel__icon-play" d="M8 5l11 7-11 7z" fill="currentColor"/></svg>
+          </button>
+          <button type="button" class="reel__dot" aria-label="Arc flash studies"></button>
+          <button type="button" class="reel__dot" aria-label="Single-line diagrams"></button>
+          <button type="button" class="reel__dot" aria-label="Field surveys"></button>
+          <button type="button" class="reel__dot" aria-label="Power system studies"></button>
         </div>
-        <div class="board__kpis">
-          <div><strong>48</strong><span data-i18n="bd_k1">devices modelled</span></div>
-          <div><strong class="is-alert">1</strong><span data-i18n="bd_k2">breaker to replace</span></div>
-          <div><strong>12</strong><span data-i18n="bd_k3">cal/cm² maximum</span></div>
-        </div>
-        <div class="board__chart">
-            <svg class="chart " viewBox="0 0 340 170" aria-hidden="true" focusable="false">
-              <line x1="170" y1="8" x2="170" y2="26" class="wire"/>
-              <circle cx="170" cy="37" r="11" class="sym"/><circle cx="170" cy="52" r="11" class="sym"/>
-              <line x1="170" y1="63" x2="170" y2="72" class="wire"/>
-              <rect x="164" y="72" width="12" height="12" class="sym"/>
-              <line x1="170" y1="84" x2="170" y2="100" class="wire"/>
-              <line x1="40" y1="100" x2="300" y2="100" class="bus"/>
-              <text x="190" y="48" text-anchor="start" data-i18n="c_t1">T1 · 25 kV / 600 V</text>
-              <text x="300" y="92" text-anchor="end">600 V</text>
-              <line x1="70" y1="100" x2="70" y2="112" class="wire"/>
-              <rect x="64" y="112" width="12" height="12" class="sym"/>
-              <line x1="70" y1="124" x2="70" y2="138" class="wire"/>
-              <rect x="43" y="138" width="54" height="24" rx="3" class="sym"/>
-              <text x="70" y="154" text-anchor="middle" class="strong" data-i18n="c_b2">MCC-1</text>
-              <line x1="170" y1="100" x2="170" y2="112" class="wire"/>
-              <rect x="164" y="112" width="12" height="12" class="sym"/>
-              <line x1="170" y1="124" x2="170" y2="138" class="wire"/>
-              <circle cx="170" cy="151" r="13" class="sym"/>
-              <text x="170" y="155" text-anchor="middle" class="strong">M</text>
-              <line x1="270" y1="100" x2="270" y2="112" class="wire"/>
-              <rect x="264" y="112" width="12" height="12" class="sym"/>
-              <line x1="270" y1="124" x2="270" y2="138" class="wire"/>
-              <rect x="243" y="138" width="54" height="24" rx="3" class="sym"/>
-              <text x="270" y="154" text-anchor="middle" class="strong">P-3</text>
-            </svg>
-        </div>
-        <p class="board__list-title" data-i18n="bd_list">Fixes ranked by priority</p>
-        <ol class="board__list">
-          <li><span data-i18n="bd_r1">Replace the breaker in panel P-3</span><span class="pill pill--alert" data-i18n="bd_s1">Urgent</span></li>
-          <li><span data-i18n="bd_r2">Adjust the main breaker settings</span><span class="pill pill--gold" data-i18n="bd_s2">To schedule</span></li>
-          <li><span data-i18n="bd_r3">Apply the arc flash labels</span><span class="pill pill--ok" data-i18n="bd_s3">Ready</span></li>
-        </ol>
       </div>
     </div>
   </section>
