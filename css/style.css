@@ -183,11 +183,14 @@ input, select, textarea { font-family: inherit; }
 }
 .nav__logo-img {
   display: block;
-  height: 36px;
+  height: 44px;
   width: auto;
 }
+@media (max-width: 860px) {
+  .nav .nav__logo-img { height: 38px; }
+}
 @media (max-width: 480px) {
-  .nav .nav__logo-img { height: 27px; }
+  .nav .nav__logo-img { height: 28px; }
 }
 
 /* Nav menu */
