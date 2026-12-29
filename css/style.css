@@ -242,7 +242,8 @@ input, select, textarea { font-family: inherit; }
   color: var(--white) !important;
   margin-left: 6px;
 }
-.nav__link--cta:hover { background: var(--ink); }
+.nav__link--cta:hover,
+.nav__link--cta.active { background: var(--ink); }
 
 /* Lang switcher */
 .nav__lang {
