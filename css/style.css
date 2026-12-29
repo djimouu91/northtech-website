@@ -1073,27 +1073,36 @@ h1, h2, h3, h4 { text-wrap: balance; }
 .hero__ctas { display: flex; flex-wrap: wrap; gap: 14px; }
 .hero__slogan { margin-top: 36px; font-size: 15px; color: #E6D3F2; }
 
-/* Report preview */
-.board {
-  background: var(--white); color: var(--dark); border-radius: var(--r-md);
-  border-top: 5px solid var(--gold-bright); box-shadow: 0 28px 60px rgba(12,2,24,.45); padding: 22px 24px 20px;
+/* Service images scrolling beside the title */
+.reel {
+  position: relative; border-radius: var(--r-md); overflow: hidden;
+  border-top: 5px solid var(--gold-bright); box-shadow: 0 28px 60px rgba(12,2,24,.45);
 }
-.board__bar { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 14px; }
-.board__title { font-size: 18px; font-weight: 750; color: var(--ink); }
-.board__note { font-size: 12.5px; color: var(--gray); }
-.board__kpis { display: grid; grid-template-columns: repeat(3, 1fr); border-block: 1px solid var(--border); }
-.board__kpis div { padding: 12px 12px 12px 0; }
-.board__kpis div + div { padding-left: 14px; border-left: 1px solid var(--border); }
-.board__kpis strong { display: block; font-size: 30px; font-weight: 750; line-height: 1.1; color: var(--ink); }
-.board__kpis strong.is-alert { color: var(--alert); }
-.board__kpis span { display: block; font-size: 12.5px; line-height: 1.35; color: var(--gray); }
-.board__chart { max-width: 380px; margin: 16px auto 12px; }
-.board__list-title { font-size: 13px; font-weight: 650; color: var(--ink); margin-bottom: 4px; }
-.board__list { list-style: none; }
-.board__list li {
-  display: flex; justify-content: space-between; align-items: center; gap: 12px;
-  font-size: 14px; line-height: 1.35; padding: 8px 0; border-top: 1px solid var(--border);
+.reel__track {
+  position: relative; display: flex; height: 500px; list-style: none;
+  overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
 }
+.reel__track::-webkit-scrollbar { display: none; }
+.reel__slide { position: relative; flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; background: var(--ink); }
+.reel__slide img { width: 100%; height: 100%; object-fit: cover; }
+.reel__caption {
+  position: absolute; inset: auto 0 0; padding: 90px 28px 66px;
+  font-size: 16px; line-height: 1.5;
+  background: linear-gradient(180deg, rgba(36,9,61,0) 0%, rgba(36,9,61,.86) 46%, rgba(36,9,61,.96) 100%);
+}
+.reel__title { font-size: 24px; font-weight: 750; line-height: 1.2; margin-bottom: 4px; color: var(--gold-bright); }
+.reel__controls { position: absolute; left: 18px; bottom: 12px; display: flex; align-items: center; }
+.reel__controls[hidden] { display: none; }
+.reel__controls button {
+  width: 32px; height: 44px; display: grid; place-items: center;
+  background: none; border: 0; color: var(--white); cursor: pointer;
+}
+.reel__pause svg { width: 18px; height: 18px; }
+.reel__pause[aria-pressed="false"] .reel__icon-play,
+.reel__pause[aria-pressed="true"] .reel__icon-pause { display: none; }
+.reel__dot::before { content: ''; width: 22px; height: 4px; border-radius: 2px; background: rgba(255,255,255,.55); }
+.reel__dot[aria-current="true"]::before { background: var(--gold-bright); }
+.reel__controls button:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: -4px; }
 
 /* ============================================
    FACTS
@@ -1285,7 +1294,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
    ============================================ */
 @media (max-width: 1024px) {
   .hero__content { grid-template-columns: 1fr; gap: 48px; }
-  .board { max-width: 600px; }
+  .reel { max-width: 640px; }
   .svc, .svc--quarter { grid-column: span 6; }
   .svc--arc { grid-column: 1 / -1; grid-template-columns: 1fr; }
   .svc-grid:not(.svc-grid--field) .svc:last-child { grid-column: 1 / -1; }
@@ -1296,7 +1305,9 @@ h1, h2, h3, h4 { text-wrap: balance; }
 @media (max-width: 720px) {
   .hero { padding: calc(var(--nav-h) + 40px) 0 48px; }
   .hero__ctas .btn { width: 100%; }
-  .board { padding: 18px; }
+  .reel__track { height: 400px; }
+  .reel__caption { padding-inline: 20px; }
+  .reel__controls { left: 10px; }
   .facts__list { grid-template-columns: 1fr 1fr; padding-block: 12px; }
   .facts__list li { padding: 12px 12px 12px 0; }
   .facts__list li + li { border-left: 0; padding-left: 0; }

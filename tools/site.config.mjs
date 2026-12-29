@@ -45,6 +45,12 @@ export const SERVICES = ['s1', 's2', 's3', 's4', 's5', 's6', 's7', 's8', 's9', '
 export const EN_STRINGS = {
   'Marchés': 'Markets',
   'Fermer': 'Close',
+  'Nos services en images': 'Our services in pictures',
+  'Mettre le défilement en pause': 'Pause the slideshow',
+  "Études d'arc électrique": 'Arc flash studies',
+  'Schémas unifilaires': 'Single-line diagrams',
+  'Relevés sur le terrain': 'Field surveys',
+  'Études de réseau': 'Power system studies',
   'Ingénieurs étudiant des schémas unifilaires': 'Engineers studying single-line diagrams',
   'Programmation de relais de protection': 'Protection relay programming',
   'Pylône de transmission électrique au crépuscule': 'Power transmission tower at twilight',

@@ -234,49 +234,46 @@
         <p class="hero__slogan" lang="en">Think Beyond. Design Excellence.</p>
       </div>
 
-      <div class="board">
-        <div class="board__bar">
-          <p class="board__title" data-i18n="bd_title">Ce que vous recevez</p>
-          <span class="board__note" data-i18n="bd_example">Exemple illustratif</span>
+      <div class="reel" role="group" aria-label="Nos services en images">
+        <ul class="reel__track">
+          <li class="reel__slide">
+            <img src="images/switchgear-panel.jpg" alt="Panneau disjoncteurs et appareillage de commutation industriel" width="1200" height="900" style="object-position:78% 50%">
+            <div class="reel__caption">
+              <p class="reel__title" data-i18n="hs1_t">Études d'arc électrique</p>
+              <p data-i18n="hs1_d">L'énergie en jeu, les EPI requis et les étiquettes à poser.</p>
+            </div>
+          </li>
+          <li class="reel__slide">
+            <img src="images/engineers-blueprint.jpg" alt="Ingénieurs étudiant des schémas unifilaires" width="1986" height="964" style="object-position:86% 50%" loading="lazy">
+            <div class="reel__caption">
+              <p class="reel__title" data-i18n="hs2_t">Schémas unifilaires</p>
+              <p data-i18n="hs2_d">Le plan à jour de votre installation, livré en DWG et PDF.</p>
+            </div>
+          </li>
+          <li class="reel__slide">
+            <img src="images/gpr-substation.jpg" alt="Sous-station électrique haute tension avec lignes de transport" width="1200" height="795" style="object-position:62% 60%" loading="lazy">
+            <div class="reel__caption">
+              <p class="reel__title" data-i18n="hs3_t">Relevés sur le terrain</p>
+              <p data-i18n="hs3_d">Nous vérifions sur place l'état réel de vos équipements.</p>
+            </div>
+          </li>
+          <li class="reel__slide">
+            <img src="images/transmission-sunset-glow.jpg" alt="Pylônes de transmission électrique au coucher du soleil" width="1600" height="1066" style="object-position:50% 60%" loading="lazy">
+            <div class="reel__caption">
+              <p class="reel__title" data-i18n="hs4_t">Études de réseau</p>
+              <p data-i18n="hs4_d">Court-circuit, coordination des protections et harmoniques.</p>
+            </div>
+          </li>
+        </ul>
+        <div class="reel__controls" hidden>
+          <button type="button" class="reel__pause" aria-pressed="false" aria-label="Mettre le défilement en pause">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="reel__icon-pause" d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path class="reel__icon-play" d="M8 5l11 7-11 7z" fill="currentColor"/></svg>
+          </button>
+          <button type="button" class="reel__dot" aria-label="Études d'arc électrique"></button>
+          <button type="button" class="reel__dot" aria-label="Schémas unifilaires"></button>
+          <button type="button" class="reel__dot" aria-label="Relevés sur le terrain"></button>
+          <button type="button" class="reel__dot" aria-label="Études de réseau"></button>
         </div>
-        <div class="board__kpis">
-          <div><strong>48</strong><span data-i18n="bd_k1">équipements modélisés</span></div>
-          <div><strong class="is-alert">1</strong><span data-i18n="bd_k2">disjoncteur à remplacer</span></div>
-          <div><strong>12</strong><span data-i18n="bd_k3">cal/cm² au maximum</span></div>
-        </div>
-        <div class="board__chart">
-            <svg class="chart " viewBox="0 0 340 170" aria-hidden="true" focusable="false">
-              <line x1="170" y1="8" x2="170" y2="26" class="wire"/>
-              <circle cx="170" cy="37" r="11" class="sym"/><circle cx="170" cy="52" r="11" class="sym"/>
-              <line x1="170" y1="63" x2="170" y2="72" class="wire"/>
-              <rect x="164" y="72" width="12" height="12" class="sym"/>
-              <line x1="170" y1="84" x2="170" y2="100" class="wire"/>
-              <line x1="40" y1="100" x2="300" y2="100" class="bus"/>
-              <text x="190" y="48" text-anchor="start" data-i18n="c_t1">T1 · 25 kV / 600 V</text>
-              <text x="300" y="92" text-anchor="end">600 V</text>
-              <line x1="70" y1="100" x2="70" y2="112" class="wire"/>
-              <rect x="64" y="112" width="12" height="12" class="sym"/>
-              <line x1="70" y1="124" x2="70" y2="138" class="wire"/>
-              <rect x="43" y="138" width="54" height="24" rx="3" class="sym"/>
-              <text x="70" y="154" text-anchor="middle" class="strong" data-i18n="c_b2">CCM-1</text>
-              <line x1="170" y1="100" x2="170" y2="112" class="wire"/>
-              <rect x="164" y="112" width="12" height="12" class="sym"/>
-              <line x1="170" y1="124" x2="170" y2="138" class="wire"/>
-              <circle cx="170" cy="151" r="13" class="sym"/>
-              <text x="170" y="155" text-anchor="middle" class="strong">M</text>
-              <line x1="270" y1="100" x2="270" y2="112" class="wire"/>
-              <rect x="264" y="112" width="12" height="12" class="sym"/>
-              <line x1="270" y1="124" x2="270" y2="138" class="wire"/>
-              <rect x="243" y="138" width="54" height="24" rx="3" class="sym"/>
-              <text x="270" y="154" text-anchor="middle" class="strong">P-3</text>
-            </svg>
-        </div>
-        <p class="board__list-title" data-i18n="bd_list">Correctifs classés par priorité</p>
-        <ol class="board__list">
-          <li><span data-i18n="bd_r1">Remplacer le disjoncteur du panneau P-3</span><span class="pill pill--alert" data-i18n="bd_s1">Urgent</span></li>
-          <li><span data-i18n="bd_r2">Ajuster les réglages du disjoncteur principal</span><span class="pill pill--gold" data-i18n="bd_s2">À planifier</span></li>
-          <li><span data-i18n="bd_r3">Poser les étiquettes d'arc électrique</span><span class="pill pill--ok" data-i18n="bd_s3">Prêt</span></li>
-        </ol>
       </div>
     </div>
   </section>
@@ -627,7 +624,7 @@
         <h2 class="section__title" data-i18n="prob_title">Les problèmes que nous résolvons</h2>
         <p class="section__desc" data-i18n="prob_desc">Si l'un de ces défis vous est familier, NorthTech est le bon partenaire pour y répondre.</p>
       </div>
-        <img class="problems__photo" src="images/engineers-blueprint.jpg" alt="Ingénieurs étudiant des schémas unifilaires" width="993" height="482" loading="lazy">
+        <img class="problems__photo" src="images/engineers-blueprint.jpg" alt="Ingénieurs étudiant des schémas unifilaires" width="1986" height="964" loading="lazy">
       </div>
       <ul class="problems__list">
         <li><button type="button" data-service="s3" aria-haspopup="dialog"><span data-i18n="prob1">Réduire les risques d'arc flash dans vos installations industrielles</span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
