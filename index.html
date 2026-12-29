@@ -954,6 +954,10 @@
               <a href="mailto:info@northtechconsulting.ca">info@northtechconsulting.ca</a>
             </li>
             <li class="contact__detail">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3H4a1 1 0 0 0-1 1.1C3.6 13 11 20.4 19.9 21a1 1 0 0 0 1.1-1v-2.6l-4.5-1.9-2 2a14 14 0 0 1-6-6l2-2L6.6 3z" stroke="#185FA5" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <a href="tel:+16132525424">613 252-5424</a>
+            </li>
+            <li class="contact__detail">
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.3 7 13 7 13s7-7.7 7-13c0-3.9-3.1-7-7-7z" stroke="#185FA5" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" stroke="#185FA5" stroke-width="1.8"/></svg>
               <span>Ottawa, Ontario, Canada</span>
             </li>
@@ -1017,11 +1021,17 @@
             <label for="f-message" data-i18n="form_message">Message / Description du projet</label>
             <textarea id="f-message" name="message" rows="4"></textarea>
           </div>
+          <!-- Spam trap: people never see this field, and Formspree discards any submission that fills it -->
+          <input type="text" name="_gotcha" class="form__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
           <button type="submit" class="btn btn--primary btn--block" data-i18n="form_submit">Envoyer la demande</button>
           <p class="form__note" data-i18n="form_note">Réponse garantie sous 24h ouvrables</p>
-          <div class="form__success" id="form-success" hidden>
+          <div class="form__success" id="form-success" role="status" hidden>
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#185FA5" stroke-width="1.8"/><path d="M8 12l3 3 5-5" stroke="#185FA5" stroke-width="2" stroke-linecap="round"/></svg>
             <span data-i18n="form_success">Demande envoyée ! Nous vous répondons sous 24h.</span>
+          </div>
+          <div class="form__error" id="form-error" role="alert" hidden>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#B91C1C" stroke-width="1.8"/><path d="M12 7v6M12 16.5v.5" stroke="#B91C1C" stroke-width="2" stroke-linecap="round"/></svg>
+            <span data-i18n="form_error">Votre demande n'a pas pu être envoyée. Vos informations sont conservées : réessayez, ou écrivez-nous à <a href="mailto:info@northtechconsulting.ca">info@northtechconsulting.ca</a>.</span>
           </div>
         </form>
 
@@ -1066,6 +1076,7 @@
         <div class="footer__contact-block">
           <h4 data-i18n="nav_contact">Contact</h4>
           <p><a href="mailto:info@northtechconsulting.ca">info@northtechconsulting.ca</a></p>
+          <p><a href="tel:+16132525424">613 252-5424</a></p>
           <p>Ottawa, ON, Canada</p>
         </div>
 
