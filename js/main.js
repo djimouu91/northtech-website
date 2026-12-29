@@ -134,7 +134,7 @@ const T = {
     footer_col_services: 'Services',
     footer_col_markets:  'Marchés',
     footer_copy:         '© {year} NorthTech Engineering Inc. Tous droits réservés.',
-    footer_legal:        'NorthTech Ingénierie Inc. (Québec) · northtech.ca',
+    footer_legal:        'NorthTech Ingénierie Inc. (Québec) · northtechconsulting.ca',
 
     hero_tagline: "Ingénierie électrique et services terrain · Canada",
     hero_title: "Votre installation électrique, <em>en toute confiance.</em>",
@@ -414,7 +414,7 @@ const T = {
     footer_col_services: 'Services',
     footer_col_markets:  'Markets',
     footer_copy:         '© {year} NorthTech Engineering Inc. All rights reserved.',
-    footer_legal:        'NorthTech Ingénierie Inc. (Quebec) · northtech.ca',
+    footer_legal:        'NorthTech Ingénierie Inc. (Quebec) · northtechconsulting.ca',
 
     hero_tagline: "Electrical engineering and field services · Canada",
     hero_title: "Your electrical installation, <em>with full confidence.</em>",
