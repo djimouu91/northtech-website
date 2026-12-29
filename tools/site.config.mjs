@@ -2,11 +2,10 @@
 // After any change here, in index.html or in the T dictionary of js/main.js,
 // run:  node tools/build.mjs
 
-// Public address of the site, with the trailing slash. This is where GitHub Pages
-// serves it today.
-// To move to another domain such as northtech.ca, change this line only, then run
-// the build.
-export const SITE_URL = 'https://djimouu91.github.io/northtech-website/';
+// Public address of the site, with the trailing slash.
+// To move to another domain, change it here and in the CNAME file, which tells
+// GitHub Pages which domain to serve, then run the build.
+export const SITE_URL = 'https://northtechconsulting.ca/';
 
 export const SHARE_IMAGE = { path: 'images/og-cover.jpg', width: 1200, height: 630 };
 
@@ -32,7 +31,7 @@ export const PAGES = {
 export const BUSINESS = {
   name: 'NorthTech Engineering',
   slogan: 'Think Beyond. Design Excellence.',
-  email: 'info@northtech.ca',
+  email: 'info@northtechconsulting.ca',
   locality: 'Ottawa',
   region: 'ON',
   country: 'CA',
