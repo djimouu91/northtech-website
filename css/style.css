@@ -181,43 +181,13 @@ input, select, textarea { font-family: inherit; }
   gap: 10px;
   flex-shrink: 0;
 }
-.nav__logo-icon {
-  width: 42px;
-  height: 42px;
+.nav__logo-img {
+  display: block;
+  height: 36px;
+  width: auto;
 }
-.nav__logo-wordmark {
-  display: flex;
-  flex-direction: column;
-  line-height: 1;
-}
-.nav__logo-north {
-  font-size: 17px;
-  font-weight: 500;
-  color: #8B6420;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
-}
-.nav__logo-tech {
-  font-size: 17px;
-  font-weight: 500;
-  color: #8B6420;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
-}
-.nav__logo-sub {
-  font-size: 8.5px;
-  font-weight: 400;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
-  color: #B8902A;
-  opacity: .7;
-  margin-top: 3px;
-}
-
-/* Both North+Tech on same line */
-.nav__logo-wordmark .nav__logo-north,
-.nav__logo-wordmark .nav__logo-tech {
-  display: inline;
+@media (max-width: 480px) {
+  .nav .nav__logo-img { height: 26px; }
 }
 
 /* Nav menu */
@@ -724,11 +694,6 @@ input, select, textarea { font-family: inherit; }
   border-bottom: 1px solid rgba(255,255,255,.1);
 }
 
-/* Footer logo colour overrides */
-.footer__logo-north { color: #D4A855 !important; }
-.footer__logo-tech  { color: #D4A855 !important; }
-.footer__logo-sub   { color: rgba(212,168,85,.5) !important; }
-
 .footer__tagline {
   font-size: 12px;
   font-weight: 600;
@@ -995,10 +960,6 @@ input, select, textarea { font-family: inherit; }
 }
 .af-label__logo-north { font-size: 13px; font-weight: 700; color: #E9B949; }
 .af-label__logo-tech  { font-size: 13px; font-weight: 700; color: #fff; }
-.af-label__logo-eng {
-  font-size: 6.5px; color: rgba(255,255,255,.55);
-  letter-spacing: 1.5px; text-transform: uppercase; margin-top: 1px;
-}
 @media (max-width: 600px) {
   .modal { padding: 28px 18px; }
   .modal__title { font-size: 21px; }
@@ -1302,11 +1263,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
 /* Colours of drawings kept from the earlier version */
 .about__icon svg [stroke], .contact__detail svg [stroke], .form__success svg [stroke] { stroke: var(--violet); }
 .about__icon svg circle[fill="#0C447C"], .contact__detail svg [fill="#185FA5"] { fill: var(--violet); }
-.footer .nav__logo-icon { filter: brightness(1.7); }
 .footer__tagline, .footer__slogan, .footer__bottom p, .footer__legal, .footer__nav a { color: rgba(255,255,255,.78) !important; }
-.footer__logo-sub, .nav__logo-sub { opacity: 1; }
-.nav__logo-sub { color: #8B6420; }
-.footer__logo-sub { color: #D4A855 !important; }
 
 /* ============================================
    RESPONSIVE: SECTIONS ABOVE

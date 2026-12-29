@@ -1251,7 +1251,6 @@ function buildArcFlashLabel() {
     + '</div>'
     + '<div class="af-label__logo">'
     + '<div><span class="af-label__logo-north">North</span><span class="af-label__logo-tech">Tech</span></div>'
-    + '<div class="af-label__logo-eng">Engineering</div>'
     + '</div></div></div>';
 }
 
