@@ -760,7 +760,7 @@ const ARC_LEVELS = [1.2, 8, 25, 40]; // cal/cm²
 // ─── HERO IMAGE REEL ──────────────────────────────────────────────────
 // The track is a native horizontal scroller, so swiping works without this.
 // Here we add the dots, the automatic advance and the pause button.
-const REEL_DELAY = 5000;
+const REEL_DELAY = 4000;
 
 function initReel() {
   const reel = document.querySelector('.reel');
@@ -784,7 +784,7 @@ function initReel() {
   function schedule() {
     clearTimeout(timer);
     if (paused || held || !visible || document.hidden) return;
-    timer = setTimeout(() => show((current() + 1) % slides.length), REEL_DELAY);
+    timer = setTimeout(() => { show((current() + 1) % slides.length); schedule(); }, REEL_DELAY);
   }
   function refresh() {
     const now = current();
@@ -799,8 +799,15 @@ function initReel() {
   track.addEventListener('scroll', refresh, { passive: true });
   reel.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') hold(true)(); });
   reel.addEventListener('pointerleave', hold(false));
-  reel.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) hold(true)(); });
-  reel.addEventListener('focusout', hold(false));
+  reel.addEventListener('pointerdown', hold(true));
+  reel.addEventListener('pointerup', hold(false));
+  reel.addEventListener('pointercancel', hold(false));
+  reel.addEventListener('touchstart', hold(true), { passive: true });
+  reel.addEventListener('touchend', hold(false), { passive: true });
+  reel.addEventListener('touchcancel', hold(false), { passive: true });
+  reel.addEventListener('focusin', hold(true));
+  reel.addEventListener('focusout', e => { if (!reel.contains(e.relatedTarget)) hold(false)(); });
+  calm.addEventListener?.('change', () => { paused = calm.matches; refresh(); });
   document.addEventListener('visibilitychange', schedule);
   new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; schedule(); }).observe(reel);
 
