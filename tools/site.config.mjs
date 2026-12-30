@@ -61,3 +61,15 @@ export const EN_STRINGS = {
   'Sous-station électrique haute tension avec lignes de transport': 'High-voltage substation with transmission lines',
   'Appareillage de commutation industriel et disjoncteurs': 'Industrial switchgear and circuit breakers',
 };
+
+export const SERVICE_PAGES = [
+  { slug: 'arc-flash',
+    fr: { title: 'Étude arc flash CSA Z462 à Ottawa–Gatineau — NorthTech', description: "Étude arc flash conforme CSA Z462 et IEEE 1584-2018 à Ottawa, Gatineau et partout au Canada : énergie incidente, EPI, étiquettes réglementaires." },
+    en: { title: 'CSA Z462 Arc Flash Study in Ottawa–Gatineau — NorthTech', description: 'CSA Z462 and IEEE 1584-2018 arc flash study in Ottawa, Gatineau and across Canada: incident energy, PPE, regulatory labels.' } },
+  { slug: 'court-circuit-coordination',
+    fr: { title: 'Court-circuit et coordination des protections — NorthTech', description: "Étude de court-circuit IEC 60909 et coordination des protections (TCC) à Ottawa, Gatineau et partout au Canada." },
+    en: { title: 'Short Circuit & Protective Device Coordination — NorthTech', description: 'IEC 60909 short-circuit study and protective device coordination (TCC) in Ottawa, Gatineau and across Canada.' } },
+  { slug: 'schema-unifilaire',
+    fr: { title: 'Schémas unifilaires à jour — NorthTech Ottawa–Gatineau', description: "Relevé terrain et schémas unifilaires conformes ANSI/IEEE 315, livrés en PDF et DWG, à Ottawa, Gatineau et partout au Canada." },
+    en: { title: 'Up-to-Date Single-Line Diagrams — NorthTech Ottawa–Gatineau', description: 'Field surveys and ANSI/IEEE 315 single-line diagrams delivered in PDF and DWG, in Ottawa, Gatineau and across Canada.' } },
+];

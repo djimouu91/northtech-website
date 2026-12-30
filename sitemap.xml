@@ -12,4 +12,34 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://northtechconsulting.ca/"/>
   </url>
+  <url>
+    <loc>https://northtechconsulting.ca/services/arc-flash/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/services/arc-flash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/services/arc-flash/"/>
+  </url>
+  <url>
+    <loc>https://northtechconsulting.ca/en/services/arc-flash/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/services/arc-flash/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/services/arc-flash/"/>
+  </url>
+  <url>
+    <loc>https://northtechconsulting.ca/services/court-circuit-coordination/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/services/court-circuit-coordination/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/services/court-circuit-coordination/"/>
+  </url>
+  <url>
+    <loc>https://northtechconsulting.ca/en/services/court-circuit-coordination/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/services/court-circuit-coordination/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/services/court-circuit-coordination/"/>
+  </url>
+  <url>
+    <loc>https://northtechconsulting.ca/services/schema-unifilaire/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/services/schema-unifilaire/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/services/schema-unifilaire/"/>
+  </url>
+  <url>
+    <loc>https://northtechconsulting.ca/en/services/schema-unifilaire/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/services/schema-unifilaire/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/services/schema-unifilaire/"/>
+  </url>
 </urlset>
