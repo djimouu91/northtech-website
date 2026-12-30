@@ -36,7 +36,7 @@ const T = {
     s5_title: 'Écoulement de puissance',
     s5_desc:  "Basée sur les normes IEEE 399 et CSA C22.1, nous validons la charge actuelle, les chutes de tension et les surcharges des transformateurs et équipements avec ETAP / EasyPower. Ce service vous permettra de connaître l'état actuel de votre réseau et la capacité disponible pour de futurs ajouts et charges.",
     s6_title: 'Analyse harmonique',
-    s6_desc:  "Évaluation du THD courant et tension, calcul des facteurs de distorsion harmonique par ordre et recommandations de filtrage passif/actif — conforme IEEE 519-2022 et IEEE 1250.",
+    s6_desc:  "Basée sur la norme IEEE 519, nous évaluons la distorsion harmonique (THD/TDD), la conformité aux limites et les solutions de filtrage avec ETAP, EasyPower et PSCAD. Ce service protège vos équipements et assure la qualité de la puissance de votre installation.",
 
     s7_title: 'Collecte de données terrain',
     s7_desc:  "Inventaire des actifs électriques, relevé des plaques signalétiques et mesures sur site via outils numériques, pour alimenter vos études et schémas unifilaires.",
@@ -169,7 +169,7 @@ const T = {
     s3_short: "Nous évaluons le risque d'arc électrique et calculons l'énergie incidente libérée devant chaque équipement en cas de défaut. Nous fournissons les distances de sécurité, les EPI requis et les étiquettes à apposer, afin d'assurer la protection des travailleurs et la conformité aux normes CSA Z462 et NFPA 70E.",
     s4_short: "La carte à jour de votre installation, relevée sur place et livrée en DWG, PDF et SVG.",
     s5_short: "Basée sur les normes IEEE 399 et CSA C22.1, nous validons la charge actuelle, les chutes de tension et les surcharges des transformateurs et équipements avec ETAP / EasyPower. Ce service vous permettra de connaître l'état actuel de votre réseau et la capacité disponible pour de futurs ajouts et charges.",
-    s6_short: "Variateurs et onduleurs déforment le courant. Nous mesurons, comparons aux limites IEEE 519 et proposons le bon filtre.",
+    s6_short: "Basée sur la norme IEEE 519, nous évaluons la distorsion harmonique (THD/TDD), la conformité aux limites et les solutions de filtrage avec ETAP, EasyPower et PSCAD. Ce service protège vos équipements et assure la qualité de la puissance de votre installation.",
     s9_short: "Lors d'un défaut, le sol lui-même monte en tension. Nous vérifions que votre mise à la terre protège les personnes.",
     s10_short: "Foudre et manœuvres créent des pointes de tension. Nous validons que vos parafoudres les arrêtent à temps.",
     s7_short: "Plaques signalétiques, câbles, réglages : nous relevons l'état réel de votre installation, prêt à alimenter vos études.",
@@ -365,7 +365,7 @@ const T = {
     s5_title: 'Load Flow Analysis',
     s5_desc:  'Based on IEEE 399 and CSA C22.1 standards, we validate current loading, voltage drops and overloads of transformers and equipment using ETAP / EasyPower. This service will allow you to know the current condition of your network and the capacity available for future additions and loads.',
     s6_title: 'Harmonic Analysis',
-    s6_desc:  'Evaluate harmonic distortion (THD) and provide filter recommendations compliant with IEEE 519.',
+    s6_desc:  'Based on the IEEE 519 standard, we assess harmonic distortion (THD/TDD), compliance with limits and filtering solutions using ETAP, EasyPower and PSCAD. This service protects your equipment and ensures the power quality of your installation.',
 
     s7_title: 'Field Data Collection',
     s7_desc:  'On-site inventory of electrical assets, nameplate data collection, and field measurements via digital tools — feeding directly into your studies and single-line diagrams.',
@@ -498,7 +498,7 @@ const T = {
     s3_short: "We assess the arc flash hazard and calculate the incident energy released at each piece of equipment in the event of a fault. We provide the safety distances, required PPE and labels to install, to ensure worker protection and compliance with CSA Z462 and NFPA 70E.",
     s4_short: "The up-to-date map of your installation, surveyed on site and delivered in DWG, PDF and SVG.",
     s5_short: "Based on IEEE 399 and CSA C22.1 standards, we validate current loading, voltage drops and overloads of transformers and equipment using ETAP / EasyPower. This service will allow you to know the current condition of your network and the capacity available for future additions and loads.",
-    s6_short: "Drives and inverters distort current. We measure, compare against IEEE 519 limits and recommend the right filter.",
+    s6_short: "Based on the IEEE 519 standard, we assess harmonic distortion (THD/TDD), compliance with limits and filtering solutions using ETAP, EasyPower and PSCAD. This service protects your equipment and ensures the power quality of your installation.",
     s9_short: "During a fault, the ground itself rises in voltage. We verify that your grounding protects people.",
     s10_short: "Lightning and switching create voltage spikes. We verify that your arresters stop them in time.",
     s7_short: "Nameplates, cables, settings: we record the real state of your installation, ready to feed your studies.",
@@ -1031,7 +1031,7 @@ var MODALS = {
       title: "Analyse harmonique",
       subtitle: "IEEE 519-2022 · IEC 61000 · IEEE 1250",
       badge: null,
-      overview: "Évaluation des distorsions harmoniques courant et tension (THD) générées par les variateurs (VFD), onduleurs et charges non-linéaires, avec recommandations de filtrage conformes à IEEE 519-2022.",
+      overview: "Basée sur la norme IEEE 519, nous évaluons la distorsion harmonique (THD/TDD), la conformité aux limites et les solutions de filtrage avec ETAP, EasyPower et PSCAD. Ce service protège vos équipements et assure la qualité de la puissance de votre installation.",
       faq: [
         { q: "Quelles sont les conséquences des harmoniques ?",
           a: "Surchauffe des transformateurs et câbles, déclenchements intempestifs de disjoncteurs, perturbations des équipements électroniques sensibles et augmentation des pertes énergétiques." },
@@ -1261,7 +1261,7 @@ var MODALS = {
       title: "Harmonic Analysis",
       subtitle: "IEEE 519-2022 · IEC 61000 · IEEE 1250",
       badge: null,
-      overview: "Evaluate current and voltage harmonic distortion (THD) from variable frequency drives, inverters, and non-linear loads, with filter recommendations compliant with IEEE 519-2022.",
+      overview: "Based on the IEEE 519 standard, we assess harmonic distortion (THD/TDD), compliance with limits and filtering solutions using ETAP, EasyPower and PSCAD. This service protects your equipment and ensures the power quality of your installation.",
       faq: [
         { q: "What are the consequences of harmonics?",
           a: "Overheating of transformers and cables, nuisance breaker tripping, interference with sensitive electronics, and increased energy losses, directly impacting reliability and operating costs." },
