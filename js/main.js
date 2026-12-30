@@ -34,7 +34,7 @@ const T = {
     s4_title: 'Schémas unifilaires',
     s4_desc:  "Relevé terrain et génération de SLD conformes ANSI/IEEE Std 315. Livrables en SVG, PDF et AutoCAD DWG.",
     s5_title: 'Écoulement de puissance',
-    s5_desc:  "Selon IEEE 399 et CSA C22.1, nous validons la charge actuelle, les chutes de tension et les surcharges des transformateurs et équipements avec ETAP / EasyPower. Vous connaissez ainsi l'état réel de votre réseau et la capacité disponible pour de futurs ajouts.",
+    s5_desc:  "Basée sur les normes IEEE 399 et CSA C22.1, nous validons la charge actuelle, les chutes de tension et les surcharges des transformateurs et équipements avec ETAP / EasyPower. Ce service vous permettra de connaître l'état actuel de votre réseau et la capacité disponible pour de futurs ajouts et charges.",
     s6_title: 'Analyse harmonique',
     s6_desc:  "Évaluation du THD courant et tension, calcul des facteurs de distorsion harmonique par ordre et recommandations de filtrage passif/actif — conforme IEEE 519-2022 et IEEE 1250.",
 
@@ -168,7 +168,7 @@ const T = {
     s2_short: "En cas de défaut, seul l'appareil le plus proche doit déclencher. Nous réglons vos protections pour garder le reste en service.",
     s3_short: "Nous évaluons le risque d'arc électrique et calculons l'énergie incidente libérée devant chaque équipement en cas de défaut. Nous fournissons les distances de sécurité, les EPI requis et les étiquettes à apposer, afin d'assurer la protection des travailleurs et la conformité aux normes CSA Z462 et NFPA 70E.",
     s4_short: "La carte à jour de votre installation, relevée sur place et livrée en DWG, PDF et SVG.",
-    s5_short: "Selon IEEE 399 et CSA C22.1, nous validons la charge actuelle, les chutes de tension et les surcharges des transformateurs et équipements avec ETAP / EasyPower. Vous connaissez ainsi l'état réel de votre réseau et la capacité disponible pour de futurs ajouts.",
+    s5_short: "Basée sur les normes IEEE 399 et CSA C22.1, nous validons la charge actuelle, les chutes de tension et les surcharges des transformateurs et équipements avec ETAP / EasyPower. Ce service vous permettra de connaître l'état actuel de votre réseau et la capacité disponible pour de futurs ajouts et charges.",
     s6_short: "Variateurs et onduleurs déforment le courant. Nous mesurons, comparons aux limites IEEE 519 et proposons le bon filtre.",
     s9_short: "Lors d'un défaut, le sol lui-même monte en tension. Nous vérifions que votre mise à la terre protège les personnes.",
     s10_short: "Foudre et manœuvres créent des pointes de tension. Nous validons que vos parafoudres les arrêtent à temps.",
@@ -363,7 +363,7 @@ const T = {
     s4_title: 'Single-Line Diagrams',
     s4_desc:  'Field survey and SLD generation compliant with ANSI/IEEE Std 315. Deliverables in SVG, PDF, and AutoCAD DWG.',
     s5_title: 'Load Flow Analysis',
-    s5_desc:  'In accordance with IEEE 399 and CSA C22.1, we validate current loading, voltage drops and overloads of transformers and equipment using ETAP / EasyPower. You know the actual condition of your network and the capacity available for future additions.',
+    s5_desc:  'Based on IEEE 399 and CSA C22.1 standards, we validate current loading, voltage drops and overloads of transformers and equipment using ETAP / EasyPower. This service will allow you to know the current condition of your network and the capacity available for future additions and loads.',
     s6_title: 'Harmonic Analysis',
     s6_desc:  'Evaluate harmonic distortion (THD) and provide filter recommendations compliant with IEEE 519.',
 
@@ -497,7 +497,7 @@ const T = {
     s2_short: "During a fault, only the closest device should trip. We set your protection so everything else stays on.",
     s3_short: "We assess the arc flash hazard and calculate the incident energy released at each piece of equipment in the event of a fault. We provide the safety distances, required PPE and labels to install, to ensure worker protection and compliance with CSA Z462 and NFPA 70E.",
     s4_short: "The up-to-date map of your installation, surveyed on site and delivered in DWG, PDF and SVG.",
-    s5_short: "In accordance with IEEE 399 and CSA C22.1, we validate current loading, voltage drops and overloads of transformers and equipment using ETAP / EasyPower. You know the actual condition of your network and the capacity available for future additions.",
+    s5_short: "Based on IEEE 399 and CSA C22.1 standards, we validate current loading, voltage drops and overloads of transformers and equipment using ETAP / EasyPower. This service will allow you to know the current condition of your network and the capacity available for future additions and loads.",
     s6_short: "Drives and inverters distort current. We measure, compare against IEEE 519 limits and recommend the right filter.",
     s9_short: "During a fault, the ground itself rises in voltage. We verify that your grounding protects people.",
     s10_short: "Lightning and switching create voltage spikes. We verify that your arresters stop them in time.",
@@ -1015,7 +1015,7 @@ var MODALS = {
       title: "Écoulement de puissance",
       subtitle: "IEEE 399 · ETAP · SKM · EasyPower",
       badge: null,
-      overview: "Selon IEEE 399 et CSA C22.1, nous validons la charge actuelle, les chutes de tension et les surcharges des transformateurs et équipements avec ETAP / EasyPower. Vous connaissez ainsi l'état réel de votre réseau et la capacité disponible pour de futurs ajouts.",
+      overview: "Basée sur les normes IEEE 399 et CSA C22.1, nous validons la charge actuelle, les chutes de tension et les surcharges des transformateurs et équipements avec ETAP / EasyPower. Ce service vous permettra de connaître l'état actuel de votre réseau et la capacité disponible pour de futurs ajouts et charges.",
       faq: [
         { q: "À quoi sert une étude d'écoulement de puissance ?",
           a: "Elle vérifie que les tensions restent dans les limites acceptables (±5 %), identifie les équipements surchargés et optimise la répartition des charges pour réduire les pertes énergétiques." },
@@ -1245,7 +1245,7 @@ var MODALS = {
       title: "Load Flow Analysis",
       subtitle: "IEEE 399 · ETAP · SKM · EasyPower",
       badge: null,
-      overview: "In accordance with IEEE 399 and CSA C22.1, we validate current loading, voltage drops and overloads of transformers and equipment using ETAP / EasyPower. You know the actual condition of your network and the capacity available for future additions.",
+      overview: "Based on IEEE 399 and CSA C22.1 standards, we validate current loading, voltage drops and overloads of transformers and equipment using ETAP / EasyPower. This service will allow you to know the current condition of your network and the capacity available for future additions and loads.",
       faq: [
         { q: "What does a load flow study accomplish?",
           a: "It verifies that voltages remain within acceptable limits (±5%), identifies overloaded equipment, and optimizes load distribution to reduce losses and energy costs." },
