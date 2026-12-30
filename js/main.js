@@ -1018,7 +1018,7 @@ var MODALS = {
       overview: "Basée sur les normes IEEE 399 et CSA C22.1, nous validons la charge actuelle, les chutes de tension et les surcharges des transformateurs et équipements avec ETAP / EasyPower. Ce service vous permettra de connaître l'état actuel de votre réseau et la capacité disponible pour de futurs ajouts et charges.",
       faq: [
         { q: "À quoi sert une étude d'écoulement de puissance ?",
-          a: "Elle vérifie que les tensions restent dans les limites acceptables (±5 %), identifie les équipements surchargés et optimise la répartition des charges pour réduire les pertes énergétiques." },
+          a: "Elle vérifie que les tensions restent dans les limites acceptables selon les normes, identifie les équipements surchargés et optimise la répartition des charges pour réduire les pertes énergétiques." },
         { q: "Dans quels cas est-elle nécessaire ?",
           a: "Lors de l'ajout de charges importantes (moteurs, VFD, datacentres), d'intégration d'énergies renouvelables, d'extension du réseau ou en cas de problèmes de tension." },
         { q: "Quels livrables sont fournis ?",
@@ -1248,7 +1248,7 @@ var MODALS = {
       overview: "Based on IEEE 399 and CSA C22.1 standards, we validate current loading, voltage drops and overloads of transformers and equipment using ETAP / EasyPower. This service will allow you to know the current condition of your network and the capacity available for future additions and loads.",
       faq: [
         { q: "What does a load flow study accomplish?",
-          a: "It verifies that voltages remain within acceptable limits (±5%), identifies overloaded equipment, and optimizes load distribution to reduce losses and energy costs." },
+          a: "It verifies that voltages remain within acceptable limits according to the standards, identifies overloaded equipment, and optimizes load distribution to reduce losses and energy costs." },
         { q: "When is it required?",
           a: "When adding significant loads (motors, VFDs, data centers), integrating renewables, expanding the network, or when voltage or power factor problems are observed." },
         { q: "What deliverables are provided?",
