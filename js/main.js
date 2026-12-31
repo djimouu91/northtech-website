@@ -44,8 +44,8 @@ const T = {
     s8_title: "Gestion des actifs électriques",
     s8_desc:  "Registre numérique de vos équipements (transformateurs, disjoncteurs, tableaux), suivi de leur état de santé, planification de la maintenance préventive et rapports de conformité — pour maximiser la durée de vie de votre infrastructure.",
 
-    s9_title: "Étude GPR — Montée de potentiel de terre",
-    s9_desc:  "Calcul de la montée de potentiel de terre (Ground Potential Rise) lors de défauts en sous-station — protection des personnes et des équipements de télécommunication selon IEEE Std 80 et CSA C22.3.",
+    s9_title: "Études électriques — Sous-stations HT/MT et MT/BT",
+    s9_desc:  "Études électriques des sous-stations haute, moyenne et basse tension : court-circuit, coordination des protections, arc flash et écoulement de puissance.",
 
     s10_title: "Étude de surtension transitoire",
     s10_desc:  "Simulation des surtensions de manœuvre et de foudre pour valider la coordination des parafoudres et la tenue diélectrique des équipements — conforme IEEE C62.41 et IEC 62271.",
@@ -407,8 +407,8 @@ const T = {
     s8_title: 'Electrical Asset Management',
     s8_desc:  'Digital registry of your electrical equipment (transformers, breakers, switchgear, panels), condition tracking, preventive maintenance scheduling, and compliance reporting — to maximize the lifespan of your infrastructure.',
 
-    s9_title: 'GPR Study — Ground Potential Rise',
-    s9_desc:  'Calculate ground potential rise during substation faults — protecting personnel and telecommunication equipment per IEEE Std 80 and CSA C22.3.',
+    s9_title: "Electrical studies — HV/MV and MV/LV substations",
+    s9_desc:  "Electrical studies for high-, medium- and low-voltage substations: short circuit, protection coordination, arc flash and load flow.",
 
     s10_title: 'Transient Voltage Study',
     s10_desc:  'Simulate switching and lightning surges to validate surge arrester coordination and equipment dielectric withstand — compliant with IEEE C62.41 and IEC 62271.',
@@ -924,7 +924,7 @@ function initArcExample() {
    A request button opens the contact form with its service already selected. */
 const SERVICE_OPTIONS = {
   s1: 'short-circuit', s2: 'coordination', s3: 'arc-flash', s4: 'sld', s5: 'load-flow',
-  s6: 'harmonics', s7: 'data-collection', s8: 'asset-management', s9: 'gpr',
+  s6: 'harmonics', s7: 'data-collection', s8: 'asset-management', s9: 'substation-studies',
   s10: 'transient-voltage', s11: 'maintenance', s12: 'thermography',
   s13: 'commissioning', s14: 'troubleshooting',
 };
