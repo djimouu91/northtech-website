@@ -67,7 +67,7 @@ const T = {
     gallery_title: 'Notre expertise en infrastructure électrique',
     gallery_desc:  "De la sous-station à l'armoire de distribution, nous intervenons directement sur les équipements pour des relevés précis et des études fiables.",
     gallery5_caption: "Réseaux de transport d'électricité",
-    gallery7_caption: "Études GPR — Sous-stations haute tension",
+    gallery7_caption: "Études électriques",
     gallery8_caption: "Inspection et gestion des actifs électriques",
 
     markets_tag:   'Couverture nationale',
@@ -430,7 +430,7 @@ const T = {
     gallery_title: 'Hands-On Electrical Infrastructure Expertise',
     gallery_desc:  'From substations to switchgear rooms, we work directly with equipment to ensure accurate field data and reliable studies.',
     gallery5_caption: 'Power Transmission Networks',
-    gallery7_caption: 'GPR Studies — High-Voltage Substations',
+    gallery7_caption: 'Electrical studies',
     gallery8_caption: 'Electrical Asset Inspection & Management',
 
     markets_tag:   'National Coverage',
