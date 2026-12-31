@@ -1278,7 +1278,8 @@ h1, h2, h3, h4 { text-wrap: balance; }
   .lbl__head svg { width: 21px; height: 19px; }
   .lbl__sub { font-size: 13px; padding: 4px 8px; }
   .lbl__cols dl { padding: 5px 9px 7px; }
-  .lbl__cols dl > p { font-size: 12px; margin-bottom: 0; }
+  .lbl__cols { grid-template-columns: 1.1fr 1fr; }
+  .lbl__cols dl > p { font-size: clamp(10.5px, 2.9vw, 12px); white-space: nowrap; margin-bottom: 0; }
   .lbl__cols dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 6px; }
   .lbl__cols dt { font-size: 12px; margin-top: 2px; }
   .lbl__cols dd { font-size: 13px; }
@@ -1286,7 +1287,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
   .lbl__foot { padding: 4px 9px; font-size: 11.5px; }
   .lbl__foot img { width: 84px; }
 }
-@media (max-width: 380px) {
+@media (max-width: 480px) {
   .lbl__cols dl { padding-inline: 6px; }
   .lbl__cols dl > div { gap: 0 3px; }
   .lbl__cols dt { font-size: 11px; }
