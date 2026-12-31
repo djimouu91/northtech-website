@@ -91,7 +91,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Load Flow Analysis",
-          "description": "Analyze active and reactive power distribution across the network to optimize voltage profiles and power factor."
+          "description": "Based on IEEE 399 and CSA C22.1 standards, we validate current loading, voltage drops and overloads of transformers and equipment using ETAP / EasyPower. This service will allow you to know the current condition of your network and the capacity available for future additions and loads."
         }
       },
       {
@@ -174,7 +174,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261230-7">
+  <link rel="stylesheet" href="../css/style.css?v=20261231-1">
 </head>
 <body>
   <a class="skip-link" data-i18n="skip" href="#services">Skip to content</a>
@@ -272,7 +272,7 @@
           </button>
           <button type="button" class="reel__dot" aria-label="Arc flash studies"></button>
           <button type="button" class="reel__dot" aria-label="Single-line diagrams"></button>
-          <button type="button" class="reel__dot" aria-label="Infrared thermography"></button>
+          <button type="button" class="reel__dot" aria-label="Inspection thermographique"></button>
           <button type="button" class="reel__dot" aria-label="Power system studies"></button>
         </div>
       </div>
@@ -331,7 +331,7 @@
         </article>
         <article class="svc svc--half">
           <div class="svc__visual" style="flex-direction:column;gap:14px">
-            <img src="../images/disjoncteur.svg" alt="Circuit breaker and protective fuses side by side" loading="lazy" style="width:100%;height:340px;object-fit:contain;object-position:center;border-radius:8px;display:block;background:#fff">
+            <img src="../images/disjoncteur.svg" alt="Disjoncteur et fusibles de protection côte à côte" loading="lazy" style="width:100%;height:340px;object-fit:contain;object-position:center;border-radius:8px;display:block;background:#fff">
             <svg class="chart " viewBox="0 0 340 170" aria-hidden="true" focusable="false">
               <text x="0" y="47" text-anchor="start" data-i18n="c_b1">600 V board</text>
               <rect x="104" y="34" width="190" height="18" rx="4" class="track"/>
@@ -359,7 +359,7 @@
         </article>
         <article class="svc svc--half">
           <div class="svc__visual">
-            <img src="../images/coordination.svg" alt="TCC coordination curves and SEL protection relay" loading="lazy" style="width:100%;height:340px;object-fit:contain;object-position:center;border-radius:8px;display:block;background:#fff">
+            <img src="../images/coordination.svg" alt="Courbes de coordination TCC et relais de protection SEL" loading="lazy" style="width:100%;height:340px;object-fit:contain;object-position:center;border-radius:8px;display:block;background:#fff">
           </div>
           <h4 class="svc__title"><button type="button" data-service="s2" aria-haspopup="dialog" data-i18n="s2_title">Protective Device Coordination</button></h4>
           <p class="svc__desc" data-i18n="s2_short">During a fault, only the closest device should trip. We set your protection so everything else stays on.</p>
@@ -368,7 +368,7 @@
         </article>
         <article class="svc ">
           <div class="svc__visual">
-            <img src="../images/schema-unifilaire.svg" alt="Realistic single-line diagram of an electrical installation" loading="lazy" style="width:100%;height:170px;object-fit:contain;border-radius:8px;display:block;background:#fff">
+            <img src="../images/schema-unifilaire.svg" alt="Schéma unifilaire réaliste d'une installation électrique" loading="lazy" style="width:100%;height:170px;object-fit:contain;border-radius:8px;display:block;background:#fff">
           </div>
           <h4 class="svc__title"><button type="button" data-service="s4" aria-haspopup="dialog" data-i18n="s4_title">Single-Line Diagrams</button></h4>
           <p class="svc__desc" data-i18n="s4_short">The up-to-date map of your installation, surveyed on site and delivered in DWG, PDF and SVG.</p>
@@ -377,7 +377,7 @@
         </article>
         <article class="svc ">
           <div class="svc__visual">
-            <img src="../images/expertise-transformer.svg" alt="Outdoor power transformer" loading="lazy" style="width:100%;height:170px;object-fit:cover;border-radius:8px;display:block;background:#fff">
+            <img src="../images/expertise-transformer.svg" alt="Transformateur de puissance extérieur" loading="lazy" style="width:100%;height:170px;object-fit:cover;border-radius:8px;display:block;background:#fff">
           </div>
           <h4 class="svc__title"><button type="button" data-service="s5" aria-haspopup="dialog" data-i18n="s5_title">Load Flow Analysis</button></h4>
           <p class="svc__desc" data-i18n="s5_short">Based on IEEE 399 and CSA C22.1 standards, we validate current loading, voltage drops and overloads of transformers and equipment using ETAP / EasyPower. This service will allow you to know the current condition of your network and the capacity available for future additions and loads.</p>
@@ -890,6 +890,7 @@
           <input type="text" name="_gotcha" class="form__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
           <button type="submit" class="btn btn--primary btn--block" data-i18n="form_submit">Send Request</button>
           <p class="form__note" data-i18n="form_note">Response guaranteed within 24 business hours</p>
+          <p class="form__privacy" data-i18n="form_privacy">Your information is used only to handle and follow up on your request. <a href="privacy/">Privacy policy</a></p>
           <div class="form__success" id="form-success" role="status" hidden>
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="#185FA5" stroke-width="1.8"/><path d="M8 12l3 3 5-5" stroke="#185FA5" stroke-width="2" stroke-linecap="round"/></svg>
             <span data-i18n="form_success">Request sent! We'll get back to you within 24h.</span>
@@ -950,12 +951,13 @@
 
       <div class="footer__bottom">
         <p data-i18n="footer_copy">© 2026 NorthTech Engineering Inc. All rights reserved.</p>
+        <p><a href="privacy/" data-i18n="footer_privacy">Privacy policy</a></p>
         <p class="footer__legal" data-i18n="footer_legal">NorthTech Ingénierie Inc. (Quebec) · northtechconsulting.ca</p>
       </div>
     </div>
   </footer>
 
-  <script src="../js/main.js?v=20261230-5"></script>
+  <script src="../js/main.js?v=20261231-1"></script>
 
   <!-- ============ SERVICE MODAL ============ -->
   <div class="modal-overlay" id="modal-overlay" aria-hidden="true">

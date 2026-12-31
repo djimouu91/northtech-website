@@ -42,4 +42,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/services/schema-unifilaire/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/services/schema-unifilaire/"/>
   </url>
+  <url>
+    <loc>https://northtechconsulting.ca/confidentialite/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://northtechconsulting.ca/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/privacy/"/>
+  </url>
 </urlset>

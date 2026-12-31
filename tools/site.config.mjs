@@ -63,6 +63,9 @@ export const EN_STRINGS = {
   'Appareillage de commutation industriel et disjoncteurs': 'Industrial switchgear and circuit breakers',
 };
 
+// Privacy policy pages, edited by hand in each language.
+export const PRIVACY_PATHS = { fr: 'confidentialite/', en: 'en/privacy/' };
+
 export const SERVICE_PAGES = [
   { slug: 'arc-flash',
     fr: { title: 'Étude arc flash CSA Z462 partout au Canada — NorthTech', description: "Étude arc flash conforme CSA Z462 et IEEE 1584-2018 partout au Canada : énergie incidente, EPI, étiquettes réglementaires." },
