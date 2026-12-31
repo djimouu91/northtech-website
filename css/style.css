@@ -1254,6 +1254,24 @@ h1, h2, h3, h4 { text-wrap: balance; }
 .lbl__foot img { width: 110px; height: auto; }
 .lbl figcaption { font-size: 13px; color: #E6D3F2; margin-top: 8px; }
 
+.lbl__head { transition: background-color 200ms ease, color 200ms ease; }
+.lbl__ppe { border-top: 2px solid #111; padding: 8px 12px; font-size: 14px; font-weight: 700; line-height: 1.35; min-height: 3.6em; display: flex; align-items: center; }
+/* Above 40 cal/cm² the label becomes DANGER, white on red */
+.lbl--danger .lbl__head { background: #C8102E; color: #fff; }
+.lbl--danger .lbl__head svg path:first-child { fill: #fff; }
+.lbl--danger .lbl__head svg path:last-child { stroke: #C8102E; }
+.lbl--danger .lbl__card { border-color: #C8102E; }
+.lbl--danger .lbl__ppe, .lbl--danger #lbl-energy { color: #C8102E; }
+/* One column: keep the label right under the slider that drives it */
+@media (max-width: 1024px) {
+  .svc--arc .svc__arc-copy { display: contents; }
+  .svc--arc .svc__arc-copy > * { margin-inline: 24px; order: 0; }
+  .svc--arc .svc__badge { justify-self: start; margin-top: 28px; }
+  .svc--arc .arc { order: 1; margin-top: 28px; }
+  .svc--arc .svc__arc-copy > .lbl { order: 2; width: auto; margin-top: 24px; }
+  .svc--arc .svc__arc-copy > .svc__actions { order: 3; width: auto; margin-bottom: 28px; }
+}
+
 /* Field work visuals */
 .plate { width: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .plate__title { font-weight: 700; color: var(--ink); }
