@@ -43,6 +43,26 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/services/schema-unifilaire/"/>
   </url>
   <url>
+    <loc>https://northtechconsulting.ca/services/ecoulement-puissance/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/services/ecoulement-puissance/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/services/ecoulement-puissance/"/>
+  </url>
+  <url>
+    <loc>https://northtechconsulting.ca/en/services/ecoulement-puissance/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/services/ecoulement-puissance/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/services/ecoulement-puissance/"/>
+  </url>
+  <url>
+    <loc>https://northtechconsulting.ca/services/analyse-harmonique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/services/analyse-harmonique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/services/analyse-harmonique/"/>
+  </url>
+  <url>
+    <loc>https://northtechconsulting.ca/en/services/analyse-harmonique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/services/analyse-harmonique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/services/analyse-harmonique/"/>
+  </url>
+  <url>
     <loc>https://northtechconsulting.ca/confidentialite/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://northtechconsulting.ca/confidentialite/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://northtechconsulting.ca/en/privacy/"/>

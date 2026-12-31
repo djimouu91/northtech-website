@@ -44,8 +44,8 @@ const T = {
     s8_title: "Gestion des actifs électriques",
     s8_desc:  "Registre numérique de vos équipements (transformateurs, disjoncteurs, tableaux), suivi de leur état de santé, planification de la maintenance préventive et rapports de conformité — pour maximiser la durée de vie de votre infrastructure.",
 
-    s9_title: "Étude GPR — Montée de potentiel de terre",
-    s9_desc:  "Calcul de la montée de potentiel de terre (Ground Potential Rise) lors de défauts en sous-station — protection des personnes et des équipements de télécommunication selon IEEE Std 80 et CSA C22.3.",
+    s9_title: "Études électriques — Sous-stations HT/MT et MT/BT",
+    s9_desc:  "Études électriques des sous-stations haute, moyenne et basse tension : court-circuit, coordination des protections, arc flash et écoulement de puissance.",
 
     s10_title: "Étude de surtension transitoire",
     s10_desc:  "Simulation des surtensions de manœuvre et de foudre pour valider la coordination des parafoudres et la tenue diélectrique des équipements — conforme IEEE C62.41 et IEC 62271.",
@@ -67,7 +67,7 @@ const T = {
     gallery_title: 'Notre expertise en infrastructure électrique',
     gallery_desc:  "De la sous-station à l'armoire de distribution, nous intervenons directement sur les équipements pour des relevés précis et des études fiables.",
     gallery5_caption: "Réseaux de transport d'électricité",
-    gallery7_caption: "Études GPR — Sous-stations haute tension",
+    gallery7_caption: "Études électriques — Sous-stations HT/MT et MT/BT",
     gallery8_caption: "Inspection et gestion des actifs électriques",
 
     markets_tag:   'Couverture nationale',
@@ -188,12 +188,29 @@ const T = {
     arc_s: "0,50 s",
     arc_label: "Temps d'élimination du défaut",
     arc_unit: "cal/cm² d'énergie incidente",
-    arc_hint: "Déplacez le curseur : à courant et distance constants, l'énergie est proportionnelle à la durée de l'arc. Exemple illustratif.",
+    arc_try: "Glissez pour augmenter ou réduire l'arc",
+    arc_hint: "Calculé selon IEEE 1584-2018 : 600 V, 12 kA, électrodes verticales en boîtier (VCB), écart de 25 mm. Exemple illustratif.",
+    lb_warn: "AVERTISSEMENT",
+    lb_danger: "DANGER",
+    lb_sub: "Danger d'arc électrique et de choc",
+    lb_arc: "Danger d'arc électrique",
+    lb_shock: "Danger de choc",
+    lb_e: "Énergie",
+    lb_d: "Distance",
+    lb_b: "Périmètre",
+    lb_v: "Tension",
+    lb_l: "Accès limité",
+    lb_r: "Accès restreint",
+    lb_m1: "1,0 m",
+    lb_m2: "0,3 m",
+    lb_ex: "Exemple d'étiquette, relié au curseur",
+    fl_title: "Énergie incidente qui se dégage devant un panneau électrique lors d'un arc",
+    fl_limit: "Périmètre d'arc électrique (1,2 cal/cm²) :",
     arc_l0: "Sous le seuil de brûlure au 2<sup>e</sup> degré (1,2 cal/cm²)",
     arc_l1: "Vêtements cotés arc d'au moins 8 cal/cm²",
     arc_l2: "Vêtements cotés arc d'au moins 25 cal/cm²",
     arc_l3: "Vêtements cotés arc d'au moins 40 cal/cm²",
-    arc_l4: "Au-delà de 40 cal/cm² : réduire l'énergie à la source",
+    arc_l4: "Au-delà de 40 cal/cm² : recommandé de ne pas travailler sous tension",
     a_eq: "Équipement",
     a_state: "État",
     a_next: "Prochaine étape",
@@ -291,6 +308,7 @@ const T = {
     af_tag: 'Étude arc flash · Partout au Canada',
     af_title: "Étude arc flash conforme CSA Z462",
     af_intro: "Des centaines d'études arc flash, de court-circuit et de coordination réalisées : nous évaluons le risque d'arc électrique et calculons l'énergie incidente libérée devant chaque équipement en cas de défaut, puis fournissons les distances de sécurité, les EPI requis et les étiquettes à apposer, afin d'assurer la protection des travailleurs et la conformité aux normes CSA Z462, NFPA 70E et IEEE 1584-2018.",
+    af_norms: "Nous appliquons les éditions les plus récentes de ces normes.",
     af_d1: "Énergie incidente (cal/cm²) par équipement, méthode IEEE 1584-2018",
     af_d2: "Limite d'arc flash et distances d'approche (limitée et restreinte)",
     af_d3: "Catégories d'EPI selon CSA Z462 / NFPA 70E",
@@ -318,6 +336,36 @@ const T = {
     cc_a2: "Après un changement de transformateur, une hausse du courant de défaut du distributeur, l'ajout de moteurs ou de génération, ou lors de la revue quinquennale prévue par CSA Z462 pour l'arc flash, puisque les deux études partagent le même modèle.",
     cc_q3: "Quels logiciels utilisez-vous ?",
     cc_a3: "ETAP, SKM et EasyPower selon le mandat, avec des courbes TCC lisibles jointes au rapport pour vos équipes de maintenance.",
+    lf_tag: "Écoulement de puissance · Partout au Canada",
+    lf_title: "Étude d'écoulement de puissance",
+    lf_intro: "Nous calculons les tensions et la charge de chaque transformateur, câble et tableau de votre réseau. Vous savez ce qui est surchargé aujourd'hui et quelle capacité il vous reste pour ajouter des équipements.",
+    lf_d1: "Profil de tension à chaque niveau du réseau",
+    lf_d2: "Taux de charge des transformateurs et des câbles",
+    lf_d3: "Facteur de puissance par nœud",
+    lf_d4: "Liste des équipements surchargés, par priorité",
+    lf_d5: "Capacité disponible pour de futures charges",
+    lf_d6: "Recommandations : réglage de prises, condensateurs, répartition des charges",
+    lf_q1: "Quand faut-il une étude d'écoulement de puissance ?",
+    lf_a1: "Avant d'ajouter une charge importante (moteurs, variateurs, centre de données), d'intégrer de l'énergie renouvelable ou d'agrandir le réseau, et quand vous observez des problèmes de tension.",
+    lf_q2: "Peut-on simuler un projet avant de le réaliser ?",
+    lf_a2: "Oui. Une fois votre réseau modélisé, nous comparons l'état actuel et le scénario prévu. Vous voyez si vos équipements suffisent avant d'acheter ou de construire.",
+    lf_q3: "Peut-on la combiner avec d'autres études ?",
+    lf_a3: "Oui. Le même modèle sert aux études de court-circuit, de coordination et d'arc flash, ce qui évite de refaire la collecte de données.",
+    ha_tag: "Analyse harmonique · Partout au Canada",
+    ha_title: "Analyse harmonique et qualité de l'énergie",
+    ha_intro: "Les variateurs de vitesse et l'électronique de puissance déforment le courant : transformateurs qui chauffent, disjoncteurs qui déclenchent sans raison apparente. Nous mesurons cette distorsion, la comparons aux limites IEEE 519 et proposons la solution adaptée.",
+    ha_d1: "Mesures sur place avec un analyseur de qualité d'énergie",
+    ha_d2: "Distorsion en tension et en courant (THD et TDD)",
+    ha_d3: "Comparaison aux limites de la norme IEEE 519",
+    ha_d4: "Identification des charges qui causent les harmoniques",
+    ha_d5: "Simulation de différents scénarios de charge",
+    ha_d6: "Solutions de filtrage recommandées, par priorité",
+    ha_q1: "Quels sont les signes d'un problème d'harmoniques ?",
+    ha_a1: "Transformateurs et câbles qui surchauffent, disjoncteurs qui déclenchent sans cause apparente, équipements électroniques perturbés et pertes d'énergie plus élevées.",
+    ha_q2: "Comment mesurez-vous les harmoniques ?",
+    ha_a2: "Nous installons des analyseurs de qualité d'énergie sur place, puis nous modélisons votre réseau dans ETAP ou EasyPower pour simuler différents scénarios de charge.",
+    ha_q3: "Quelles solutions existent ?",
+    ha_a3: "Filtres passifs ou actifs, réactances de ligne pour les variateurs, transformateurs zig-zag ou isolation des charges en cause. Le choix dépend des mesures et de votre réseau.",
     sld_tag: 'Schéma unifilaire · Partout au Canada',
     sld_title: "Schémas unifilaires à jour, relevés sur le terrain",
     sld_intro: "Le schéma unifilaire est la carte de votre installation : sans lui, aucune étude n'est fiable. Nous relevons vos équipements sur place et livrons un schéma clair, conforme et facile à maintenir.",
@@ -375,8 +423,8 @@ const T = {
     s8_title: 'Electrical Asset Management',
     s8_desc:  'Digital registry of your electrical equipment (transformers, breakers, switchgear, panels), condition tracking, preventive maintenance scheduling, and compliance reporting — to maximize the lifespan of your infrastructure.',
 
-    s9_title: 'GPR Study — Ground Potential Rise',
-    s9_desc:  'Calculate ground potential rise during substation faults — protecting personnel and telecommunication equipment per IEEE Std 80 and CSA C22.3.',
+    s9_title: "Electrical studies — HV/MV and MV/LV substations",
+    s9_desc:  "Electrical studies for high-, medium- and low-voltage substations: short circuit, protection coordination, arc flash and load flow.",
 
     s10_title: 'Transient Voltage Study',
     s10_desc:  'Simulate switching and lightning surges to validate surge arrester coordination and equipment dielectric withstand — compliant with IEEE C62.41 and IEC 62271.',
@@ -398,7 +446,7 @@ const T = {
     gallery_title: 'Hands-On Electrical Infrastructure Expertise',
     gallery_desc:  'From substations to switchgear rooms, we work directly with equipment to ensure accurate field data and reliable studies.',
     gallery5_caption: 'Power Transmission Networks',
-    gallery7_caption: 'GPR Studies — High-Voltage Substations',
+    gallery7_caption: 'Electrical studies — HV/MV and MV/LV substations',
     gallery8_caption: 'Electrical Asset Inspection & Management',
 
     markets_tag:   'National Coverage',
@@ -519,12 +567,29 @@ const T = {
     arc_s: "0.50 s",
     arc_label: "Fault clearing time",
     arc_unit: "cal/cm² of incident energy",
-    arc_hint: "Move the slider: at constant current and distance, energy is proportional to arc duration. Illustrative example.",
+    arc_try: "Drag to increase or reduce the arc flash",
+    arc_hint: "Calculated to IEEE 1584-2018: 600 V, 12 kA, vertical electrodes in a box (VCB), 25 mm gap. Illustrative example.",
+    lb_warn: "WARNING",
+    lb_danger: "DANGER",
+    lb_sub: "Arc flash and shock hazard",
+    lb_arc: "Arc flash hazard",
+    lb_shock: "Shock hazard",
+    lb_e: "Energy",
+    lb_d: "Distance",
+    lb_b: "Boundary",
+    lb_v: "Voltage",
+    lb_l: "Limited",
+    lb_r: "Restricted",
+    lb_m1: "1.0 m",
+    lb_m2: "0.3 m",
+    lb_ex: "Sample label, linked to the slider",
+    fl_title: "Incident energy released in front of an electrical panel during an arc flash",
+    fl_limit: "Arc flash boundary (1.2 cal/cm²):",
     arc_l0: "Below the second-degree burn threshold (1.2 cal/cm²)",
     arc_l1: "Arc-rated clothing of at least 8 cal/cm²",
     arc_l2: "Arc-rated clothing of at least 25 cal/cm²",
     arc_l3: "Arc-rated clothing of at least 40 cal/cm²",
-    arc_l4: "Above 40 cal/cm²: reduce the energy at the source",
+    arc_l4: "Above 40 cal/cm²: energized work not recommended",
     a_eq: "Equipment",
     a_state: "Condition",
     a_next: "Next step",
@@ -622,6 +687,7 @@ const T = {
     af_tag: 'Arc flash study · Across Canada',
     af_title: "CSA Z462 arc flash study",
     af_intro: "Hundreds of arc flash, short-circuit and coordination studies completed: we assess the arc flash hazard and calculate the incident energy released at each piece of equipment in the event of a fault, then provide the safety distances, required PPE and labels to install, to ensure worker protection and compliance with CSA Z462, NFPA 70E and IEEE 1584-2018.",
+    af_norms: "We apply the most recent editions of these standards.",
     af_d1: "Incident energy (cal/cm²) per equipment, IEEE 1584-2018 method",
     af_d2: "Arc flash boundary and approach boundaries (limited and restricted)",
     af_d3: "PPE categories per CSA Z462 / NFPA 70E",
@@ -649,6 +715,36 @@ const T = {
     cc_a2: "After a transformer change, an increase in utility fault current, added motors or generation, or at the five-year CSA Z462 arc flash review, since both studies share the same model.",
     cc_q3: "Which software do you use?",
     cc_a3: "ETAP, SKM and EasyPower depending on the mandate, with readable TCC curves included in the report for your maintenance teams.",
+    lf_tag: "Load flow · Across Canada",
+    lf_title: "Load flow study",
+    lf_intro: "We calculate voltages and loading for every transformer, cable and panel in your network. You know what is overloaded today and how much capacity remains for new equipment.",
+    lf_d1: "Voltage profile at every level of the network",
+    lf_d2: "Transformer and cable loading",
+    lf_d3: "Power factor at each node",
+    lf_d4: "Overloaded equipment, ranked by priority",
+    lf_d5: "Capacity available for future loads",
+    lf_d6: "Recommendations: tap settings, capacitors, load distribution",
+    lf_q1: "When is a load flow study needed?",
+    lf_a1: "Before adding a significant load (motors, drives, data centre), integrating renewable energy or expanding the network, and when you notice voltage problems.",
+    lf_q2: "Can you simulate a project before it is built?",
+    lf_a2: "Yes. Once your network is modelled, we compare its current state with the planned scenario. You see whether your equipment is sufficient before you buy or build.",
+    lf_q3: "Can it be combined with other studies?",
+    lf_a3: "Yes. The same model is used for short-circuit, coordination and arc flash studies, so data does not have to be collected twice.",
+    ha_tag: "Harmonic analysis · Across Canada",
+    ha_title: "Harmonic analysis and power quality",
+    ha_intro: "Variable speed drives and power electronics distort the current: transformers run hot and breakers trip for no apparent reason. We measure this distortion, compare it with IEEE 519 limits and propose the right solution.",
+    ha_d1: "On-site measurements with a power quality analyzer",
+    ha_d2: "Voltage and current distortion (THD and TDD)",
+    ha_d3: "Comparison with IEEE 519 limits",
+    ha_d4: "Identification of the loads causing harmonics",
+    ha_d5: "Simulation of different load scenarios",
+    ha_d6: "Recommended filtering solutions, ranked by priority",
+    ha_q1: "What are the signs of a harmonics problem?",
+    ha_a1: "Overheating transformers and cables, breakers tripping for no apparent reason, disturbed electronic equipment and higher energy losses.",
+    ha_q2: "How do you measure harmonics?",
+    ha_a2: "We install power quality analyzers on site, then model your network in ETAP or EasyPower to simulate different load scenarios.",
+    ha_q3: "What solutions are available?",
+    ha_a3: "Passive or active filters, line reactors for drives, zigzag transformers, or isolating the loads responsible. The choice depends on the measurements and on your network.",
     sld_tag: 'Single-line diagram · Across Canada',
     sld_title: "Up-to-date single-line diagrams, surveyed in the field",
     sld_intro: "The single-line diagram is the map of your installation: without it, no study is reliable. We survey your equipment on site and deliver a clear, compliant diagram that is easy to maintain.",
@@ -752,10 +848,16 @@ function initActiveNav() {
 }
 
 /* === ARC FLASH EXAMPLE ===
-   At constant current and working distance, incident energy grows in proportion
-   to arc duration. The rate below is an example, not a study result. */
-const ARC_CAL_PER_SECOND = 24;
+   IEEE 1584-2018, full arcing current: 600 V, 12 kA bolted fault, VCB, 25 mm gap,
+   508 x 508 mm box (CF = 1.0), 455 mm working distance. Incident energy is then
+   22.794 cal/cm² per second of arc. An example, not a study result. */
+const ARC_CAL_PER_SECOND = 22.794;
 const ARC_LEVELS = [1.2, 8, 25, 40]; // cal/cm²
+
+/* Drawing: how far each energy level reaches. The energy on the slider is the one
+   at the working distance; it falls with distance to the power 1.598 (IEEE 1584-2018,
+   VCB at 600 V). */
+const FLASH = { x: 82, unitsPerMetre: 91, workingDistance: 0.455, exponent: 1.598 };
 
 // ─── HERO IMAGE REEL ──────────────────────────────────────────────────
 // The track is a native horizontal scroller, so swiping works without this.
@@ -830,7 +932,9 @@ function initArcExample() {
     const high = ARC_LEVELS[passed] ?? 2 * ARC_CAL_PER_SECOND;
     const position = (passed + (energy - low) / (high - low)) * 20;
 
-    document.getElementById('arc-energy').textContent = number(energy, energy < 10 ? 1 : 0);
+    // One decimal near 40, so that a DANGER label never reads "40".
+    const shown = number(energy, energy < 10 || Math.abs(energy - 40) < 1 ? 1 : 0);
+    document.getElementById('arc-energy').textContent = shown;
     document.getElementById('arc-seconds').textContent = `${number(seconds, 2)} s`;
     document.getElementById('arc-marker').style.left = `${position}%`;
     const level = document.getElementById('arc-level');
@@ -838,6 +942,20 @@ function initArcExample() {
       level.dataset.level = passed;
       level.innerHTML = T[lang][`arc_l${passed}`];
     }
+    const reach = limit => FLASH.workingDistance * (energy / limit) ** (1 / FLASH.exponent);
+    ARC_LEVELS.forEach((limit, i) =>
+      document.getElementById(`flash-z${i}`).setAttribute('r', (reach(limit) * FLASH.unitsPerMetre).toFixed(1)));
+    const boundary = reach(ARC_LEVELS[0]);
+    const end = (FLASH.x + boundary * FLASH.unitsPerMetre).toFixed(1);
+    document.getElementById('flash-dim').setAttribute('d', `M${FLASH.x} 226v12M${FLASH.x} 232H${end}M${end} 226v12`);
+    document.getElementById('flash-limit').textContent = `${number(boundary, 2)} m`;
+    document.getElementById('lbl-energy').textContent = shown;
+    document.getElementById('lbl-boundary').textContent = `${number(boundary, 2)} m`;
+    // Same wording as the clothing line; above the last level the label turns to DANGER.
+    const danger = passed === ARC_LEVELS.length;
+    document.getElementById('lbl').classList.toggle('lbl--danger', danger);
+    document.getElementById('lbl-word').textContent = T[lang][danger ? 'lb_danger' : 'lb_warn'];
+    document.getElementById('lbl-ppe').innerHTML = T[lang][`arc_l${passed}`];
     slider.setAttribute('aria-valuetext', `${number(seconds, 2)} s`);
   };
   slider.addEventListener('input', update);
@@ -848,7 +966,7 @@ function initArcExample() {
    A request button opens the contact form with its service already selected. */
 const SERVICE_OPTIONS = {
   s1: 'short-circuit', s2: 'coordination', s3: 'arc-flash', s4: 'sld', s5: 'load-flow',
-  s6: 'harmonics', s7: 'data-collection', s8: 'asset-management', s9: 'gpr',
+  s6: 'harmonics', s7: 'data-collection', s8: 'asset-management', s9: 'substation-studies',
   s10: 'transient-voltage', s11: 'maintenance', s12: 'thermography',
   s13: 'commissioning', s14: 'troubleshooting',
 };

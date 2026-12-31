@@ -121,8 +121,8 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Étude GPR — Montée de potentiel de terre",
-          "description": "Calcul de la montée de potentiel de terre (Ground Potential Rise) lors de défauts en sous-station — protection des personnes et des équipements de télécommunication selon IEEE Std 80 et CSA C22.3."
+          "name": "Études électriques — Sous-stations HT/MT et MT/BT",
+          "description": "Études électriques des sous-stations haute, moyenne et basse tension : court-circuit, coordination des protections, arc flash et écoulement de puissance."
         }
       },
       {
@@ -173,7 +173,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261231-1">
+  <link rel="stylesheet" href="css/style.css?v=20261231-13">
 </head>
 <body>
   <a class="skip-link" data-i18n="skip" href="#services">Aller au contenu</a>
@@ -309,6 +309,19 @@
             <h4 class="svc__title" data-i18n="s3_title">Étude arc flash</h4>
             <p class="svc__desc" data-i18n="s3_short">Nous évaluons le risque d'arc électrique et calculons l'énergie incidente libérée devant chaque équipement en cas de défaut. Nous fournissons les distances de sécurité, les EPI requis et les étiquettes à apposer, afin d'assurer la protection des travailleurs et la conformité aux normes CSA Z462 et NFPA 70E.</p>
             <ul class="svc__norms"><li>CSA Z462</li><li>NFPA 70E</li><li>IEEE 1584-2018</li></ul>
+            <figure class="lbl" id="lbl">
+              <div class="lbl__card">
+                <p class="lbl__head"><svg viewBox="0 0 30 27" aria-hidden="true"><path d="M15 1 29 26H1z" fill="#111"/><path d="M15 10v8M15 21v2" stroke="#F58220" stroke-width="2.6"/></svg><span id="lbl-word" data-i18n="lb_warn">AVERTISSEMENT</span></p>
+                <p class="lbl__sub" data-i18n="lb_sub">Danger d'arc électrique et de choc</p>
+                <div class="lbl__cols">
+                  <dl><p data-i18n="lb_arc">Danger d'arc électrique</p><div><dt data-i18n="lb_e">Énergie</dt><dd><span id="lbl-energy">11</span> cal/cm²</dd></div><div><dt data-i18n="lb_d">Distance</dt><dd>455 mm</dd></div><div><dt data-i18n="lb_b">Périmètre</dt><dd id="lbl-boundary">1,86 m</dd></div></dl>
+                  <dl><p data-i18n="lb_shock">Danger de choc</p><div><dt data-i18n="lb_v">Tension</dt><dd>600 V</dd></div><div><dt data-i18n="lb_l">Accès limité</dt><dd data-i18n="lb_m1">1,0 m</dd></div><div><dt data-i18n="lb_r">Accès restreint</dt><dd data-i18n="lb_m2">0,3 m</dd></div></dl>
+                </div>
+                <p class="lbl__ppe"><span id="lbl-ppe" data-i18n="arc_l2">Vêtements cotés arc d'au moins 25 cal/cm²</span></p>
+                <p class="lbl__foot"><span>CSA Z462 · IEEE 1584</span><img src="images/logo-full.svg" alt="NorthTech" width="110" height="16"></p>
+              </div>
+              <figcaption data-i18n="lb_ex">Exemple d'étiquette, relié au curseur</figcaption>
+            </figure>
             <div class="svc__actions">
               <a class="btn btn--gold" data-i18n="ask" href="#contact" data-request="s3">Demander cette étude</a>
               <button class="btn btn--ghost" data-i18n="more" type="button" data-service="s3" aria-haspopup="dialog">Voir le détail</button>
@@ -316,21 +329,49 @@
             </div>
           </div>
           <div class="arc" id="arc">
-            <p class="arc__value"><output id="arc-energy" for="arc-time">12</output><span data-i18n="arc_unit">cal/cm² d'énergie incidente</span></p>
+            <!-- Drawn to scale: 91 units = 1 m. js/main.js sizes the zones from the slider. -->
+            <svg class="flash" viewBox="0 0 520 242" role="img" aria-labelledby="flash-title">
+              <title id="flash-title" data-i18n="fl_title">Énergie incidente qui se dégage devant un panneau électrique lors d'un arc</title>
+              <defs>
+                <clipPath id="flash-room"><rect x="82" y="0" width="438" height="212"/></clipPath>
+                <radialGradient id="flash-core"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#FFE9A8"/><stop offset="1" stop-color="#F3C75C" stop-opacity="0"/></radialGradient>
+              </defs>
+              <g clip-path="url(#flash-room)">
+                <circle class="flash__zone" id="flash-z0" cx="82" cy="103" r="168" fill="#FBE7B5" fill-opacity=".16" stroke="#FBE7B5" stroke-dasharray="6 5"/>
+                <circle class="flash__zone" id="flash-z1" cx="82" cy="103" r="53" fill="#F3C75C" fill-opacity=".38"/>
+                <circle class="flash__zone" id="flash-z2" cx="82" cy="103" r="26" fill="#EB9A3C" fill-opacity=".6"/>
+                <circle class="flash__zone" id="flash-z3" cx="82" cy="103" r="20" fill="#CC3B30" fill-opacity=".75"/>
+                <circle class="flash__core" cx="82" cy="103" r="22" fill="url(#flash-core)"/>
+              </g>
+              <g class="flash__person">
+                <circle cx="136" cy="65" r="12"/>
+                <path d="M136 80c-11 0-15 7-15 16v44h7v72h7v-62h3v62h7v-72h7V96c0-9-5-16-16-16z"/>
+              </g>
+              <g class="flash__panel">
+                <rect x="8" y="30" width="74" height="182" rx="3"/>
+                <path d="M16 40h50v74H16zM16 122h50v80H16z"/>
+                <rect x="70" y="92" width="12" height="22" rx="2" class="flash__breaker"/>
+              </g>
+              <path class="flash__floor" d="M0 212h520"/>
+              <g class="flash__dim"><path id="flash-dim" d="M82 226v12M82 232H250M250 226v12"/></g>
+            </svg>
+            <p class="flash__caption"><span data-i18n="fl_limit">Périmètre d'arc électrique (1,2 cal/cm²) :</span> <strong id="flash-limit">1,86 m</strong></p>
+            <p class="arc__value"><output id="arc-energy" for="arc-time">11</output><span data-i18n="arc_unit">cal/cm² d'énergie incidente</span></p>
             <div class="arc__scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b id="arc-marker"></b></div>
             <div class="arc__ticks" aria-hidden="true"><span data-i18n="c_12">1,2</span><span>8</span><span>25</span><span>40</span></div>
             <p class="arc__level" id="arc-level" aria-live="polite" data-i18n="arc_l2">Vêtements cotés arc d'au moins 25 cal/cm²</p>
+            <p class="arc__try"><svg viewBox="0 0 30 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3 2 9l6 6M22 3l6 6-6 6M3 9h24"/></svg><span data-i18n="arc_try">Glissez pour augmenter ou réduire l'arc</span></p>
             <div class="arc__control">
               <label data-i18n="arc_label" for="arc-time">Temps d'élimination du défaut</label>
               <span id="arc-seconds" data-i18n="arc_s">0,50 s</span>
               <input type="range" id="arc-time" min="0.02" max="2" step="0.01" value="0.5">
             </div>
-            <p class="arc__hint" data-i18n="arc_hint">Déplacez le curseur : à courant et distance constants, l'énergie est proportionnelle à la durée de l'arc. Exemple illustratif.</p>
+            <p class="arc__hint" data-i18n="arc_hint">Calculé selon IEEE 1584-2018 : 600 V, 12 kA, électrodes verticales en boîtier (VCB), écart de 25 mm. Exemple illustratif.</p>
           </div>
         </article>
         <article class="svc svc--half">
           <div class="svc__visual" style="flex-direction:column;gap:14px">
-            <img src="images/disjoncteur.svg" alt="Disjoncteur et fusibles de protection côte à côte" loading="lazy" style="width:100%;height:340px;object-fit:contain;object-position:center;border-radius:8px;display:block;background:#fff">
+            <span class="svc__photo"><img src="images/disjoncteur.svg" alt="Disjoncteur et fusibles de protection côte à côte" loading="lazy"></span>
             <svg class="chart " viewBox="0 0 340 170" aria-hidden="true" focusable="false">
               <text x="0" y="47" text-anchor="start" data-i18n="c_b1">Tableau 600 V</text>
               <rect x="104" y="34" width="190" height="18" rx="4" class="track"/>
@@ -358,7 +399,7 @@
         </article>
         <article class="svc svc--half">
           <div class="svc__visual">
-            <img src="images/coordination.svg" alt="Courbes de coordination TCC et relais de protection SEL" loading="lazy" style="width:100%;height:340px;object-fit:contain;object-position:center;border-radius:8px;display:block;background:#fff">
+            <span class="svc__photo"><img src="images/coordination.svg" alt="Courbes de coordination TCC et relais de protection SEL" loading="lazy"></span>
           </div>
           <h4 class="svc__title"><button type="button" data-service="s2" aria-haspopup="dialog" data-i18n="s2_title">Coordination des protections</button></h4>
           <p class="svc__desc" data-i18n="s2_short">En cas de défaut, seul l'appareil le plus proche doit déclencher. Nous réglons vos protections pour garder le reste en service.</p>
@@ -367,7 +408,7 @@
         </article>
         <article class="svc ">
           <div class="svc__visual">
-            <img src="images/schema-unifilaire.svg" alt="Schéma unifilaire réaliste d'une installation électrique" loading="lazy" style="width:100%;height:170px;object-fit:contain;border-radius:8px;display:block;background:#fff">
+            <span class="svc__photo"><img src="images/schema-unifilaire.svg" alt="Schéma unifilaire réaliste d'une installation électrique" loading="lazy"></span>
           </div>
           <h4 class="svc__title"><button type="button" data-service="s4" aria-haspopup="dialog" data-i18n="s4_title">Schémas unifilaires</button></h4>
           <p class="svc__desc" data-i18n="s4_short">La carte à jour de votre installation, relevée sur place et livrée en DWG, PDF et SVG.</p>
@@ -376,11 +417,12 @@
         </article>
         <article class="svc ">
           <div class="svc__visual">
-            <img src="images/expertise-transformer.svg" alt="Transformateur de puissance extérieur" loading="lazy" style="width:100%;height:170px;object-fit:cover;border-radius:8px;display:block;background:#fff">
+            <span class="svc__photo"><img src="images/expertise-transformer.svg" alt="Transformateur de puissance extérieur" loading="lazy"></span>
           </div>
           <h4 class="svc__title"><button type="button" data-service="s5" aria-haspopup="dialog" data-i18n="s5_title">Écoulement de puissance</button></h4>
           <p class="svc__desc" data-i18n="s5_short">Basée sur les normes IEEE 399 et CSA C22.1, nous validons la charge actuelle, les chutes de tension et les surcharges des transformateurs et équipements avec ETAP / EasyPower. Ce service vous permettra de connaître l'état actuel de votre réseau et la capacité disponible pour de futurs ajouts et charges.</p>
           <ul class="svc__norms"><li>IEEE 399</li><li>ETAP / EasyPower</li></ul>
+          <a class="svc__page-link" href="services/ecoulement-puissance/" data-i18n="svc_page_link">Page du service</a>
         </article>
         <article class="svc ">
           <div class="svc__visual">
@@ -416,6 +458,7 @@
           <h4 class="svc__title"><button type="button" data-service="s6" aria-haspopup="dialog" data-i18n="s6_title">Analyse harmonique</button></h4>
           <p class="svc__desc" data-i18n="s6_short">Basée sur la norme IEEE 519, nous évaluons la distorsion harmonique (THD/TDD), la conformité aux limites et les solutions de filtrage avec ETAP, EasyPower et PSCAD.</p>
           <ul class="svc__norms"><li>IEEE 519</li><li>ETAP</li><li>EasyPower</li><li>PSCAD</li></ul>
+          <a class="svc__page-link" href="services/analyse-harmonique/" data-i18n="svc_page_link">Page du service</a>
         </article>
       </div>
 
@@ -709,7 +752,7 @@
         </figure>
         <figure class="gallery__item">
           <img src="images/expertise-transformer.svg" alt="Transformateur de puissance extérieur dans un poste électrique" loading="lazy">
-          <figcaption data-i18n="gallery7_caption">Études GPR — Sous-stations haute tension</figcaption>
+          <figcaption data-i18n="gallery7_caption">Études électriques — Sous-stations HT/MT et MT/BT</figcaption>
         </figure>
         <figure class="gallery__item">
           <img src="images/transmission-sunset-glow.jpg" alt="Pylônes de transmission électrique au coucher du soleil" loading="lazy">
@@ -870,7 +913,7 @@
               <option value="harmonics"     data-i18n="s6_title">Analyse harmonique</option>
               <option value="data-collection" data-i18n="s7_title">Collecte de données terrain</option>
               <option value="asset-management" data-i18n="s8_title">Gestion des actifs électriques</option>
-              <option value="gpr"           data-i18n="s9_title">Étude GPR — Montée de potentiel de terre</option>
+              <option value="substation-studies" data-i18n="s9_title">Études électriques — Sous-stations HT/MT et MT/BT</option>
               <option value="transient-voltage" data-i18n="s10_title">Étude de surtension transitoire</option>
               <option value="maintenance" data-i18n="s11_title">Maintenance préventive</option>
               <option value="thermography" data-i18n="s12_title">Thermographie infrarouge</option>
@@ -925,8 +968,8 @@
             <li><a href="services/court-circuit-coordination/" data-i18n="s2_title">Coordination des protections</a></li>
             <li><a href="services/schema-unifilaire/" data-i18n="s4_title">Schémas unifilaires</a></li>
             <li><a href="rapports/exemple-rapport-fr.html" data-i18n="sample_report">Voir un exemple de rapport</a></li>
-            <li><a href="#services" data-i18n="s5_title">Écoulement de puissance</a></li>
-            <li><a href="#services" data-i18n="s6_title">Analyse harmonique</a></li>
+            <li><a href="services/ecoulement-puissance/" data-i18n="s5_title">Écoulement de puissance</a></li>
+            <li><a href="services/analyse-harmonique/" data-i18n="s6_title">Analyse harmonique</a></li>
           </ul>
         </nav>
 
@@ -956,7 +999,7 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261231-1"></script>
+  <script src="js/main.js?v=20261231-12"></script>
 
   <!-- ============ SERVICE MODAL ============ -->
   <div class="modal-overlay" id="modal-overlay" aria-hidden="true">

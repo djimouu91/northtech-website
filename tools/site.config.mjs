@@ -76,4 +76,10 @@ export const SERVICE_PAGES = [
   { slug: 'schema-unifilaire',
     fr: { title: 'Schémas unifilaires à jour — NorthTech, partout au Canada', description: "Relevé terrain et schémas unifilaires conformes ANSI/IEEE 315, livrés en PDF et DWG, partout au Canada." },
     en: { title: 'Up-to-Date Single-Line Diagrams — NorthTech, Across Canada', description: 'Field surveys and ANSI/IEEE 315 single-line diagrams delivered in PDF and DWG, across Canada.' } },
+  { slug: 'ecoulement-puissance',
+    fr: { title: "Étude d'écoulement de puissance — NorthTech, partout au Canada", description: "Étude d'écoulement de puissance partout au Canada : profils de tension, charge des transformateurs et câbles, capacité disponible." },
+    en: { title: "Load Flow Study Across Canada — NorthTech", description: "Load flow study across Canada: voltage profiles, transformer and cable loading, capacity available for future loads." } },
+  { slug: 'analyse-harmonique',
+    fr: { title: "Analyse harmonique IEEE 519 — NorthTech, partout au Canada", description: "Analyse harmonique selon IEEE 519 partout au Canada : mesures sur place, THD et TDD, identification des causes, solutions de filtrage." },
+    en: { title: "IEEE 519 Harmonic Analysis Across Canada — NorthTech", description: "IEEE 519 harmonic analysis across Canada: on-site measurements, THD and TDD, root causes and filtering solutions." } },
 ];
