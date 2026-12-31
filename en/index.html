@@ -174,7 +174,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261231-11">
+  <link rel="stylesheet" href="../css/style.css?v=20261231-12">
 </head>
 <body>
   <a class="skip-link" data-i18n="skip" href="#services">Skip to content</a>
@@ -315,7 +315,7 @@
                 <p class="lbl__head"><svg viewBox="0 0 30 27" aria-hidden="true"><path d="M15 1 29 26H1z" fill="#111"/><path d="M15 10v8M15 21v2" stroke="#F58220" stroke-width="2.6"/></svg><span id="lbl-word" data-i18n="lb_warn">WARNING</span></p>
                 <p class="lbl__sub" data-i18n="lb_sub">Arc flash and shock hazard</p>
                 <div class="lbl__cols">
-                  <dl><p data-i18n="lb_arc">Arc flash hazard</p><div><dt data-i18n="lb_e">Energy</dt><dd><span id="lbl-energy">12</span> cal/cm²</dd></div><div><dt data-i18n="lb_d">Distance</dt><dd>455 mm</dd></div><div><dt data-i18n="lb_b">Boundary</dt><dd id="lbl-boundary">1,85 m</dd></div></dl>
+                  <dl><p data-i18n="lb_arc">Arc flash hazard</p><div><dt data-i18n="lb_e">Energy</dt><dd><span id="lbl-energy">11</span> cal/cm²</dd></div><div><dt data-i18n="lb_d">Distance</dt><dd>455 mm</dd></div><div><dt data-i18n="lb_b">Boundary</dt><dd id="lbl-boundary">1,86 m</dd></div></dl>
                   <dl><p data-i18n="lb_shock">Shock hazard</p><div><dt data-i18n="lb_v">Voltage</dt><dd>600 V</dd></div><div><dt data-i18n="lb_l">Limited</dt><dd data-i18n="lb_m1">1.0 m</dd></div><div><dt data-i18n="lb_r">Restricted</dt><dd data-i18n="lb_m2">0.3 m</dd></div></dl>
                 </div>
                 <p class="lbl__ppe"><span id="lbl-ppe" data-i18n="arc_l2">Arc-rated clothing of at least 25 cal/cm²</span></p>
@@ -356,8 +356,8 @@
               <path class="flash__floor" d="M0 212h520"/>
               <g class="flash__dim"><path id="flash-dim" d="M82 226v12M82 232H250M250 226v12"/></g>
             </svg>
-            <p class="flash__caption"><span data-i18n="fl_limit">Arc flash boundary (1.2 cal/cm²):</span> <strong id="flash-limit">1,85 m</strong></p>
-            <p class="arc__value"><output id="arc-energy" for="arc-time">12</output><span data-i18n="arc_unit">cal/cm² of incident energy</span></p>
+            <p class="flash__caption"><span data-i18n="fl_limit">Arc flash boundary (1.2 cal/cm²):</span> <strong id="flash-limit">1,86 m</strong></p>
+            <p class="arc__value"><output id="arc-energy" for="arc-time">11</output><span data-i18n="arc_unit">cal/cm² of incident energy</span></p>
             <div class="arc__scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b id="arc-marker"></b></div>
             <div class="arc__ticks" aria-hidden="true"><span data-i18n="c_12">1.2</span><span>8</span><span>25</span><span>40</span></div>
             <p class="arc__level" id="arc-level" aria-live="polite" data-i18n="arc_l2">Arc-rated clothing of at least 25 cal/cm²</p>
@@ -367,7 +367,7 @@
               <span id="arc-seconds" data-i18n="arc_s">0.50 s</span>
               <input type="range" id="arc-time" min="0.02" max="2" step="0.01" value="0.5">
             </div>
-            <p class="arc__hint" data-i18n="arc_hint">At constant current and distance, energy is proportional to arc duration. Illustrative example.</p>
+            <p class="arc__hint" data-i18n="arc_hint">Calculated to IEEE 1584-2018: 600 V, 12 kA, vertical electrodes in a box (VCB), 25 mm gap. Illustrative example.</p>
           </div>
         </article>
         <article class="svc svc--half">
@@ -1000,7 +1000,7 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=20261231-11"></script>
+  <script src="../js/main.js?v=20261231-12"></script>
 
   <!-- ============ SERVICE MODAL ============ -->
   <div class="modal-overlay" id="modal-overlay" aria-hidden="true">

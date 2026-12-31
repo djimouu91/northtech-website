@@ -189,7 +189,7 @@ const T = {
     arc_label: "Temps d'élimination du défaut",
     arc_unit: "cal/cm² d'énergie incidente",
     arc_try: "Glissez pour augmenter ou réduire l'arc",
-    arc_hint: "À courant et distance constants, l'énergie est proportionnelle à la durée de l'arc. Exemple illustratif.",
+    arc_hint: "Calculé selon IEEE 1584-2018 : 600 V, 12 kA, électrodes verticales en boîtier (VCB), écart de 25 mm. Exemple illustratif.",
     lb_warn: "AVERTISSEMENT",
     lb_danger: "DANGER",
     lb_sub: "Danger d'arc électrique et de choc",
@@ -308,6 +308,7 @@ const T = {
     af_tag: 'Étude arc flash · Partout au Canada',
     af_title: "Étude arc flash conforme CSA Z462",
     af_intro: "Des centaines d'études arc flash, de court-circuit et de coordination réalisées : nous évaluons le risque d'arc électrique et calculons l'énergie incidente libérée devant chaque équipement en cas de défaut, puis fournissons les distances de sécurité, les EPI requis et les étiquettes à apposer, afin d'assurer la protection des travailleurs et la conformité aux normes CSA Z462, NFPA 70E et IEEE 1584-2018.",
+    af_norms: "Nous appliquons les éditions les plus récentes de ces normes.",
     af_d1: "Énergie incidente (cal/cm²) par équipement, méthode IEEE 1584-2018",
     af_d2: "Limite d'arc flash et distances d'approche (limitée et restreinte)",
     af_d3: "Catégories d'EPI selon CSA Z462 / NFPA 70E",
@@ -567,7 +568,7 @@ const T = {
     arc_label: "Fault clearing time",
     arc_unit: "cal/cm² of incident energy",
     arc_try: "Drag to increase or reduce the arc flash",
-    arc_hint: "At constant current and distance, energy is proportional to arc duration. Illustrative example.",
+    arc_hint: "Calculated to IEEE 1584-2018: 600 V, 12 kA, vertical electrodes in a box (VCB), 25 mm gap. Illustrative example.",
     lb_warn: "WARNING",
     lb_danger: "DANGER",
     lb_sub: "Arc flash and shock hazard",
@@ -686,6 +687,7 @@ const T = {
     af_tag: 'Arc flash study · Across Canada',
     af_title: "CSA Z462 arc flash study",
     af_intro: "Hundreds of arc flash, short-circuit and coordination studies completed: we assess the arc flash hazard and calculate the incident energy released at each piece of equipment in the event of a fault, then provide the safety distances, required PPE and labels to install, to ensure worker protection and compliance with CSA Z462, NFPA 70E and IEEE 1584-2018.",
+    af_norms: "We apply the most recent editions of these standards.",
     af_d1: "Incident energy (cal/cm²) per equipment, IEEE 1584-2018 method",
     af_d2: "Arc flash boundary and approach boundaries (limited and restricted)",
     af_d3: "PPE categories per CSA Z462 / NFPA 70E",
@@ -846,15 +848,16 @@ function initActiveNav() {
 }
 
 /* === ARC FLASH EXAMPLE ===
-   At constant current and working distance, incident energy grows in proportion
-   to arc duration. The rate below is an example, not a study result. */
-const ARC_CAL_PER_SECOND = 24;
+   IEEE 1584-2018, full arcing current: 600 V, 12 kA bolted fault, VCB, 25 mm gap,
+   508 x 508 mm box (CF = 1.0), 455 mm working distance. Incident energy is then
+   22.794 cal/cm² per second of arc. An example, not a study result. */
+const ARC_CAL_PER_SECOND = 22.794;
 const ARC_LEVELS = [1.2, 8, 25, 40]; // cal/cm²
 
 /* Drawing: how far each energy level reaches. The energy on the slider is the one
-   at the working distance; it falls with distance to the power 1.641 (IEEE 1584-2002,
-   panels). Good enough for a picture, never for a study. */
-const FLASH = { x: 82, unitsPerMetre: 91, workingDistance: 0.455, exponent: 1.641 };
+   at the working distance; it falls with distance to the power 1.598 (IEEE 1584-2018,
+   VCB at 600 V). */
+const FLASH = { x: 82, unitsPerMetre: 91, workingDistance: 0.455, exponent: 1.598 };
 
 // ─── HERO IMAGE REEL ──────────────────────────────────────────────────
 // The track is a native horizontal scroller, so swiping works without this.
