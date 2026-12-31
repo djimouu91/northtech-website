@@ -1294,8 +1294,8 @@ h1, h2, h3, h4 { text-wrap: balance; }
 }
 
 /* Invitation to move the slider */
-.arc__try { display: flex; align-items: center; gap: 10px; background: rgba(233,185,73,.14); border: 1.5px solid var(--gold-bright); border-radius: 8px; color: var(--gold-bright); font-size: 15px; font-weight: 700; line-height: 1.3; padding: 9px 12px; margin-bottom: 14px; }
-.arc__try svg { flex: none; width: 30px; height: 18px; animation: arc-try 1.5s ease-in-out infinite alternate; }
+.arc__try { display: flex; align-items: center; gap: 7px; color: var(--gold-bright); font-size: 13px; font-weight: 600; line-height: 1.3; margin-bottom: 8px; }
+.arc__try svg { flex: none; width: 20px; height: 12px; animation: arc-try 1.5s ease-in-out infinite alternate; }
 @keyframes arc-try { from { transform: translateX(-3px); } to { transform: translateX(3px); } }
 @media (prefers-reduced-motion: reduce) { .arc__try svg { animation: none; } }
 
