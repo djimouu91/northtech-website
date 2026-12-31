@@ -61,7 +61,7 @@ const T = {
     about3_title: 'Livraison rapide',
     about3_desc:  "Outils de modélisation modernes (ETAP, PSCAD, EasyPower) et processus structurés, pour des délais maîtrisés sans compromis sur la qualité.",
     about4_title: 'Bilingue FR · EN',
-    about4_desc:  "Service complet en français et en anglais.",
+    about4_desc:  "Une expertise technique et d'ingénierie, entièrement bilingue — en français comme en anglais.",
 
     gallery_tag:   'Sur le terrain',
     gallery_title: 'Notre expertise en infrastructure électrique',
@@ -390,7 +390,7 @@ const T = {
     about3_title: 'Fast Delivery',
     about3_desc:  'Modern modelling tools (ETAP, PSCAD and EasyPower) and structured workflows keep timelines on track, without compromising quality.',
     about4_title: 'Bilingual FR · EN',
-    about4_desc:  'Full service in French and English.',
+    about4_desc:  'Technical and engineering expertise, fully bilingual — in French and English.',
 
     gallery_tag:   'In the Field',
     gallery_title: 'Hands-On Electrical Infrastructure Expertise',
