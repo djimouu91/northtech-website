@@ -90,7 +90,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Écoulement de puissance",
-          "description": "Simulation de l'écoulement de puissance en régime permanent (Newton-Raphson / Gauss-Seidel), analyse des chutes de tension, optimisation du facteur de puissance et vérification des limites thermiques — conforme IEEE Std 399 (Brown Book)."
+          "description": "Basée sur les normes IEEE 399 et CSA C22.1, nous validons la charge actuelle, les chutes de tension et les surcharges des transformateurs et équipements avec ETAP / EasyPower. Ce service vous permettra de connaître l'état actuel de votre réseau et la capacité disponible pour de futurs ajouts et charges."
         }
       },
       {
@@ -98,7 +98,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Analyse harmonique",
-          "description": "Évaluation du THD courant et tension, calcul des facteurs de distorsion harmonique par ordre et recommandations de filtrage passif/actif — conforme IEEE 519-2022 et IEEE 1250."
+          "description": "Basée sur la norme IEEE 519, nous évaluons la distorsion harmonique (THD/TDD), la conformité aux limites et les solutions de filtrage avec ETAP, EasyPower et PSCAD."
         }
       },
       {
@@ -237,28 +237,28 @@
       <div class="reel" role="group" aria-label="Nos services en images">
         <ul class="reel__track">
           <li class="reel__slide">
-            <img src="images/switchgear-panel.jpg" alt="Panneau disjoncteurs et appareillage de commutation industriel" width="1200" height="900" style="object-position:78% 50%">
+            <img src="images/expertise-switchgear.svg" alt="Appareillage de commutation industriel et disjoncteurs" width="1200" height="900" style="object-position:78% 50%">
             <div class="reel__caption">
               <p class="reel__title" data-i18n="hs1_t">Études d'arc électrique</p>
               <p data-i18n="hs1_d">L'énergie en jeu, les EPI requis et les étiquettes à poser.</p>
             </div>
           </li>
           <li class="reel__slide">
-            <img src="images/engineers-blueprint.jpg" alt="Ingénieurs étudiant des schémas unifilaires" width="1986" height="964" style="object-position:86% 50%" loading="lazy">
+            <img src="images/schema-unifilaire.svg" alt="Schéma unifilaire d'une installation électrique" width="1400" height="875" loading="lazy">
             <div class="reel__caption">
               <p class="reel__title" data-i18n="hs2_t">Schémas unifilaires</p>
               <p data-i18n="hs2_d">Le plan à jour de votre installation, livré en DWG et PDF.</p>
             </div>
           </li>
           <li class="reel__slide">
-            <img src="images/gpr-substation.jpg" alt="Sous-station électrique haute tension avec lignes de transport" width="1200" height="795" style="object-position:62% 60%" loading="lazy">
+            <img src="images/expertise-thermography.svg" alt="Caméra thermique visant des panneaux électriques" width="1200" height="795" style="object-position:62% 60%" loading="lazy">
             <div class="reel__caption">
-              <p class="reel__title" data-i18n="hs3_t">Relevés sur le terrain</p>
-              <p data-i18n="hs3_d">Nous vérifions sur place l'état réel de vos équipements.</p>
+              <p class="reel__title" data-i18n="hs3_t">Inspection thermographique</p>
+              <p data-i18n="hs3_d">Nous repérons les points chauds avant la panne, sans interrompre vos activités.</p>
             </div>
           </li>
           <li class="reel__slide">
-            <img src="images/transmission-sunset-glow.jpg" alt="Pylônes de transmission électrique au coucher du soleil" width="1600" height="1066" style="object-position:50% 60%" loading="lazy">
+            <img src="images/expertise-transformer.svg" alt="Transformateur de puissance extérieur dans un poste électrique" width="1600" height="1066" style="object-position:50% 60%" loading="lazy">
             <div class="reel__caption">
               <p class="reel__title" data-i18n="hs4_t">Études de réseau</p>
               <p data-i18n="hs4_d">Court-circuit, coordination des protections et harmoniques.</p>
@@ -271,7 +271,7 @@
           </button>
           <button type="button" class="reel__dot" aria-label="Études d'arc électrique"></button>
           <button type="button" class="reel__dot" aria-label="Schémas unifilaires"></button>
-          <button type="button" class="reel__dot" aria-label="Relevés sur le terrain"></button>
+          <button type="button" class="reel__dot" aria-label="Inspection thermographique"></button>
           <button type="button" class="reel__dot" aria-label="Études de réseau"></button>
         </div>
       </div>
@@ -293,8 +293,9 @@
     <div class="container">
       <div class="section__header">
         <span class="section__tag" data-i18n="services_tag">Services</span>
-        <h2 class="section__title" data-i18n="services_title">Deux expertises, un même objectif : votre sécurité.</h2>
+        <h2 class="section__title" data-i18n="services_title">Une expertise qui vous accompagne pour des installations conformes et sécuritaires</h2>
         <p class="section__desc" data-i18n="services_desc">Des études pour savoir où vous en êtes, et des interventions sur place pour y remédier. Chaque carte montre le type de résultat que vous recevez.</p>
+        <p class="sample-cta"><a class="btn btn--outline" href="rapports/exemple-rapport-fr.html" data-i18n="sample_report">Voir un exemple de rapport</a></p>
       </div>
 
       <div class="family">
@@ -306,11 +307,12 @@
           <div class="svc__arc-copy">
             <span class="svc__badge" data-i18n="badge_required">Obligation légale</span>
             <h4 class="svc__title" data-i18n="s3_title">Étude arc flash</h4>
-            <p class="svc__desc" data-i18n="s3_short">Nous calculons l'énergie qu'un arc libérerait devant chaque équipement, puis fournissons les distances, les EPI requis et les étiquettes à poser.</p>
+            <p class="svc__desc" data-i18n="s3_short">Nous évaluons le risque d'arc électrique et calculons l'énergie incidente libérée devant chaque équipement en cas de défaut. Nous fournissons les distances de sécurité, les EPI requis et les étiquettes à apposer, afin d'assurer la protection des travailleurs et la conformité aux normes CSA Z462 et NFPA 70E.</p>
             <ul class="svc__norms"><li>CSA Z462</li><li>NFPA 70E</li><li>IEEE 1584-2018</li></ul>
             <div class="svc__actions">
               <a class="btn btn--gold" data-i18n="ask" href="#contact" data-request="s3">Demander cette étude</a>
               <button class="btn btn--ghost" data-i18n="more" type="button" data-service="s3" aria-haspopup="dialog">Voir le détail</button>
+              <a class="btn btn--outline" href="services/arc-flash/" data-i18n="svc_page_link">Page du service</a>
             </div>
           </div>
           <div class="arc" id="arc">
@@ -327,7 +329,8 @@
           </div>
         </article>
         <article class="svc svc--half">
-          <div class="svc__visual">
+          <div class="svc__visual" style="flex-direction:column;gap:14px">
+            <img src="images/disjoncteur.svg" alt="Disjoncteur et fusibles de protection côte à côte" loading="lazy" style="width:100%;height:340px;object-fit:contain;object-position:center;border-radius:8px;display:block;background:#fff">
             <svg class="chart " viewBox="0 0 340 170" aria-hidden="true" focusable="false">
               <text x="0" y="47" text-anchor="start" data-i18n="c_b1">Tableau 600 V</text>
               <rect x="104" y="34" width="190" height="18" rx="4" class="track"/>
@@ -351,99 +354,33 @@
           <h4 class="svc__title"><button type="button" data-service="s1" aria-haspopup="dialog" data-i18n="s1_title">Étude de court-circuit</button></h4>
           <p class="svc__desc" data-i18n="s1_short">Le courant maximal qu'un défaut peut atteindre, comparé à ce que vos équipements peuvent réellement interrompre.</p>
           <ul class="svc__norms"><li>CSA C22.1</li><li data-i18n="iec">CEI 60909</li></ul>
+          <a class="svc__page-link" href="services/court-circuit-coordination/" data-i18n="svc_page_link">Page du service</a>
         </article>
         <article class="svc svc--half">
           <div class="svc__visual">
-            <svg class="chart " viewBox="0 0 420 236" aria-hidden="true" focusable="false">
-              <line x1="46" y1="16" x2="46" y2="196" class="grid"/>
-              <text x="46" y="213" text-anchor="middle" data-i18n="c_01">0,1</text>
-              <line x1="166.667" y1="16" x2="166.667" y2="196" class="grid"/>
-              <text x="167" y="213" text-anchor="middle">1</text>
-              <line x1="287.333" y1="16" x2="287.333" y2="196" class="grid"/>
-              <text x="287" y="213" text-anchor="middle">10</text>
-              <line x1="408" y1="16" x2="408" y2="196" class="grid"/>
-              <text x="408" y="213" text-anchor="middle">100</text>
-              <line x1="46" y1="196" x2="408" y2="196" class="grid"/>
-              <text x="40" y="200" text-anchor="end" data-i18n="c_001">0,01</text>
-              <line x1="46" y1="151" x2="408" y2="151" class="grid"/>
-              <text x="40" y="155" text-anchor="end" data-i18n="c_01">0,1</text>
-              <line x1="46" y1="106" x2="408" y2="106" class="grid"/>
-              <text x="40" y="110" text-anchor="end">1</text>
-              <line x1="46" y1="61" x2="408" y2="61" class="grid"/>
-              <text x="40" y="65" text-anchor="end">10</text>
-              <line x1="46" y1="16" x2="408" y2="16" class="grid"/>
-              <text x="40" y="20" text-anchor="end">100</text>
-              <path class="ln gold" d="M113.2,33.7 L116.3,55.5 L119.3,66.0 L122.4,73.2 L125.4,78.7 L128.5,83.2 L131.5,87.1 L134.6,90.5 L137.6,93.5 L140.7,96.3 L143.7,98.9 L146.8,101.3 L149.8,103.6 L152.9,105.7 L155.9,107.7 L159.0,109.7 L162.1,111.6 L165.1,113.4 L168.2,115.1 L171.2,116.8 L174.3,118.5 L177.3,120.1 L180.4,121.7 L183.4,123.2 L186.5,124.7 L189.5,126.2 L192.6,127.7 L195.6,129.1 L198.7,130.5 L201.8,131.9 L204.8,133.3 L207.9,134.7 L210.9,136.0 L214.0,137.4 L217.0,138.7 L220.1,140.0 L223.1,141.3 L226.2,142.6 L229.2,143.9 L232.3,145.1 L235.3,146.4 L238.4,147.6 L241.5,148.9 L244.5,150.1 L247.6,151.4 L250.6,152.6 L251.0,152.7 L251.0,182.5 L396.3,182.5"/>
-              <path class="ln violet" d="M199.1,30.7 L202.1,41.3 L205.2,48.4 L208.2,53.9 L211.3,58.4 L214.3,62.3 L217.4,65.7 L220.5,68.7 L223.5,71.5 L226.6,74.1 L229.6,76.5 L232.7,78.8 L235.7,80.9 L238.8,83.0 L241.8,84.9 L244.9,86.8 L247.9,88.6 L251.0,90.4 L254.0,92.1 L257.1,93.7 L260.1,95.3 L263.2,96.9 L266.3,98.4 L269.3,100.0 L272.4,101.4 L275.4,102.9 L278.5,104.3 L281.5,105.7 L284.6,107.1 L287.6,108.5 L290.7,109.9 L293.7,111.2 L296.8,112.6 L299.8,113.9 L302.9,115.2 L305.0,116.1 L305.0,129.5 L396.3,129.5"/>
-              <line x1="382.949" y1="134.53" x2="382.949" y2="177.454" class="gap"/>
-              <text x="376" y="160" text-anchor="end" class="strong" data-i18n="c_margin">Marge de sélectivité</text>
-              <text x="96" y="150" text-anchor="start" data-i18n="c_feeder">Départ</text>
-              <text x="247" y="48" text-anchor="start" data-i18n="c_main">Principal</text>
-              <circle cx="87" cy="146" r="4" class="f-gold"/>
-              <circle cx="238" cy="44" r="4" class="f-violet"/>
-              <text x="408" y="230" text-anchor="end" data-i18n="c_ka">Courant (kA)</text>
-              <text x="46" y="10" text-anchor="start" data-i18n="c_s">Temps (s)</text>
-            </svg>
+            <img src="images/coordination.svg" alt="Courbes de coordination TCC et relais de protection SEL" loading="lazy" style="width:100%;height:340px;object-fit:contain;object-position:center;border-radius:8px;display:block;background:#fff">
           </div>
           <h4 class="svc__title"><button type="button" data-service="s2" aria-haspopup="dialog" data-i18n="s2_title">Coordination des protections</button></h4>
           <p class="svc__desc" data-i18n="s2_short">En cas de défaut, seul l'appareil le plus proche doit déclencher. Nous réglons vos protections pour garder le reste en service.</p>
-          <ul class="svc__norms"><li>IEEE 242</li><li>ETAP / SKM</li></ul>
+          <ul class="svc__norms"><li>IEEE 242</li><li>ETAP / SKM / EasyPower</li></ul>
+          <a class="svc__page-link" href="services/court-circuit-coordination/" data-i18n="svc_page_link">Page du service</a>
         </article>
         <article class="svc ">
           <div class="svc__visual">
-            <svg class="chart " viewBox="0 0 340 170" aria-hidden="true" focusable="false">
-              <line x1="170" y1="8" x2="170" y2="26" class="wire"/>
-              <circle cx="170" cy="37" r="11" class="sym"/><circle cx="170" cy="52" r="11" class="sym"/>
-              <line x1="170" y1="63" x2="170" y2="72" class="wire"/>
-              <rect x="164" y="72" width="12" height="12" class="sym"/>
-              <line x1="170" y1="84" x2="170" y2="100" class="wire"/>
-              <line x1="40" y1="100" x2="300" y2="100" class="bus"/>
-              <text x="190" y="48" text-anchor="start" data-i18n="c_t1">T1 · 25 kV / 600 V</text>
-              <text x="300" y="92" text-anchor="end">600 V</text>
-              <line x1="70" y1="100" x2="70" y2="112" class="wire"/>
-              <rect x="64" y="112" width="12" height="12" class="sym"/>
-              <line x1="70" y1="124" x2="70" y2="138" class="wire"/>
-              <rect x="43" y="138" width="54" height="24" rx="3" class="sym"/>
-              <text x="70" y="154" text-anchor="middle" class="strong" data-i18n="c_b2">CCM-1</text>
-              <line x1="170" y1="100" x2="170" y2="112" class="wire"/>
-              <rect x="164" y="112" width="12" height="12" class="sym"/>
-              <line x1="170" y1="124" x2="170" y2="138" class="wire"/>
-              <circle cx="170" cy="151" r="13" class="sym"/>
-              <text x="170" y="155" text-anchor="middle" class="strong">M</text>
-              <line x1="270" y1="100" x2="270" y2="112" class="wire"/>
-              <rect x="264" y="112" width="12" height="12" class="sym"/>
-              <line x1="270" y1="124" x2="270" y2="138" class="wire"/>
-              <rect x="243" y="138" width="54" height="24" rx="3" class="sym"/>
-              <text x="270" y="154" text-anchor="middle" class="strong">P-3</text>
-            </svg>
+            <img src="images/schema-unifilaire.svg" alt="Schéma unifilaire réaliste d'une installation électrique" loading="lazy" style="width:100%;height:170px;object-fit:contain;border-radius:8px;display:block;background:#fff">
           </div>
           <h4 class="svc__title"><button type="button" data-service="s4" aria-haspopup="dialog" data-i18n="s4_title">Schémas unifilaires</button></h4>
           <p class="svc__desc" data-i18n="s4_short">La carte à jour de votre installation, relevée sur place et livrée en DWG, PDF et SVG.</p>
           <ul class="svc__norms"><li>ANSI/IEEE 315</li><li>DWG</li></ul>
+          <a class="svc__page-link" href="services/schema-unifilaire/" data-i18n="svc_page_link">Page du service</a>
         </article>
         <article class="svc ">
           <div class="svc__visual">
-            <svg class="chart " viewBox="0 0 340 170" aria-hidden="true" focusable="false">
-              <rect x="40" y="35" width="300" height="100" class="band"/>
-              <line x1="40" y1="85" x2="340" y2="85" class="grid"/>
-              <text x="34" y="39" text-anchor="end">105</text>
-              <text x="34" y="89" text-anchor="end">100</text>
-              <text x="34" y="139" text-anchor="end">95</text>
-              <path class="ln violet" d="M60.0,65.0 L125.0,81.0 L190.0,99.0 L255.0,116.0 L320.0,127.0"/>
-              <circle cx="60" cy="65.0" r="4.5" class="dot"/>
-              <circle cx="125" cy="81.0" r="4.5" class="dot"/>
-              <circle cx="190" cy="99.0" r="4.5" class="dot"/>
-              <circle cx="255" cy="116.0" r="4.5" class="dot"/>
-              <circle cx="320" cy="127.0" r="4.5" class="dot"/>
-              <text x="60" y="158" text-anchor="middle" data-i18n="c_src">Source</text>
-              <text x="320" y="158" text-anchor="end" data-i18n="c_end">Bout de ligne</text>
-              <text x="332" y="52" text-anchor="end" data-i18n="c_band">Zone admissible ±5 %</text>
-              <text x="40" y="14" text-anchor="start" data-i18n="c_vpct">Tension (%)</text>
-            </svg>
+            <img src="images/expertise-transformer.svg" alt="Transformateur de puissance extérieur" loading="lazy" style="width:100%;height:170px;object-fit:cover;border-radius:8px;display:block;background:#fff">
           </div>
           <h4 class="svc__title"><button type="button" data-service="s5" aria-haspopup="dialog" data-i18n="s5_title">Écoulement de puissance</button></h4>
-          <p class="svc__desc" data-i18n="s5_short">Avant d'ajouter une charge ou un transformateur, vérifiez que la tension tient jusqu'au bout de la ligne.</p>
-          <ul class="svc__norms"><li>IEEE 399</li><li>ETAP</li></ul>
+          <p class="svc__desc" data-i18n="s5_short">Basée sur les normes IEEE 399 et CSA C22.1, nous validons la charge actuelle, les chutes de tension et les surcharges des transformateurs et équipements avec ETAP / EasyPower. Ce service vous permettra de connaître l'état actuel de votre réseau et la capacité disponible pour de futurs ajouts et charges.</p>
+          <ul class="svc__norms"><li>IEEE 399</li><li>ETAP / EasyPower</li></ul>
         </article>
         <article class="svc ">
           <div class="svc__visual">
@@ -477,47 +414,8 @@
             </svg>
           </div>
           <h4 class="svc__title"><button type="button" data-service="s6" aria-haspopup="dialog" data-i18n="s6_title">Analyse harmonique</button></h4>
-          <p class="svc__desc" data-i18n="s6_short">Variateurs et onduleurs déforment le courant. Nous mesurons, comparons aux limites IEEE 519 et proposons le bon filtre.</p>
-          <ul class="svc__norms"><li>IEEE 519</li><li>PSCAD</li></ul>
-        </article>
-        <article class="svc svc--half">
-          <div class="svc__visual">
-            <svg class="chart " viewBox="0 0 340 170" aria-hidden="true" focusable="false">
-              <line x1="10" y1="140" x2="330" y2="140" class="ax"/>
-              <path class="area" d="M10,140 L10,77.2 L14,72.7 L18,67.9 L22,62.8 L26,57.3 L30,51.6 L34,45.8 L38,40.1 L42,34.9 L46,31.0 L50,30.5 L54,33.9 L58,39.5 L62,45.3 L66,49.2 L70,49.8 L74,46.9 L78,41.5 L82,35.6 L86,31.3 L90,30.1 L94,32.4 L98,37.5 L102,43.5 L106,48.2 L110,50.0 L114,48.2 L118,43.5 L122,37.5 L126,32.4 L130,30.1 L134,31.3 L138,35.6 L142,41.5 L146,46.9 L150,49.8 L154,49.2 L158,45.3 L162,39.5 L166,33.9 L170,30.5 L174,31.0 L178,34.9 L182,40.1 L186,45.8 L190,51.6 L194,57.3 L198,62.8 L202,67.9 L206,72.7 L210,77.2 L214,81.3 L218,85.0 L222,88.4 L226,91.6 L230,94.5 L234,97.1 L238,99.5 L242,101.8 L246,103.8 L250,105.7 L254,107.5 L258,109.1 L262,110.6 L266,111.9 L270,113.2 L274,114.4 L278,115.5 L282,116.6 L286,117.6 L290,118.5 L294,119.3 L298,120.1 L302,120.9 L306,121.6 L310,122.2 L314,122.9 L318,123.5 L322,124.0 L326,124.6 L330,125.1 L330,140 Z"/>
-              <path class="ln violet" d="M10.0,77.2 L14.0,72.7 L18.0,67.9 L22.0,62.8 L26.0,57.3 L30.0,51.6 L34.0,45.8 L38.0,40.1 L42.0,34.9 L46.0,31.0 L50.0,30.5 L54.0,33.9 L58.0,39.5 L62.0,45.3 L66.0,49.2 L70.0,49.8 L74.0,46.9 L78.0,41.5 L82.0,35.6 L86.0,31.3 L90.0,30.1 L94.0,32.4 L98.0,37.5 L102.0,43.5 L106.0,48.2 L110.0,50.0 L114.0,48.2 L118.0,43.5 L122.0,37.5 L126.0,32.4 L130.0,30.1 L134.0,31.3 L138.0,35.6 L142.0,41.5 L146.0,46.9 L150.0,49.8 L154.0,49.2 L158.0,45.3 L162.0,39.5 L166.0,33.9 L170.0,30.5 L174.0,31.0 L178.0,34.9 L182.0,40.1 L186.0,45.8 L190.0,51.6 L194.0,57.3 L198.0,62.8 L202.0,67.9 L206.0,72.7 L210.0,77.2 L214.0,81.3 L218.0,85.0 L222.0,88.4 L226.0,91.6 L230.0,94.5 L234.0,97.1 L238.0,99.5 L242.0,101.8 L246.0,103.8 L250.0,105.7 L254.0,107.5 L258.0,109.1 L262.0,110.6 L266.0,111.9 L270.0,113.2 L274.0,114.4 L278.0,115.5 L282.0,116.6 L286.0,117.6 L290.0,118.5 L294.0,119.3 L298.0,120.1 L302.0,120.9 L306.0,121.6 L310.0,122.2 L314.0,122.9 L318.0,123.5 L322.0,124.0 L326.0,124.6 L330.0,125.1"/>
-              <line x1="48" y1="152" x2="172" y2="152" class="bus"/>
-              <line x1="48" y1="146" x2="48" y2="158" class="wire"/>
-              <line x1="89.3" y1="146" x2="89.3" y2="158" class="wire"/>
-              <line x1="130.7" y1="146" x2="130.7" y2="158" class="wire"/>
-              <line x1="172" y1="146" x2="172" y2="158" class="wire"/>
-              <text x="182" y="156" text-anchor="start" data-i18n="c_grid">Grille de terre</text>
-              <line x1="200" y1="65.4186" x2="200" y2="95.8174" class="gap"/>
-              <line x1="200" y1="95.8174" x2="232" y2="95.8174" class="gapd"/>
-              <text x="240" y="83" text-anchor="start" class="strong" data-i18n="c_step">Tension de pas</text>
-              <text x="10" y="14" text-anchor="start" data-i18n="c_pot">Potentiel de surface</text>
-            </svg>
-          </div>
-          <h4 class="svc__title"><button type="button" data-service="s9" aria-haspopup="dialog" data-i18n="s9_title">Étude GPR — Montée de potentiel de terre</button></h4>
-          <p class="svc__desc" data-i18n="s9_short">Lors d'un défaut, le sol lui-même monte en tension. Nous vérifions que votre mise à la terre protège les personnes.</p>
-          <ul class="svc__norms"><li>IEEE Std 80</li><li>CSA C22.3</li></ul>
-        </article>
-        <article class="svc svc--half">
-          <div class="svc__visual">
-            <svg class="chart " viewBox="0 0 340 170" aria-hidden="true" focusable="false">
-              <line x1="20" y1="146" x2="335" y2="146" class="ax"/>
-              <path class="ln ghost" d="M20.0,146.0 L23.0,95.1 L26.0,63.7 L29.0,44.8 L32.0,34.1 L35.0,28.6 L38.0,26.5 L41.0,26.5 L44.0,27.9 L47.0,30.1 L50.0,32.8 L53.0,35.8 L56.0,39.0 L59.0,42.2 L62.0,45.4 L65.0,48.6 L68.0,51.7 L71.0,54.7 L74.0,57.7 L77.0,60.6 L80.0,63.3 L83.0,66.0 L86.0,68.7 L89.0,71.2 L92.0,73.6 L95.0,76.0 L98.0,78.3 L101.0,80.5 L104.0,82.7 L107.0,84.7 L110.0,86.8 L113.0,88.7 L116.0,90.6 L119.0,92.4 L122.0,94.2 L125.0,95.9 L128.0,97.5 L131.0,99.1 L134.0,100.6 L137.0,102.1 L140.0,103.6 L143.0,104.9 L146.0,106.3 L149.0,107.6 L152.0,108.8 L155.0,110.1 L158.0,111.2 L161.0,112.4 L164.0,113.5 L167.0,114.6 L170.0,115.6 L173.0,116.6 L176.0,117.5 L179.0,118.5 L182.0,119.4 L185.0,120.3 L188.0,121.1 L191.0,121.9 L194.0,122.7 L197.0,123.5 L200.0,124.2 L203.0,124.9 L206.0,125.6 L209.0,126.3 L212.0,126.9 L215.0,127.6 L218.0,128.2 L221.0,128.7 L224.0,129.3 L227.0,129.9 L230.0,130.4 L233.0,130.9 L236.0,131.4 L239.0,131.9 L242.0,132.3 L245.0,132.8 L248.0,133.2 L251.0,133.6 L254.0,134.0 L257.0,134.4 L260.0,134.8 L263.0,135.2 L266.0,135.5 L269.0,135.9 L272.0,136.2 L275.0,136.5 L278.0,136.8 L281.0,137.1 L284.0,137.4 L287.0,137.7 L290.0,138.0 L293.0,138.2 L296.0,138.5 L299.0,138.7 L302.0,139.0 L305.0,139.2 L308.0,139.4 L311.0,139.7 L314.0,139.9 L317.0,140.1 L320.0,140.3 L323.0,140.4 L326.0,140.6 L329.0,140.8"/>
-              <path class="ln violet" d="M20.0,146.0 L23.0,95.1 L26.0,88.0 L29.0,88.0 L32.0,88.0 L35.0,88.0 L38.0,88.0 L41.0,88.0 L44.0,88.0 L47.0,88.0 L50.0,88.0 L53.0,88.0 L56.0,88.0 L59.0,88.0 L62.0,88.0 L65.0,88.0 L68.0,88.0 L71.0,88.0 L74.0,88.0 L77.0,88.0 L80.0,88.0 L83.0,88.0 L86.0,88.0 L89.0,88.0 L92.0,88.0 L95.0,88.0 L98.0,88.0 L101.0,88.0 L104.0,88.0 L107.0,88.0 L110.0,88.0 L113.0,88.7 L116.0,90.6 L119.0,92.4 L122.0,94.2 L125.0,95.9 L128.0,97.5 L131.0,99.1 L134.0,100.6 L137.0,102.1 L140.0,103.6 L143.0,104.9 L146.0,106.3 L149.0,107.6 L152.0,108.8 L155.0,110.1 L158.0,111.2 L161.0,112.4 L164.0,113.5 L167.0,114.6 L170.0,115.6 L173.0,116.6 L176.0,117.5 L179.0,118.5 L182.0,119.4 L185.0,120.3 L188.0,121.1 L191.0,121.9 L194.0,122.7 L197.0,123.5 L200.0,124.2 L203.0,124.9 L206.0,125.6 L209.0,126.3 L212.0,126.9 L215.0,127.6 L218.0,128.2 L221.0,128.7 L224.0,129.3 L227.0,129.9 L230.0,130.4 L233.0,130.9 L236.0,131.4 L239.0,131.9 L242.0,132.3 L245.0,132.8 L248.0,133.2 L251.0,133.6 L254.0,134.0 L257.0,134.4 L260.0,134.8 L263.0,135.2 L266.0,135.5 L269.0,135.9 L272.0,136.2 L275.0,136.5 L278.0,136.8 L281.0,137.1 L284.0,137.4 L287.0,137.7 L290.0,138.0 L293.0,138.2 L296.0,138.5 L299.0,138.7 L302.0,139.0 L305.0,139.2 L308.0,139.4 L311.0,139.7 L314.0,139.9 L317.0,140.1 L320.0,140.3 L323.0,140.4 L326.0,140.6 L329.0,140.8"/>
-              <line x1="20" y1="62" x2="335" y2="62" class="tick"/>
-              <text x="335" y="55" text-anchor="end" data-i18n="c_bil">Tenue de l'isolation</text>
-              <text x="116" y="36" text-anchor="start" data-i18n="c_noarr">Sans parafoudre</text>
-              <text x="150" y="84" text-anchor="start" class="strong" data-i18n="c_arr">Avec parafoudre</text>
-              <text x="335" y="162" text-anchor="end" data-i18n="c_us">Temps (µs)</text>
-            </svg>
-          </div>
-          <h4 class="svc__title"><button type="button" data-service="s10" aria-haspopup="dialog" data-i18n="s10_title">Étude de surtension transitoire</button></h4>
-          <p class="svc__desc" data-i18n="s10_short">Foudre et manœuvres créent des pointes de tension. Nous validons que vos parafoudres les arrêtent à temps.</p>
-          <ul class="svc__norms"><li>IEEE C62.41</li><li>ATP/EMTP</li></ul>
+          <p class="svc__desc" data-i18n="s6_short">Basée sur la norme IEEE 519, nous évaluons la distorsion harmonique (THD/TDD), la conformité aux limites et les solutions de filtrage avec ETAP, EasyPower et PSCAD.</p>
+          <ul class="svc__norms"><li>IEEE 519</li><li>ETAP</li><li>EasyPower</li><li>PSCAD</li></ul>
         </article>
       </div>
 
@@ -624,7 +522,7 @@
         <h2 class="section__title" data-i18n="prob_title">Les problèmes que nous résolvons</h2>
         <p class="section__desc" data-i18n="prob_desc">Si l'un de ces défis vous est familier, NorthTech est le bon partenaire pour y répondre.</p>
       </div>
-        <img class="problems__photo" src="images/engineers-blueprint.jpg" alt="Ingénieurs étudiant des schémas unifilaires" width="1986" height="964" loading="lazy">
+        <img class="problems__photo" src="images/expertise-control-room.svg" alt="Salle de contrôle d'une centrale électrique" width="1986" height="964" loading="lazy">
       </div>
       <ul class="problems__list">
         <li><button type="button" data-service="s3" aria-haspopup="dialog"><span data-i18n="prob1">Réduire les risques d'arc flash dans vos installations industrielles</span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
@@ -642,7 +540,7 @@
     <div class="container">
       <div class="section__header">
         <span class="section__tag" data-i18n="pricing_tag">Tarification</span>
-        <h2 class="section__title" data-i18n="pricing_title">Estimations de coûts — Marché canadien 2026</h2>
+        <h2 class="section__title" data-i18n="pricing_title">Estimations — marché canadien 2027</h2>
         <p class="section__desc" data-i18n="pricing_desc">Le forfait arc flash complet inclut : relevé terrain, modélisation, court-circuit (IEEE/IEC), coordination (TCC), énergie incidente IEEE 1584-2018, SLD mis à jour et étiquettes réglementaires NFPA 70E / CSA Z462. Fourchette indicative ±15%.</p>
       </div>
 
@@ -651,21 +549,21 @@
         <div class="pricing-card">
           <div class="pricing-card__header">
             <span class="pricing-card__tag" data-i18n="p1_tag">Petit commercial</span>
-            <p class="pricing-card__nodes" data-i18n="p1_nodes">&lt; 20 panneaux / nœuds</p>
           </div>
           <div class="pricing-card__price">
             <span class="pricing-card__from" data-i18n="pricing_from">À partir de</span>
-            <strong>4k$</strong>
-            <span class="pricing-card__range" data-i18n="p1_range">- 8k$</span>
+            <strong>2 500 $</strong>
+            <span class="pricing-card__range" data-i18n="p1_range">- 8 000 $</span>
+            <p class="pricing-card__nodes" data-i18n="p1_nodes">Jusqu'à 50 équipements</p>
           </div>
           <ul class="pricing-card__list">
-            <li data-i18n="p_i1">Relevé terrain &amp; modélisation ETAP / SKM</li>
+            <li data-i18n="p_i1">Relevé terrain &amp; modélisation ETAP / SKM / EasyPower</li>
             <li data-i18n="p_i2">Calcul court-circuit (IEEE Std 242 / IEC 60909)</li>
             <li data-i18n="p_i3">Coordination des protections — courbes TCC</li>
             <li data-i18n="p_i4">Énergie incidente IEEE 1584-2018</li>
             <li data-i18n="p_i5">SLD mis à jour (AutoCAD DWG / PDF)</li>
             <li data-i18n="p_i6">Étiquettes arc flash (ANSI Z535.4)</li>
-            <li data-i18n="p_i7">Rapport signé par ingénieur + 1 révision</li>
+            <li data-i18n="p_i7">Rapport signé par un ingénieur (P.Eng./ing.) + 1 révision</li>
           </ul>
           <a href="#contact" class="btn btn--primary btn--block" data-i18n="pricing_cta">Obtenir un devis</a>
         </div>
@@ -673,88 +571,57 @@
         <div class="pricing-card pricing-card--popular">
           <span class="pricing-card__badge" data-i18n="pricing_popular">Le plus demandé</span>
           <div class="pricing-card__header">
-            <span class="pricing-card__tag" data-i18n="p2_tag">Industriel moyen</span>
-            <p class="pricing-card__nodes" data-i18n="p2_nodes">20 – 50 panneaux / nœuds</p>
+            <span class="pricing-card__tag" data-i18n="p2_tag">Industriel moyen et grand</span>
           </div>
           <div class="pricing-card__price">
             <span class="pricing-card__from" data-i18n="pricing_from">À partir de</span>
-            <strong>7k$</strong>
-            <span class="pricing-card__range" data-i18n="p2_range">- 16k$</span>
+            <strong>8 000 $</strong>
+            <span class="pricing-card__range" data-i18n="p2_range">- 25 000 $</span>
+            <p class="pricing-card__nodes" data-i18n="p2_nodes">51 à 150 équipements</p>
           </div>
           <ul class="pricing-card__list">
-            <li data-i18n="p_i1">Relevé terrain &amp; modélisation ETAP / SKM</li>
+            <li data-i18n="p_i1">Relevé terrain &amp; modélisation ETAP / SKM / EasyPower</li>
             <li data-i18n="p_i2">Calcul court-circuit (IEEE Std 242 / IEC 60909)</li>
             <li data-i18n="p_i3">Coordination des protections — courbes TCC</li>
             <li data-i18n="p_i4">Énergie incidente IEEE 1584-2018</li>
             <li data-i18n="p_i5">SLD mis à jour (AutoCAD DWG / PDF)</li>
             <li data-i18n="p_i6">Étiquettes arc flash (ANSI Z535.4)</li>
-            <li data-i18n="p_i7">Rapport signé par ingénieur + 1 révision</li>
-          </ul>
-          <a href="#contact" class="btn btn--primary btn--block" data-i18n="pricing_cta">Obtenir un devis</a>
-        </div>
-
-        <div class="pricing-card">
-          <div class="pricing-card__header">
-            <span class="pricing-card__tag" data-i18n="p3_tag">Grand industriel</span>
-            <p class="pricing-card__nodes" data-i18n="p3_nodes">50 – 100 panneaux / nœuds</p>
-          </div>
-          <div class="pricing-card__price">
-            <span class="pricing-card__from" data-i18n="pricing_from">À partir de</span>
-            <strong>12k$</strong>
-            <span class="pricing-card__range" data-i18n="p3_range">- 25k$</span>
-          </div>
-          <ul class="pricing-card__list">
-            <li data-i18n="p_i1">Relevé terrain &amp; modélisation ETAP / SKM</li>
-            <li data-i18n="p_i2">Calcul court-circuit (IEEE Std 242 / IEC 60909)</li>
-            <li data-i18n="p_i3">Coordination des protections — courbes TCC</li>
-            <li data-i18n="p_i4">Énergie incidente IEEE 1584-2018</li>
-            <li data-i18n="p_i5">SLD mis à jour (AutoCAD DWG / PDF)</li>
-            <li data-i18n="p_i6">Étiquettes arc flash (ANSI Z535.4)</li>
-            <li data-i18n="p_i7">Rapport signé par ingénieur + 1 révision</li>
+            <li data-i18n="p_i7">Rapport signé par un ingénieur (P.Eng./ing.) + 1 révision</li>
           </ul>
           <a href="#contact" class="btn btn--primary btn--block" data-i18n="pricing_cta">Obtenir un devis</a>
         </div>
 
         <div class="pricing-card pricing-card--dark">
           <div class="pricing-card__header">
-            <span class="pricing-card__tag" data-i18n="p4_tag">Complexe / Multi-sites</span>
-            <p class="pricing-card__nodes" data-i18n="p4_nodes">100+ panneaux / nœuds</p>
+            <span class="pricing-card__tag" data-i18n="p3_tag">Complexe / Multi-sites</span>
           </div>
           <div class="pricing-card__price">
-            <strong>25k$+</strong>
-            <span class="pricing-card__range" data-i18n="p4_range">jusqu'à 75k$+</span>
+            <strong>25 000 $</strong>
+            <span class="pricing-card__range" data-i18n="p3_range">et plus</span>
+            <p class="pricing-card__nodes" data-i18n="p3_nodes">Plus de 150 équipements ou plusieurs sites</p>
           </div>
           <ul class="pricing-card__list">
-            <li data-i18n="p_i1">Relevé terrain &amp; modélisation ETAP / SKM</li>
+            <li data-i18n="p_i1">Relevé terrain &amp; modélisation ETAP / SKM / EasyPower</li>
             <li data-i18n="p_i2">Calcul court-circuit (IEEE Std 242 / IEC 60909)</li>
             <li data-i18n="p_i3">Coordination des protections — courbes TCC</li>
             <li data-i18n="p_i4">Énergie incidente IEEE 1584-2018</li>
             <li data-i18n="p_i5">SLD mis à jour (AutoCAD DWG / PDF)</li>
             <li data-i18n="p_i6">Étiquettes arc flash (ANSI Z535.4)</li>
-            <li data-i18n="p_i7">Rapport signé par ingénieur + 1 révision</li>
+            <li data-i18n="p_i7">Rapport signé par un ingénieur (P.Eng./ing.) + 1 révision</li>
           </ul>
           <a href="#contact" class="btn btn--ghost btn--block" data-i18n="pricing_quote">Devis personnalisé</a>
         </div>
-
       </div>
 
       <div class="pricing__footer">
         <div class="pricing__note-grid">
           <div class="pricing__note-item">
-            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 2a8 8 0 100 16A8 8 0 0010 2zm0 4v4l3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-            <span data-i18n="pricing_note1">Taux de base ~$130 / nœud (marché Ontario 2026)</span>
-          </div>
-          <div class="pricing__note-item">
             <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10l4 4 6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-            <span data-i18n="pricing_note2">Mise à jour d'étude existante : économie de ~30%</span>
+            <span data-i18n="pricing_note2">Mise à jour d'étude existante : économie de ~30%</span>
           </div>
           <div class="pricing__note-item">
             <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M9 2h6l3 3v12a1 1 0 01-1 1H3a1 1 0 01-1-1V3a1 1 0 011-1h6zm0 0v4h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-            <span data-i18n="pricing_note3">SLD existant et à jour : réduction de 25–30% du coût</span>
-          </div>
-          <div class="pricing__note-item">
-            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 6h12M4 10h8M4 14h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-            <span data-i18n="pricing_note4">Études individuelles — court-circuit, coordination ou SLD sur devis</span>
+            <span data-i18n="pricing_note3">SLD existant et à jour : réduction de 25–30% du coût</span>
           </div>
         </div>
       </div>
@@ -808,7 +675,7 @@
             </svg>
           </div>
           <h3 data-i18n="about3_title">Livraison rapide</h3>
-          <p data-i18n="about3_desc">Workflows IA-augmentés avec ETAP, PSCAD et EasyPower : livraison 2× plus rapide que la moyenne du secteur, sans compromis sur la qualité.</p>
+          <p data-i18n="about3_desc">Outils de modélisation modernes (ETAP, PSCAD, EasyPower) et processus structurés, pour des délais maîtrisés sans compromis sur la qualité.</p>
         </div>
 
         <div class="about__card">
@@ -820,7 +687,7 @@
             </svg>
           </div>
           <h3 data-i18n="about4_title">Bilingue FR · EN</h3>
-          <p data-i18n="about4_desc">Unique au Québec : service complet en français et en anglais — pour les clients canadiens d'un bout à l'autre du pays.</p>
+          <p data-i18n="about4_desc">Service complet en français et en anglais, d'Ottawa partout au Canada.</p>
         </div>
 
       </div>
@@ -837,11 +704,11 @@
       </div>
       <div class="gallery__grid">
         <figure class="gallery__item">
-          <img src="images/switchgear-panel.jpg" alt="Panneau disjoncteurs et appareillage de commutation industriel" loading="lazy">
+          <img src="images/expertise-switchgear.svg" alt="Appareillage de commutation industriel et disjoncteurs" loading="lazy">
           <figcaption data-i18n="gallery8_caption">Inspection et gestion des actifs électriques</figcaption>
         </figure>
         <figure class="gallery__item">
-          <img src="images/gpr-substation.jpg" alt="Sous-station électrique haute tension avec lignes de transport" loading="lazy">
+          <img src="images/expertise-transformer.svg" alt="Transformateur de puissance extérieur dans un poste électrique" loading="lazy">
           <figcaption data-i18n="gallery7_caption">Études GPR — Sous-stations haute tension</figcaption>
         </figure>
         <figure class="gallery__item">
@@ -1052,10 +919,11 @@
         <nav class="footer__nav" aria-label="Services">
           <h4 data-i18n="footer_col_services">Services</h4>
           <ul>
-            <li><a href="#services" data-i18n="s3_title">Étude arc flash</a></li>
-            <li><a href="#services" data-i18n="s1_title">Étude de court-circuit</a></li>
-            <li><a href="#services" data-i18n="s2_title">Coordination des protections</a></li>
-            <li><a href="#services" data-i18n="s4_title">Schémas unifilaires</a></li>
+            <li><a href="services/arc-flash/" data-i18n="s3_title">Étude arc flash</a></li>
+            <li><a href="services/court-circuit-coordination/" data-i18n="s1_title">Étude de court-circuit</a></li>
+            <li><a href="services/court-circuit-coordination/" data-i18n="s2_title">Coordination des protections</a></li>
+            <li><a href="services/schema-unifilaire/" data-i18n="s4_title">Schémas unifilaires</a></li>
+            <li><a href="rapports/exemple-rapport-fr.html" data-i18n="sample_report">Voir un exemple de rapport</a></li>
             <li><a href="#services" data-i18n="s5_title">Écoulement de puissance</a></li>
             <li><a href="#services" data-i18n="s6_title">Analyse harmonique</a></li>
           </ul>

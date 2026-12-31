@@ -51,10 +51,26 @@ export const EN_STRINGS = {
   'Schémas unifilaires': 'Single-line diagrams',
   'Relevés sur le terrain': 'Field surveys',
   'Études de réseau': 'Power system studies',
-  'Ingénieurs étudiant des schémas unifilaires': 'Engineers studying single-line diagrams',
+  'Relais de protection numérique — coordination des protections': 'Digital protection relay — protection coordination',
+  'Schéma unifilaire d\'une installation électrique': 'Single-line diagram of an electrical installation',
+  'Caméra thermique visant des panneaux électriques': 'Thermal camera aimed at electrical panels',
+  'Transformateur de puissance extérieur dans un poste électrique': 'Outdoor power transformer in a substation',
+  "Salle de contrôle d'une centrale électrique": 'Power plant control room',
   'Programmation de relais de protection': 'Protection relay programming',
   'Pylône de transmission électrique au crépuscule': 'Power transmission tower at twilight',
   'Pylônes de transmission électrique au coucher du soleil': 'Power transmission towers at sunset',
   'Sous-station électrique haute tension avec lignes de transport': 'High-voltage substation with transmission lines',
-  'Panneau disjoncteurs et appareillage de commutation industriel': 'Industrial breaker panel and switchgear',
+  'Appareillage de commutation industriel et disjoncteurs': 'Industrial switchgear and circuit breakers',
 };
+
+export const SERVICE_PAGES = [
+  { slug: 'arc-flash',
+    fr: { title: 'Étude arc flash CSA Z462 partout au Canada — NorthTech', description: "Étude arc flash conforme CSA Z462 et IEEE 1584-2018 partout au Canada : énergie incidente, EPI, étiquettes réglementaires." },
+    en: { title: 'CSA Z462 Arc Flash Study Across Canada — NorthTech', description: 'CSA Z462 and IEEE 1584-2018 arc flash study across Canada: incident energy, PPE, regulatory labels.' } },
+  { slug: 'court-circuit-coordination',
+    fr: { title: 'Court-circuit et coordination des protections — NorthTech', description: "Étude de court-circuit IEC 60909 et coordination des protections (TCC) partout au Canada." },
+    en: { title: 'Short Circuit & Protective Device Coordination — NorthTech', description: 'IEC 60909 short-circuit study and protective device coordination (TCC) across Canada.' } },
+  { slug: 'schema-unifilaire',
+    fr: { title: 'Schémas unifilaires à jour — NorthTech, partout au Canada', description: "Relevé terrain et schémas unifilaires conformes ANSI/IEEE 315, livrés en PDF et DWG, partout au Canada." },
+    en: { title: 'Up-to-Date Single-Line Diagrams — NorthTech, Across Canada', description: 'Field surveys and ANSI/IEEE 315 single-line diagrams delivered in PDF and DWG, across Canada.' } },
+];
