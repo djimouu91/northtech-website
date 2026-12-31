@@ -174,7 +174,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261231-3">
+  <link rel="stylesheet" href="../css/style.css?v=20261231-4">
 </head>
 <body>
   <a class="skip-link" data-i18n="skip" href="#services">Skip to content</a>
@@ -310,6 +310,18 @@
             <h4 class="svc__title" data-i18n="s3_title">Arc Flash Study</h4>
             <p class="svc__desc" data-i18n="s3_short">We assess the arc flash hazard and calculate the incident energy released at each piece of equipment in the event of a fault. We provide the safety distances, required PPE and labels to install, to ensure worker protection and compliance with CSA Z462 and NFPA 70E.</p>
             <ul class="svc__norms"><li>CSA Z462</li><li>NFPA 70E</li><li>IEEE 1584-2018</li></ul>
+            <figure class="lbl">
+              <div class="lbl__card">
+                <p class="lbl__head"><svg viewBox="0 0 30 27" aria-hidden="true"><path d="M15 1 29 26H1z" fill="#111"/><path d="M15 10v8M15 21v2" stroke="#F58220" stroke-width="2.6"/></svg><span data-i18n="lb_warn">WARNING</span></p>
+                <p class="lbl__sub" data-i18n="lb_sub">Arc flash and shock hazard</p>
+                <div class="lbl__cols">
+                  <dl><p data-i18n="lb_arc">Arc flash</p><div><dt data-i18n="lb_e">Incident energy</dt><dd><span id="lbl-energy">12</span> cal/cm²</dd></div><div><dt data-i18n="lb_d">Working distance</dt><dd>455 mm</dd></div><div><dt data-i18n="lb_b">Arc flash boundary</dt><dd id="lbl-boundary">1,85 m</dd></div></dl>
+                  <dl><p data-i18n="lb_shock">Shock</p><div><dt data-i18n="lb_v">Voltage</dt><dd>600 V</dd></div><div><dt data-i18n="lb_l">Limited approach</dt><dd data-i18n="lb_m1">1.0 m</dd></div><div><dt data-i18n="lb_r">Restricted approach</dt><dd data-i18n="lb_m2">0.3 m</dd></div></dl>
+                </div>
+                <p class="lbl__foot"><span>CSA Z462 · IEEE 1584</span><img src="../images/logo-full.svg" alt="NorthTech" width="110" height="16"></p>
+              </div>
+              <figcaption data-i18n="lb_ex">Sample label, linked to the slider</figcaption>
+            </figure>
             <div class="svc__actions">
               <a class="btn btn--gold" data-i18n="ask" href="#contact" data-request="s3">Request this study</a>
               <button class="btn btn--ghost" data-i18n="more" type="button" data-service="s3" aria-haspopup="dialog">See details</button>
@@ -986,7 +998,7 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=20261231-2"></script>
+  <script src="../js/main.js?v=20261231-3"></script>
 
   <!-- ============ SERVICE MODAL ============ -->
   <div class="modal-overlay" id="modal-overlay" aria-hidden="true">

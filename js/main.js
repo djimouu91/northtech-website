@@ -189,6 +189,19 @@ const T = {
     arc_label: "Temps d'élimination du défaut",
     arc_unit: "cal/cm² d'énergie incidente",
     arc_hint: "Déplacez le curseur : à courant et distance constants, l'énergie est proportionnelle à la durée de l'arc. Exemple illustratif.",
+    lb_warn: "AVERTISSEMENT",
+    lb_sub: "Risque d'arc électrique et de choc",
+    lb_arc: "Arc électrique",
+    lb_shock: "Choc électrique",
+    lb_e: "Énergie incidente",
+    lb_d: "Distance de travail",
+    lb_b: "Périmètre d'arc",
+    lb_v: "Tension",
+    lb_l: "Périmètre d'accès limité",
+    lb_r: "Périmètre d'accès restreint",
+    lb_m1: "1,0 m",
+    lb_m2: "0,3 m",
+    lb_ex: "Exemple d'étiquette, relié au curseur",
     fl_title: "Énergie incidente qui se dégage devant un panneau électrique lors d'un arc",
     fl_limit: "Périmètre d'arc électrique (1,2 cal/cm²) :",
     arc_l0: "Sous le seuil de brûlure au 2<sup>e</sup> degré (1,2 cal/cm²)",
@@ -552,6 +565,19 @@ const T = {
     arc_label: "Fault clearing time",
     arc_unit: "cal/cm² of incident energy",
     arc_hint: "Move the slider: at constant current and distance, energy is proportional to arc duration. Illustrative example.",
+    lb_warn: "WARNING",
+    lb_sub: "Arc flash and shock hazard",
+    lb_arc: "Arc flash",
+    lb_shock: "Shock",
+    lb_e: "Incident energy",
+    lb_d: "Working distance",
+    lb_b: "Arc flash boundary",
+    lb_v: "Voltage",
+    lb_l: "Limited approach",
+    lb_r: "Restricted approach",
+    lb_m1: "1.0 m",
+    lb_m2: "0.3 m",
+    lb_ex: "Sample label, linked to the slider",
     fl_title: "Incident energy released in front of an electrical panel during an arc flash",
     fl_limit: "Arc flash boundary (1.2 cal/cm²):",
     arc_l0: "Below the second-degree burn threshold (1.2 cal/cm²)",
@@ -914,6 +940,8 @@ function initArcExample() {
     const end = (FLASH.x + boundary * FLASH.unitsPerMetre).toFixed(1);
     document.getElementById('flash-dim').setAttribute('d', `M${FLASH.x} 226v12M${FLASH.x} 232H${end}M${end} 226v12`);
     document.getElementById('flash-limit').textContent = `${number(boundary, 2)} m`;
+    document.getElementById('lbl-energy').textContent = number(energy, energy < 10 ? 1 : 0);
+    document.getElementById('lbl-boundary').textContent = `${number(boundary, 2)} m`;
     slider.setAttribute('aria-valuetext', `${number(seconds, 2)} s`);
   };
   slider.addEventListener('input', update);
