@@ -7,6 +7,7 @@
   --ink:         #24093D;  /* headings, dark surfaces */
   --violet:      #6B2C91;
   --violet-soft: #F3ECF8;
+  --brand-dark:  linear-gradient(150deg, #24093D 0%, #3A1560 100%); /* the violet of the opening screen, for every dark card */
   --gold:        #C08A1E;  /* from the logo: marks and fills, never small text */
   --gold-bright: #E9B949;  /* on dark surfaces and buttons */
   --alert:       #B3261E;
@@ -300,7 +301,7 @@ input, select, textarea { font-family: inherit; }
 
 /* Dark top-tier card */
 .pricing-card--dark {
-  background: linear-gradient(145deg, var(--ink) 0%, var(--violet) 100%);
+  background: var(--brand-dark);
   border-color: transparent;
   color: var(--white);
 }
@@ -429,8 +430,8 @@ input, select, textarea { font-family: inherit; }
 }
 
 .about__card {
-  background: var(--violet);
-  border: 1.5px solid var(--violet);
+  background: var(--brand-dark);
+  border: 1.5px solid transparent;
   border-radius: var(--r-md);
   padding: 32px 24px;
   text-align: center;
@@ -470,7 +471,7 @@ input, select, textarea { font-family: inherit; }
    CTA DUAL (Consultation + Quote)
    ============================================ */
 .cta-dual {
-  background: linear-gradient(135deg, var(--ink) 0%, var(--violet) 100%);
+  background: var(--brand-dark);
   padding: var(--py) 0;
 }
 
@@ -1162,7 +1163,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
 
 /* Arc flash: the lead study, with a working example */
 .svc--arc {
-  grid-column: 1 / -1; padding: 0; overflow: hidden; border: 0; background: var(--ink); color: var(--white);
+  grid-column: 1 / -1; padding: 0; overflow: hidden; border: 0; background: var(--brand-dark); color: var(--white);
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
 }
 .svc__arc-copy { padding: 40px; display: flex; flex-direction: column; align-items: flex-start; }
@@ -1172,7 +1173,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
 .svc__badge { background: var(--gold-bright); color: var(--ink); font-size: 13px; font-weight: 700; padding: 5px 12px; border-radius: 100px; margin-bottom: 16px; }
 .svc__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; padding-top: 28px; }
 
-.arc { background: #351254; padding: 36px 40px; }
+.arc { background: rgba(255,255,255,.05); padding: 36px 40px; }
 .arc__value { display: flex; align-items: baseline; gap: 12px; font-size: 15px; color: #E6D3F2; margin-bottom: 16px; }
 .arc__value output { font-size: 64px; font-weight: 800; line-height: 1; color: var(--white); }
 .arc__scale { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; }
@@ -1193,6 +1194,44 @@ h1, h2, h3, h4 { text-wrap: balance; }
 .arc__control { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; font-size: 15px; font-weight: 600; }
 .arc__control input { width: 100%; height: 44px; accent-color: var(--gold-bright); cursor: pointer; }
 .arc__hint { font-size: 13px; line-height: 1.5; color: #E6D3F2; }
+
+/* Energy released by the arc, driven by the slider */
+.flash { display: block; width: 100%; height: auto; }
+.flash__caption { font-size: 14px; color: #E6D3F2; margin: 4px 0 20px; }
+.flash__caption strong { color: var(--gold-bright); }
+.flash__panel rect { fill: #C9C2D1; }
+.flash__panel path { fill: #ABA2B6; }
+.flash__panel .flash__breaker { fill: var(--ink); }
+.flash__person { fill: #F6F1FA; }
+.flash__floor { stroke: rgba(255,255,255,.35); }
+.flash__dim path { stroke: var(--gold-bright); stroke-width: 1.5; fill: none; }
+.flash__zone { transition: r 180ms var(--ease-out); }
+.flash__core { animation: flash-core 1.6s ease-in-out infinite alternate; transform-origin: 82px 103px; }
+@keyframes flash-core { from { transform: scale(.85); opacity: .85; } to { transform: scale(1.15); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .flash__core { animation: none; } .flash__zone { transition: none; } }
+
+/* Every service card shares the dark violet: light text, light chart colours */
+.svc:not(.svc--arc) { background: var(--brand-dark); border-color: transparent; color: rgba(255,255,255,.86); }
+.svc:not(.svc--arc):hover { border-color: var(--gold-bright); }
+.svc .svc__title, .svc:hover .svc__title button { color: var(--white); }
+.svc .svc__title button::after { color: var(--gold-bright); }
+.svc .svc__desc { color: rgba(255,255,255,.86); }
+.svc .svc__norms { color: #E6D3F2; }
+.svc .svc__page-link { color: var(--gold-bright); position: relative; }
+.svc .svc__visual { border-color: rgba(255,255,255,.16); }
+.svc .svc__icon { background: rgba(255,255,255,.1); }
+.svc .chart text { fill: #E6D3F2; }
+.svc .chart text.strong { fill: var(--white); }
+.svc .chart text.alert { fill: #FF9C8F; }
+.svc .chart .grid { stroke: rgba(255,255,255,.16); }
+.svc .chart .ax { stroke: rgba(255,255,255,.4); }
+.svc .chart .track { fill: rgba(255,255,255,.12); }
+.svc .chart .f-violet { fill: #B78AD6; }
+.svc .chart .f-alert { fill: #F0705F; }
+.svc .chart .tick { stroke: var(--gold-bright); }
+.svc .plate__title, .svc .plate dd, .svc .assets td:first-child { color: var(--white); }
+.svc .plate dt, .svc .assets th { color: #E6D3F2; }
+.svc .assets td { border-color: rgba(255,255,255,.16); }
 
 /* Field work visuals */
 .plate { width: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }

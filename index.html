@@ -173,7 +173,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261231-1">
+  <link rel="stylesheet" href="css/style.css?v=20261231-2">
 </head>
 <body>
   <a class="skip-link" data-i18n="skip" href="#services">Aller au contenu</a>
@@ -316,6 +316,33 @@
             </div>
           </div>
           <div class="arc" id="arc">
+            <!-- Drawn to scale: 91 units = 1 m. js/main.js sizes the zones from the slider. -->
+            <svg class="flash" viewBox="0 0 520 242" role="img" aria-labelledby="flash-title">
+              <title id="flash-title" data-i18n="fl_title">Énergie incidente qui se dégage devant un panneau électrique lors d'un arc</title>
+              <defs>
+                <clipPath id="flash-room"><rect x="82" y="0" width="438" height="212"/></clipPath>
+                <radialGradient id="flash-core"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#FFE9A8"/><stop offset="1" stop-color="#F3C75C" stop-opacity="0"/></radialGradient>
+              </defs>
+              <g clip-path="url(#flash-room)">
+                <circle class="flash__zone" id="flash-z0" cx="82" cy="103" r="168" fill="#FBE7B5" fill-opacity=".16" stroke="#FBE7B5" stroke-dasharray="6 5"/>
+                <circle class="flash__zone" id="flash-z1" cx="82" cy="103" r="53" fill="#F3C75C" fill-opacity=".38"/>
+                <circle class="flash__zone" id="flash-z2" cx="82" cy="103" r="26" fill="#EB9A3C" fill-opacity=".6"/>
+                <circle class="flash__zone" id="flash-z3" cx="82" cy="103" r="20" fill="#CC3B30" fill-opacity=".75"/>
+                <circle class="flash__core" cx="82" cy="103" r="22" fill="url(#flash-core)"/>
+              </g>
+              <g class="flash__person">
+                <circle cx="136" cy="65" r="12"/>
+                <path d="M136 80c-11 0-15 7-15 16v44h7v72h7v-62h3v62h7v-72h7V96c0-9-5-16-16-16z"/>
+              </g>
+              <g class="flash__panel">
+                <rect x="8" y="30" width="74" height="182" rx="3"/>
+                <path d="M16 40h50v74H16zM16 122h50v80H16z"/>
+                <rect x="70" y="92" width="12" height="22" rx="2" class="flash__breaker"/>
+              </g>
+              <path class="flash__floor" d="M0 212h520"/>
+              <g class="flash__dim"><path id="flash-dim" d="M82 226v12M82 232H250M250 226v12"/></g>
+            </svg>
+            <p class="flash__caption"><span data-i18n="fl_limit">Périmètre d'arc électrique (1,2 cal/cm²) :</span> <strong id="flash-limit">1,85 m</strong></p>
             <p class="arc__value"><output id="arc-energy" for="arc-time">12</output><span data-i18n="arc_unit">cal/cm² d'énergie incidente</span></p>
             <div class="arc__scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b id="arc-marker"></b></div>
             <div class="arc__ticks" aria-hidden="true"><span data-i18n="c_12">1,2</span><span>8</span><span>25</span><span>40</span></div>
@@ -381,6 +408,7 @@
           <h4 class="svc__title"><button type="button" data-service="s5" aria-haspopup="dialog" data-i18n="s5_title">Écoulement de puissance</button></h4>
           <p class="svc__desc" data-i18n="s5_short">Basée sur les normes IEEE 399 et CSA C22.1, nous validons la charge actuelle, les chutes de tension et les surcharges des transformateurs et équipements avec ETAP / EasyPower. Ce service vous permettra de connaître l'état actuel de votre réseau et la capacité disponible pour de futurs ajouts et charges.</p>
           <ul class="svc__norms"><li>IEEE 399</li><li>ETAP / EasyPower</li></ul>
+          <a class="svc__page-link" href="services/ecoulement-puissance/" data-i18n="svc_page_link">Page du service</a>
         </article>
         <article class="svc ">
           <div class="svc__visual">
@@ -416,6 +444,7 @@
           <h4 class="svc__title"><button type="button" data-service="s6" aria-haspopup="dialog" data-i18n="s6_title">Analyse harmonique</button></h4>
           <p class="svc__desc" data-i18n="s6_short">Basée sur la norme IEEE 519, nous évaluons la distorsion harmonique (THD/TDD), la conformité aux limites et les solutions de filtrage avec ETAP, EasyPower et PSCAD.</p>
           <ul class="svc__norms"><li>IEEE 519</li><li>ETAP</li><li>EasyPower</li><li>PSCAD</li></ul>
+          <a class="svc__page-link" href="services/analyse-harmonique/" data-i18n="svc_page_link">Page du service</a>
         </article>
       </div>
 
@@ -925,8 +954,8 @@
             <li><a href="services/court-circuit-coordination/" data-i18n="s2_title">Coordination des protections</a></li>
             <li><a href="services/schema-unifilaire/" data-i18n="s4_title">Schémas unifilaires</a></li>
             <li><a href="rapports/exemple-rapport-fr.html" data-i18n="sample_report">Voir un exemple de rapport</a></li>
-            <li><a href="#services" data-i18n="s5_title">Écoulement de puissance</a></li>
-            <li><a href="#services" data-i18n="s6_title">Analyse harmonique</a></li>
+            <li><a href="services/ecoulement-puissance/" data-i18n="s5_title">Écoulement de puissance</a></li>
+            <li><a href="services/analyse-harmonique/" data-i18n="s6_title">Analyse harmonique</a></li>
           </ul>
         </nav>
 
@@ -956,7 +985,7 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261231-1"></script>
+  <script src="js/main.js?v=20261231-2"></script>
 
   <!-- ============ SERVICE MODAL ============ -->
   <div class="modal-overlay" id="modal-overlay" aria-hidden="true">
