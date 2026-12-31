@@ -44,6 +44,7 @@ export const SERVICES = ['s1', 's2', 's3', 's4', 's5', 's6', 's7', 's8', 's9', '
 // image descriptions, screen reader labels and a few fixed captions.
 export const EN_STRINGS = {
   'Marchés': 'Markets',
+  'Colombie-Britannique': 'British Columbia',
   'Fermer': 'Close',
   'Nos services en images': 'Our services in pictures',
   'Mettre le défilement en pause': 'Pause the slideshow',
