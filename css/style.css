@@ -428,8 +428,8 @@ input, select, textarea { font-family: inherit; }
 }
 
 .about__card {
-  background: var(--white);
-  border: 1.5px solid var(--border);
+  background: var(--violet);
+  border: 1.5px solid var(--violet);
   border-radius: var(--r-md);
   padding: 32px 24px;
   text-align: center;
@@ -444,7 +444,7 @@ input, select, textarea { font-family: inherit; }
 .about__icon {
   width: 58px; height: 58px;
   margin: 0 auto 18px;
-  background: var(--violet-soft);
+  background: var(--white);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -456,12 +456,12 @@ input, select, textarea { font-family: inherit; }
 .about__card h3 {
   font-size: 16px;
   font-weight: 600;
-  color: var(--ink);
+  color: var(--white);
   margin-bottom: 10px;
 }
 .about__card p {
   font-size: 14px;
-  color: var(--gray);
+  color: rgba(255,255,255,.92);
   line-height: 1.65;
 }
 
