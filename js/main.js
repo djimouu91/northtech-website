@@ -123,6 +123,8 @@ const T = {
     cta_quote_btn:       'Obtenir un devis',
     form_submit:         'Envoyer la demande',
     form_note:           'Réponse garantie sous 24h ouvrables',
+    form_privacy:        'Vos renseignements servent uniquement à traiter votre demande et à en assurer le suivi. <a href="confidentialite/">Politique de confidentialité</a>',
+    footer_privacy:      'Politique de confidentialité',
     form_success:        'Demande envoyée ! Nous vous répondons sous 24h.',
     form_error:          "Votre demande n'a pas pu être envoyée. Vos informations sont conservées : réessayez, ou écrivez-nous à <a href=\"mailto:info@northtechconsulting.ca\">info@northtechconsulting.ca</a>.",
 
@@ -452,6 +454,8 @@ const T = {
     cta_quote_btn:       'Get a Quote',
     form_submit:         'Send Request',
     form_note:           'Response guaranteed within 24 business hours',
+    form_privacy:        'Your information is used only to handle and follow up on your request. <a href="privacy/">Privacy policy</a>',
+    footer_privacy:      'Privacy policy',
     form_success:        "Request sent! We'll get back to you within 24h.",
     form_error:          'Your request could not be sent. Your information is still in the form: try again, or email us at <a href="mailto:info@northtechconsulting.ca">info@northtechconsulting.ca</a>.',
 

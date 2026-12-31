@@ -8,7 +8,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
-import { SITE_URL, SHARE_IMAGE, PAGES, SERVICE_PAGES, BUSINESS, SERVICES, EN_STRINGS } from './site.config.mjs';
+import { SITE_URL, SHARE_IMAGE, PAGES, SERVICE_PAGES, BUSINESS, SERVICES, EN_STRINGS, PRIVACY_PATHS } from './site.config.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = file => readFileSync(join(root, file), 'utf8');
@@ -156,6 +156,7 @@ function renderService(source, page, lang) {
   if (lang === 'en') {
     html = html.replace('<html lang="fr"', '<html lang="en"');
     html = html.replaceAll('../../rapports/exemple-rapport-fr.html', '../../../rapports/sample-report-en.html');
+    html = html.replaceAll('../../confidentialite/', '../../privacy/');
     html = html.replaceAll('../../images/', '../../../images/')
       .replaceAll('../../css/', '../../../css/')
       .replaceAll('../../js/', '../../../js/');
@@ -182,6 +183,7 @@ function renderEnglish(french) {
   for (const [fr, en] of Object.entries(EN_STRINGS)) {
     html = html.replaceAll(`="${fr}"`, `="${attr(en)}"`).replaceAll(`${fr}<`, `${en}<`);
   }
+  html = html.replaceAll('href="confidentialite/', 'href="privacy/');
   html = html.replaceAll('rapports/exemple-rapport-fr.html', '../rapports/sample-report-en.html')
     .replaceAll('services/arc-flash/', 'services/arc-flash/')
     .replaceAll('href="services/', 'href="services/');
@@ -199,7 +201,12 @@ function sitemap() {
     const alts = ['fr', 'en'].map(a => `    <xhtml:link rel="alternate" hreflang="${a}" href="${SITE_URL + (a === 'en' ? 'en/' : '')}services/${p.slug}/"/>`).join('\n');
     return `  <url>\n    <loc>${loc}</loc>\n${alts}\n  </url>`;
   }));
-  const urls = [...home, ...svc].join('\n');
+  // Privacy policy: both pages are written by hand, only their addresses are listed here.
+  const legal = Object.values(PRIVACY_PATHS).map(path => {
+    const alts = Object.entries(PRIVACY_PATHS).map(([l, p]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE_URL + p}"/>`).join('\n');
+    return `  <url>\n    <loc>${SITE_URL + path}</loc>\n${alts}\n  </url>`;
+  });
+  const urls = [...home, ...svc, ...legal].join('\n');
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls}
