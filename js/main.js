@@ -1639,8 +1639,8 @@ function initModals() {
 
 /* === VISIT COUNTER === */
 // Cloudflare Web Analytics, without cookies. The token is public: it comes from
-// the site's snippet in the Cloudflare dashboard. While it is empty, nothing loads.
-const ANALYTICS_TOKEN = '';
+// the site's snippet in the Cloudflare dashboard.
+const ANALYTICS_TOKEN = 'a32d3e69ea0b470580e4684a9bb4f88d';
 const ANALYTICS_HOSTS = ['northtechconsulting.ca', 'www.northtechconsulting.ca'];
 
 function initAnalytics() {
