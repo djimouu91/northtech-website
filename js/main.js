@@ -1637,6 +1637,22 @@ function initModals() {
   });
 }
 
+/* === VISIT COUNTER === */
+// Cloudflare Web Analytics, without cookies. The token is public: it comes from
+// the site's snippet in the Cloudflare dashboard. While it is empty, nothing loads.
+const ANALYTICS_TOKEN = '';
+const ANALYTICS_HOSTS = ['northtechconsulting.ca', 'www.northtechconsulting.ca'];
+
+function initAnalytics() {
+  // Previews and local copies must not count as visits.
+  if (!ANALYTICS_TOKEN || !ANALYTICS_HOSTS.includes(window.location.hostname)) return;
+  const beacon = document.createElement('script');
+  beacon.type = 'module';
+  beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  beacon.dataset.cfBeacon = JSON.stringify({ token: ANALYTICS_TOKEN });
+  document.body.append(beacon);
+}
+
 /* === BOOT === */
 document.addEventListener('DOMContentLoaded', () => {
   applyLang(lang);
@@ -1649,4 +1665,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initRequestLinks();
   initForm();
   initModals();
+  initAnalytics();
 });
